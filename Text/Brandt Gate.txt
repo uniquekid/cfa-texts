@@ -11795,7 +11795,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16865
 {
-global.CardName[CardStat] = 'Observe Ring Doctor'
+global.CardName[CardStat] = 'Observe Ringdoctor'
 global.CardText[CardStat] = 'Brandt Gate/Warbeast
 
 CONT [RC/GC]: If an attack hit your vanguard this turn, this unit gets "Intercept", can intercept from the back row, and if your damage zone has four or more cards, this unit gets shield +5000.'
@@ -11826,7 +11826,7 @@ global.CardText[CardStat] = 'Brandt Gate/Battleroid/Fantome
 
 AUTO: When this unit is placed on VC, COST [put a "Malefics, Ominakitty" from soul or drop in the order zone], and that card is regarded as a set order until end of this fight. Search your deck, hand, or drop for up to one trigger card, and put it face up as the gauge of the card put for this cost. If you searched the deck, shuffle the deck. If you put a card from hand, draw a card. You cannot ride grade 3 or greater cards without "Ominagruzio" in their card names until end of this fight.
 
-AUTO [VC/Order Zone]: At the beginning of your battle phase, choose the same number of set orders with "Malefics" in their card names as your opponent’s vanguard grade from your order zone. Until end of your opponent’s next turn, the power increase of trigger effects of cards revealed by your drive check or damage check with the same trigger icon as the gauges of the chosen cards becomes +15000.'
+AUTO [VC/Order Zone]: At the beginning of your battle phase, choose the same number of set orders with "Malefics" in their card names as your opponent’s vanguard’s grade from your order zone. Until end of your opponent’s next turn, the power increase of trigger effects of cards revealed by your drive check or damage check with the same trigger icon as the gauges of the chosen cards becomes +15000.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 5
 }
@@ -11933,7 +11933,7 @@ global.CardText[CardStat] = 'Brandt Gate/Space Dragon/Fantome
 
 CONT: If you have a vanguard with "Malefics" in its card name, this card gets all of the following.
 • AUTO [RC]: When your vanguard stand during your battle phase, this unit gets power +5000 until end of turn.
-• AUTO: When this card is put in the trigger zone, until end of turn, your vanguard gets power +5000, and if it is your turn, your vanguard gets drive +1 until end of turn, and at the end of that battle, your vanguard gets drive -1 until end of turn. If it is your opponent’s turn, draw a card.
+• AUTO: When this card is put in the trigger zone, until end of turn, your vanguard gets power +5000, your vanguard gets drive +1 until end of turn, and at the end of that battle, your vanguard gets drive -1 until end of turn if it is your turn, and draw a card if it is your opponent’s turn.
 • ACT [Damage Zone]: COST [Energy Blast 3], call this card to RC, and put the top card of your deck in the damage zone.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
@@ -11944,10 +11944,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16879
 {
-global.CardName[CardStat] = 'Light-hearted Harrier'
+global.CardName[CardStat] = 'Lighearted Harrier'
 global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
-AUTO [Front Row RC]: When your grade 3 or greater vanguard attacks, COST [retire this unit], choose one of your vanguards, and it gets power +5000 until end of that battle. Then, if there are three or more of any players cards in your order zone, COST [Soul Blast 1], and it gets power +10000 instead of +5000.'
+AUTO [Front Row RC]: When your grade 3 or greater vanguard attacks, COST [retire this unit], choose one of your vanguards, and it gets power +5000 until end of that battle. If your order zone has three or more of any player’s cards, COST [Soul Blast 1], and it gets power +10000 instead of +5000.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
 }
@@ -11957,10 +11957,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16882
 {
-global.CardName[CardStat] = 'Freezing Monster, Hidwaver'
+global.CardName[CardStat] = 'Condensed Frost Monster, Hedwaver'
 global.CardText[CardStat] = 'Brandt Gate/Alien/Fantome
 
-AUTO [RC]: When your drive check reveals a trigger card or a "Misery Wing Dragon", if you have a vanguard with "Malefics" in its card name, this unit gets power +5000 until end of turn.'
+AUTO [RC]: When your drive check reveals a card with "Misery Wing" in its card name or  a trigger card, if you have a vanguard with "Malefics" in its card name, this unit gets power +5000 until end of turn.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
 }
@@ -11983,7 +11983,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16894
 {
-global.CardName[CardStat] = 'Thwarter of Star Path'
+global.CardName[CardStat] = 'Obstructor of Starry Path'
 global.CardText[CardStat] = 'Brandt Gate/Space Dragon/Fantome
 
 CONT [RC]: If you have more rear-guards than your opponent, all of your rear-guards in the same column as this unit cannot be chosen by your opponent’s card effects.'
@@ -12016,7 +12016,7 @@ CardStat = 16921
 global.CardName[CardStat] = 'Rugged Accomplisher'
 global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
-AUTO [RC]: When this unit attacks a grade 3 or greater unit, COST [discard a <Battleroid> from hand], and this unit gets power +10000 until end of that battle. If a card with the same card name as this unit was discarded for this cost, draw a card.'
+AUTO [RC]: When this unit attacks a grade 3 or greater unit, COST [discard a <Battleroid> from hand], and this unit gets power +10000 until end of that battle. If you discarded a card with the same card name as this unit for this cost, draw a card.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
 }
@@ -12032,7 +12032,7 @@ global.CardText[CardStat] = 'Brandt Gate/Warbeast
 
 AUTO [RC]: When this unit boosts, if your vanguard is grade 3 or greater, COST [rest a set order from the order zone], and this unit gets power +5000 until end of that battle.
 
-AUTO [RC]: At the end of the battle this unit boosted, if your order zone has a set order and you did not Energy Charge by the ability of a unit with the same card name as this unit thiss turn, COST [retire this unit], and Energy Charge 3.'
+AUTO [RC]: At the end of the battle this unit boosted, if your order zone has a set order and you did not Energy Charge by the ability of your card with the same card name as this unit this turn, COST [retire this unit], and Energy Charge 3.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 5
 }
