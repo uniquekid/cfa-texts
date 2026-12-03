@@ -12705,7 +12705,7 @@ global.CardText[CardStat] = 'Stoicheia/Neo Nectar/Bioroid
 
 Stride COST [Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] Stride this card on your VC from face down. (When you Stride, your original vanguard becomes a heart card, and this unit gets that card’s power and card name. At the end of the turn, return this unit face up)
 
-AUTO [VC]: When this unit attacks, COST [Counter Blast 1 & turn a card from your G zone face up], choose one of your rear-guards, search your deck for up to one card with the same name as that rear-guard, call it to RC, and it gets power +5000 until end of turn. Shuffle the deck.'
+AUTO [VC]: When this unit attacks, COST [Counter Blast 1 & turn a card from your G zone face up], choose one of your rear-guards, search your deck for up to one card with the same card name as that rear-guard, call it to RC, and it gets power +5000 until end of turn. Shuffle the deck.'
 global.UnitGrade[CardStat] = 4
 global.DCards[CardStat] = 4
 global.CardInClan[CardStat] = 9
@@ -12750,7 +12750,7 @@ CardStat = 17412
 global.CardName[CardStat] = 'Pleasant Fairy'
 global.CardText[CardStat] = 'Stoicheia/Sylph
 
-AUTO [Drop]: When your grade 3 or greater vanguard is placed during your ride phase, if you have a "Ranunculus Flower Maiden, Ahsha" crest and you do not have a rear-guard with the same name as this card, COST [Energy Blast 3], call this card to RC, and it gets power +2000 until end of turn.
+AUTO [Drop]: When your grade 3 or greater vanguard is placed during your ride phase, if you have a "Ranunculus Flower Maiden, Ahsha" crest and you do not have a rear-guard with the same card name as this card, COST [Energy Blast 3], call this card to RC, and it gets power +2000 until end of turn.
 
 CONT [RC/GC]: If you have a "Ranunculus Flower Maiden, Ahsha" crest, this unit gets "Intercept", and can intercept from the back row. Then, if your vanguard is grade 3 or greater, this unit gets shield +5000.'
 global.UnitGrade[CardStat] = 1
@@ -12819,7 +12819,7 @@ Stride COST [Discard a grade 3 card with "Ahsha" in its card name from hand]
 
 CONT [VC] Generation Break 2: If you have two or more rear-guards with the same card name as each other, all of your front row units get power +5000.
 
-AUTO [VC] Generation Break 2: When this unit attacks, COST [Counter Blast 1], choose two of your rear-guards, search your deck for up to one card with the same name as the chosen units each, call them to RC, and shuffle the deck.'
+AUTO [VC] Generation Break 2: When this unit attacks, COST [Counter Blast 1], choose two of your rear-guards, search your deck for up to one card with the same card name as the chosen units each, call them to RC, and shuffle the deck.'
 global.UnitGrade[CardStat] = 4
 global.DCards[CardStat] = 4
 global.CardInClan[CardStat] = 9
@@ -12917,3 +12917,22 @@ global.ExtendedTextBox[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17470
+{
+global.CardName[CardStat] = 'One Who Arrived at Paradise, Sothis'
+global.CardText[CardStat] = 'Stoicheia/Sylph
+[My Vanguard]: "Nannaclir" (If you have a grade 3 or greater vanguard with "Nannaclir" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Nannaclir" in its card name, the following abilities are active)
+AUTO: When this unit is placed on RC from hand, look at the top seven cards of your deck, choose a card from among them, discard it, and shuffle the deck.
+AUTO [Drop]: When your grade 3 or greater vanguard is placed, COST [Soul Blast 1], and call this card to RC.
+AUTO [Back Row Center RC]: When this unit boosts a grade 3 or greater unit, COST [Counter Blast 1], perform one of the following, and this unit gets power +5000 until the end of that battle.
+• Draw a card.
+• If you persona rode this turn, COST [bind a card with the same card name as this unit from drop], your vanguard gets drive +1 until end of that battle, and at the end of that battle, bind this unit.
+CONT [RC/GC]: This unit gets "Intercept", can intercept from the back row, and gets shield +5000.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 4
+global.ExtendedTextBox[CardStat] = 1
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
