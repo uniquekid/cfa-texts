@@ -10168,7 +10168,8 @@ CardStat = 15447
 global.CardName[CardStat] = 'Masked Rider Decade, Blade'
 global.CardText[CardStat] = 'Dark States/Hero
 
-(PREMIUM JP & EN & TH: You can only run this card if you do not have V King of Masks, Dantarian in your deck.)
+(PREMIUM JP & EN: You can only run this card if you do not have V King of Masks, Dantarian in your deck.)
+(PREMIUM TH: Restricted to 1.)
 
 CONT: This card is also regarded as "Steam Mage, Ashur-da"
 
@@ -10177,10 +10178,10 @@ CONT [GC]: If your soul has seven or more cards, this unit gets shield +5000.
 AUTO: When this unit is retired from GC, you may put this card into your soul.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 2
+global.CardLimidet[CardStat] = 1
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
-global.CardLimidet[CardStat] = 1
 
 
 CardStat = 15448
@@ -11808,7 +11809,7 @@ global.CardText[CardStat] = 'Dark States/Gearoid
 
 CONT [GC]: If your order zone has a "Destined Timepiece", this unit gets shield +5000. If you have three or more regress gauges, shield +10000 instead of +5000.
 
-ACT [Drop]: If you have a grade 3 or greater vanguard with "Odium" in its card name, and you have not played an order this turn, COST [Counter Blast 1 & bind this card], draw a card, choose a unit card from your drop, and put it face up as a regress gauge. Until end of turn, you cannot play orders and cannot bind cards from drop with the same name as this card.'
+ACT [Drop]: If you have a grade 3 or greater vanguard with "Odium" in its card name, and you have not played an order this turn, COST [Counter Blast 1 & bind this card], draw a card, choose a unit card from your drop, and put it face up as a regress gauge. Until end of turn, you cannot play orders and cannot bind cards from drop with the same card name as this card.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 2
 }
@@ -12360,13 +12361,13 @@ global.CardText[CardStat] = 'Dark States/Gear Dragon
 [My Vanguard]: "Liael" (If you have a grade 3 or greater vanguard with "Liael" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Liael" in its card name, the following abilities are active)
 AUTO [Gauge Zone]: At the beginning of your battle phase, if this card is a regress gauge, COST [Counter Blast 1], choose a card from your drop, and put it face up as a regress gauge. If you put a card, call this card to RC. Then, if your opponent’s vanguard is grade 2 or greater, COST [Soul Blast 2], draw a card, and if your opponent’s vanguard is grade 3 or greater, this unit gets power +5000 until end of turn.
 AUTO [RC]: When this unit attacks a vanguard, if your vanguard is grade 3 or greater, this unit gets power +5000 until end of battle, and if you have three or more regress gauges, or your opponent’s vanguard is grade 3 or greater, COST [Energy Blast 2], choose one of your opponent’s rear-guards, and retire it.
-CONT [GC]:This unit gets shield +10000.'
+CONT [GC]: This unit gets shield +10000.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 2
 global.PersonaRide[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
-global.DefensePowerStat[CardStat] = 10000 //For convenience
+global.DefensePowerStat[CardStat] = 10000
 global.AttackFromRBuff[CardStat] = 5000
 
 
@@ -12379,12 +12380,47 @@ CONT [VC]: The number of cards in your damage zone for you to lose becomes seven
 CONT [VC/Deck]: This card is also regarded as having the same card name as all of the cards with "Greedon" or "Desire Devil" in their card names without the original card name "Avaricious Demonic Dragon, Greedon" on your VC or in your soul.
 ACT [VC] 1/Turn: COST [Counter Blast 1], look at the top seven cards of your deck, choose up to two cards with "Desire Devil" or "Dragontree" in their card names from among them, call them to RC, and shuffle the deck.
 AUTO [VC/RC]: When this unit attacks, COST [Soul Blast 1 card with "Greedon" or "Desire Devil" in its card name], and increase this unit’s power by the power of the card Soul Blast for this cost until end of that battle.
-AUTO [VC] 1/Turn: At the end of the battle this unit attacked, if your soul has three or more cards with "Greedon" or "Desire Devil" in their card names, COST [put three Stand rear-guards into soul], Stand this unit, and all of your front row units get power +5000 until end of turn.'
+AUTO [VC] 1/Turn: At the end of the battle this unit attacked, if your soul has three or more cards with "Greedon" or "Desire Devil" in their card names, COST [put three stand rear-guards into soul], stand this unit, and all of your front row units get power +5000 until end of turn.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 2
 global.PersonaRide[CardStat] = 1
-global.PersonaRideCardName[CardStat] = 'Avaricious Demonic Dragon, Greedon'
+global.PersonaRideCardName[CardStat] = 'Avaricious Demonic Dragon King, Greedon Masques'
 global.ExtendedTextBox[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17429
+{
+global.CardName[CardStat] = 'Disciple of Gracefulness, Leigra'
+global.CardText[CardStat] = 'Dark States/Sylph
+
+[My Vanguard]: "Blangdmire" or "Liael" (If you have a grade 3 or greater vanguard with "Blangdmire" or "Liael" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Blangdmire" or "Liael" in its card name, the following abilities are active)
+
+AUTO: When this card is discarded from hand during your ride phase, look at the top seven cards of your deck, choose up to one grade 3 or greater card without Regalis Piece or up to one card with "Mythisch" in its card name from among them, reveal it and put it into hand, and shuffle the deck.
+
+AUTO [Drop]: When your grade 3 or greater vanguard is attacked, COST [bind this card], and that unit gets power +10000 until end of that battle. This ability may only be used by a card with the same card name once a turn.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 2
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17471
+{
+global.CardName[CardStat] = 'Demonic Jewel Dragon, Greganate'
+global.CardText[CardStat] = 'Dark States/Abyss Dragon
+[My Vanguard]: "Drajeweled" (If you have a grade 3 or greater vanguard with "Drajeweled" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Drajeweled" in its card name, the following abilities are active)
+AUTO: When this card is discarded from hand during your turn, put this card into soul, look at the top seven cards of your deck, choose up to one card with "Demonic Jewel Dragon" or "Demonic Stone Dragon" in its different card name from this card, or order card without Regalis Piece, reveal it and put it into hand, and shuffle the deck.
+AUTO [RC] 1/Turn: When this unit attacks a grade 3 or greater unit, if your soul has four or more cards with different grades, this unit gets power +10000 until end of turn.
+AUTO [RC]: When you Soul Blast 4 or more cards at the same time for the cost of the ability of your vanguard with "Drajeweled" in its card name, if your opponent’s vanguard is grade 3 or greater, COST [Counter Blast 1], and stand this unit.
+AUTO: When this unit is put on GC, this unit gets shield +10000 until end of that battle. COST [Soul Blast 1 card with "Demonic Jewel Dragon" or "Demonic Stone Dragon" in its card name], and it gets shield +20000 instead of +10000.'
+global.UnitGrade[CardStat] = 3
+global.DCards[CardStat] = 2
+global.PersonaRide[CardStat] = 1
+global.ExtendedTextBox[CardStat] = 1
+}
+global.PowerStat[CardStat] = 13000
+global.DefensePowerStat[CardStat] = 10000

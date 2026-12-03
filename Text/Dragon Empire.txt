@@ -822,7 +822,9 @@ CardStat = 8596
 global.CardName[CardStat] = 'Flame Dragon Bombardment'
 global.CardText[CardStat] = 'Dragon Empire/Normal Order
 
-Choose one of your vanguards, and until end of turn, it gets "CONT [VC]: All of your units can attack your opponent’s back row rear-guard when they would attack.".'
+Choose one of your vanguards, and until end of turn, it gets "CONT [VC]: All of your units can attack your opponent’s back row rear-guard when they would attack.".
+
+(The back row rear-guard needs to be the original target of the attack performed)'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
 global.CardInClan[CardStat] = 30
@@ -5381,7 +5383,7 @@ global.CardText[CardStat] = 'Dragon Empire/Human
 
 ACT [RC]: If you have a grade 3 or greater vanguard with "Nirvana" or "Bavsargra" in its card name, COST [put this unit into soul], choose an arms card from your drop or a card with the overDress or X-overDress ability from your drop, and put it into hand.
 
-AUTO [Drop]: When a unit with "Trickstar" or "Trickmoon" in its card name is placed on RC by your grade 3 or greater vanguard’s ability other than during battle phase, if you do not have a rear-guard with the same name as this card, you may call this card to RC.'
+AUTO [Drop]: When a unit with "Trickstar" or "Trickmoon" in its card name is placed on RC by your grade 3 or greater vanguard’s ability other than during battle phase, if you do not have a rear-guard with the same card name as this card, you may call this card to RC.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
@@ -6557,7 +6559,7 @@ global.CardText[CardStat] = 'Dragon Empire/Normal Order
 Look at the top seven cards of your deck, choose up to one card from among them and reveal it, and perform one of the following
 • Put the revealed card into soul, and shuffle the deck.
 • If the revealed card has the same card name as your vanguard, put it into hand. Shuffle the deck.
-• If your RC or soul has a grade 2 or less unit card with the same name as the revealed card on your RC or in your soul, call the revealed card to RC. Shuffle the deck.'
+• If your RC or soul has a grade 2 or less unit card with the same card name as the revealed card on your RC or in your soul, call the revealed card to RC. Shuffle the deck.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
 global.CardInClan[CardStat] = 30
@@ -10786,7 +10788,7 @@ global.CardText[CardStat] = 'Dragon Empire/Kagero/Kai Icon/Human
 AUTO: When this unit is placed on VC, look at the top seven cards of your deck, choose up to one non-sentinel unit card with a Kai icon from among them, reveal it and put it into hand, and shuffle the deck. If this unit was placed from hand, this unit gets power +5000 until end of turn.
 
 AUTO [Drop]: When your grade 3 or greater vanguard with a Kai icon is placed, perform one of the following.
-• If you do not have a rear-guard with the same name as this card, you may call this card to RC. If you called a card, your vanguard and this unit get power +5000 until end of turn.
+• If you do not have a rear-guard with the same card name as this card, you may call this card to RC. If you called a card, your vanguard and this unit get power +5000 until end of turn.
 • COST [Bind this card], choose one of your vanguard’s AUTO abilities, and reduce its next Counter Blast cost you pay by 1 until end of turn.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
@@ -11951,7 +11953,7 @@ CardStat = 15644
 global.CardName[CardStat] = 'Il Yu-jin'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza
 
-AUTO [Soul]: At the end of your opponent’s turn, if your card with the same name as this card was not put from soul into deck this turn and your grade 3 or greater vanguard with "Kazuma Kiryu" in its card name was attacked five or more times this turn and was not hit this turn, COST [put this card on the bottom of your deck], and draw a card.'
+AUTO [Soul]: At the end of your opponent’s turn, if your card with the same card name as this card was not put from soul into deck this turn and your grade 3 or greater vanguard with "Kazuma Kiryu" in its card name was attacked five or more times this turn and was not hit this turn, COST [put this card on the bottom of your deck], and draw a card.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
@@ -13334,7 +13336,6 @@ global.CardName[CardStat] = 'Ermutigen Dragon'
 global.CardText[CardStat] = 'Dragon Empire/Brandt Gate/Flame Dragon/Fantome
 
 [My Vanguard]: "Aelquilibra" (If you have a grade 3 or greater vanguard with "Aelquilibra" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Aelquilibra" in its card name, the following abilities are active)
-
 CONT: This card is also regarded as a Product card.
 AUTO [RC]: At the end of the battle this unit attacked or boosted, COST [retire this unit], and perform "draw a card" or "choose an order card without Regalis Piece from your drop, and put it into hand".
 Overcharge - CONT [RC]: If this unit was chosen by the ability of your vanguard with "Aelquilibra" in its card name this turn, this unit gets "Boost" and "AUTO: When this unit is retired from RC by this unit’s ability, Counter Charge 1 or Energy Charge 3", and power +10000.'
@@ -13364,4 +13365,38 @@ global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 1
 }
 global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17428
+{
+global.CardName[CardStat] = 'Disciple of Quaking Thunder, Ectom'
+global.CardText[CardStat] = 'Dragon Empire/Sylph
+
+[My Vanguard]: "Varga" or "Aelquilibra" (If you have a grade 3 or greater vanguard with "Varga" or "Aelquilibra" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Varga" or "Aelquilibra" in its card name, the following abilities are active)
+
+AUTO: When this card is discarded from hand during your ride phase, look at the top seven cards of your deck, choose up to one grade 3 or greater card without Regalis Piece or up to one card with "Mythisch" in its card name from among them, reveal it and put it into hand, and shuffle the deck.
+
+AUTO [Drop]: When your grade 3 or greater vanguard is attacked, COST [bind this card], and that unit gets power +10000 until end of that battle. This ability may only be used by a card with the same card name once a turn.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 1
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17446
+{
+global.CardName[CardStat] = 'Sickle Equip Dragon, Halperia'
+global.CardText[CardStat] = 'Dragon Empire/Prayer Dragon
+
+[My Vanguard]: "Nirvana" (If you have a grade 3 or greater vanguard with "Nirvana" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Nirvana" in its card name, the following abilities are active)
+
+ACT [Drop]: COST [Energy Blast 3], and call this card to RC. This ability may only be used by a card with the same card name once a turn.
+AUTO: When this card becomes an originalDress, COST [Soul Blast 1 card with "Nirvana" in its card name], Counter Charge 1, choose one of this cards outerDress units, and until end of your opponent’s next turn, it cannot be chosen by your opponent’s card effects. 
+CONT [RC/GC]: This unit gets "Boost", and shield +5000.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 1
+}
+global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000

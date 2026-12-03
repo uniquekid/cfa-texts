@@ -5290,17 +5290,18 @@ global.CardName[CardStat] = 'Dragheart, Luard   '
 global.CardText[CardStat] = 'Keter Sanctuary/Shadow Paladin/Elf
 
 (STANDARD JP & EN & CN: You can only run this card if you do not have Cerrgaon in your deck.)
+(PREMIUM TH: You can only run this card if you do not have Freezing Witch, Bendi in your deck.)
 
 AUTO [VC] Ritual 3 (Active if there are three or more grade 1 cards in your drop): At the beginning of your ride phase, COST [choose two normal units from drop, and put them on the bottom of the deck in any order], and until end of turn, you may Stride without paying the cost the next time you Stride.
 
 AUTO [VC]: When your G unit Stride during your turn, COST [Counter Blast 1 & choose a rear-guard, and retire it], search your deck for up to two grade 1 or less cards, call them to RC, and shuffle the deck.'
 global.UnitGrade[CardStat] = 3
-global.CardInClan[CardStat] = 1
 global.DCards[CardStat] = 3
+global.CardInClan[CardStat] = 1
+global.CardLimidet[CardStat] = 1
 }
 global.PowerStat[CardStat] = 11000
 global.DefensePowerStat[CardStat] = 0
-global.CardLimidet[CardStat] = 1
 
 
 CardStat = 12188
@@ -12599,7 +12600,7 @@ CardStat = 15796
 global.CardName[CardStat] = 'Ill-omened Dragon'
 global.CardText[CardStat] = 'Keter Sanctuary/Cosmo Dragon/Fantome
 
-AUTO: When this unit is placed on RC, choose a grade 3 card with "Blangdmire" in its card name from ride deck, and you may reveal it. If you revealed a card or you have a grade 3 or greater vanguard with "Blangdmire" in its card name, and your other rear-guard with the same name as this card was not placed this turn, look at the top three cards of your deck, choose up to one card from among them, bind it, and shuffle the deck.'
+AUTO: When this unit is placed on RC, choose a grade 3 card with "Blangdmire" in its card name from ride deck, and you may reveal it. If you revealed a card or you have a grade 3 or greater vanguard with "Blangdmire" in its card name, and your other rear-guard with the same card name as this card was not placed this turn, look at the top three cards of your deck, choose up to one card from among them, bind it, and shuffle the deck.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 3
 }
@@ -14524,7 +14525,7 @@ CONT: If you have a vanguard with only «Royal Paladin» for its clan, this card
 
 AUTO [RC]: When this unit attacks, if you have a grade 3 or greater vanguard with "Altmile" in its card name, this unit gets power +5000 until end of battle. If this unit was placed by your card’s ability this turn, it gets power +10000 instead of +5000.
 
-AUTO [Drop]: When your vanguard is attacked, if you have a "Blue Sky Knight, Altmile" crest, COST [put this card on the bottom of your deck], and that unit gets power +10000 until end of battle. You cannot put cards with the same name as this card from drop on the bottom of your deck until end of turn.'
+AUTO [Drop]: When your vanguard is attacked, if you have a "Blue Sky Knight, Altmile" crest, COST [put this card on the bottom of your deck], and that unit gets power +10000 until end of battle. You cannot put cards with the same card name as this card from drop on the bottom of your deck until end of turn.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 3
 }
@@ -14534,12 +14535,12 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 17399
 {
-global.CardName[CardStat] = 'Knight Of Greatspear '
+global.CardName[CardStat] = 'Knight of Greatspear '
 global.CardText[CardStat] = 'Keter Sanctuary/Royal Paladin/Human
 
 CONT [Deck/Drop]: If you have a "Blue Sky Knight, Altmile" crest, this card is regarded as a grade 2.
 
-AUTO: When this unit is placed on RC, COST [Energy Blast 3], search your deck for up to one card with the same name as this unit, reveal it and put it into hand, and shuffle the deck.
+AUTO: When this unit is placed on RC, COST [Energy Blast 3], search your deck for up to one card with the same card name as this unit, reveal it and put it into hand, and shuffle the deck.
 
 AUTO [RC] Generation Break 1: When this unit attacks, this unit gets power +5000 until end of battle.
 
@@ -14551,7 +14552,7 @@ global.PersonaRide[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
-global.AttackFromVBuff[CardStat] = 5000
+global.AttackFromRBuff[CardStat] = 5000
 
 
 CardStat = 17400
@@ -14637,6 +14638,23 @@ CONT [RC]: If you have a vanguard with "Youthberk" in its card name, this unit g
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 3
 global.DCards2[CardStat] = 1
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17431
+{
+global.CardName[CardStat] = 'Disciple of Loyalty, Vento'
+global.CardText[CardStat] = 'Keter Sanctuary/Sylph
+
+[My Vanguard]: "Rezael", "Liael", or "Alden" (If you have a grade 3 or greater vanguard with "Rezael", "Liael", or "Alden" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Rezael", "Liael", or "Alden" in its card name, the following abilities are active)
+
+AUTO: When this card is discarded from hand during your ride phase, look at the top seven cards of your deck, choose up to one grade 3 or greater card without Regalis Piece or up to one card with "Mythisch" in its card name from among them, reveal it and put it into hand, and shuffle the deck.
+
+AUTO [Drop]: When your grade 3 or greater vanguard is attacked, COST [bind this card], and that unit gets power +10000 until end of that battle. This ability may only be used by a card with the same card name once a turn.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 3
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000

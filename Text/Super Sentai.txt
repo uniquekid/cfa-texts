@@ -3,12 +3,15 @@ CardStat = 16238
 global.CardName[CardStat] = 'Shinken Red, Shiba Takeru'
 global.CardText[CardStat] = 'Super Sentai/Shinkenger
 
+(STANDARD TH: You can only run this card if you do not have Super Sentai over trigger in your deck.)
+
 ACT [VC] 1/Turn: If this unit is armed, COST [Counter Blast 1], choose one of your opponent’s rear-guards, retire it, and draw a card. If you did not retire, this unit gets power +10000 until end of turn.
 
 Shinkenmaru: Many Fires Profusion - AUTO [VC] 1/Turn: When this unit attacks a grade 3 or greater unit, for each of your opponent’s open RC, choose one of your <Shinkenger> rear-guards, and that unit gets power +5000 until end of turn. If you chose three or more, this unit gets critical +1 until end of that battle.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 17
 global.PersonaRide[CardStat] = 1
+global.CardLimidet[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
@@ -88,6 +91,7 @@ global.CardName[CardStat] = 'Shinken Blue, Ikenami Ryunosuke'
 global.CardText[CardStat] = 'Super Sentai/Shinkenger
 
 (STANDARD TH: Restricted to 2.)
+(STANDARD TH: You can only run this card if you do not have Shinken Green, Winter Wind’s Dance and Combined Strength of Two, Shinken Yellow & Shinken Pink in your deck.)
 
 CONT: If you have a "Samurai Sentai Shinkenger" crest, this card gets all of the following.
 • AUTO: When this unit is placed on RC, COST [Counter Blast 1 or discard an Arms card from hand], and draw a card.
@@ -118,10 +122,13 @@ CardStat = 16246
 global.CardName[CardStat] = 'Shinken Pink, Shiraishi Mako'
 global.CardText[CardStat] = 'Super Sentai/Shinkenger
 
+(STANDARD TH: Banned.)
+
 CONT: If you have a "Samurai Sentai Shinkenger" crest, this card gets all of the following.
 • AUTO: When this unit is placed on RC, choose up to one Arms card from your drop, and put it into hand. If you put a card, choose a card from your hand, and put it into soul.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 17
+global.CardBanned[CardStat] = 1
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
@@ -368,10 +375,13 @@ CardStat = 16263
 global.CardName[CardStat] = 'Fleeting Work Leave, Sarubrother'
 global.CardText[CardStat] = 'Super Sentai/Donbrothers
 
+(STANDARD TH: You can only run this card if you do not have To Become a Manga Master, Onisister and A Multifaceted Man, Kijibrother in your deck.)
+
 CONT: If you have an "Avataro Sentai Donbrothers" crest, this card gets all of the following.
 • CONT [RC/GC]: This unit gets power +5000 / shield +5000. (Active on opponent’s turn too)'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 17
+global.CardLimidet[CardStat] = 1
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -682,7 +692,7 @@ global.CardText[CardStat] = 'Super Sentai/Gaoranger
 
 CONT: If you have a "Hyakujuu Sentai Gaoranger" crest, this card gets all of the following.
 • AUTO [RC]: At the end of the battle that this unit attacked a grade 3 or greater unit, if you did not Counter Charge this turn, COST [bind this unit], and Counter Charge 1.
-• AUTO [Drop]: When your grade 3 or greater vanguard is placed during your ride phase, you may call this unit to RC, and if your opponent’s vanguard is grade 3 or greater, this unit gets power +5000 until end of turn.'
+• AUTO [Drop]: When your grade 3 or greater vanguard is placed during your ride phase, if you do not have rear-guards with the same card name as this card, you may call this unit to RC, and if your opponent’s vanguard is grade 3 or greater, this unit gets power +5000 until end of turn.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 17
 }
@@ -697,7 +707,7 @@ global.CardText[CardStat] = 'Super Sentai/Donbrothers
 
 CONT: If you have an "Avataro Sentai Donbrothers" crest, this card gets all of the following.
 • CONT [Back Row Center RC]: If your vanguard is grade 3 or greater, this unit gets "Boost", and can intercept from the back row.
-• ACT [Drop]: If your vanguard is grade 3 or greater and you do not have a rear-guard with the same card name as this card, COST [bind a <Donbrothers> normal unit from drop], and call this card to RC.'
+• ACT [Drop]: If your vanguard is grade 3 or greater and you do not have a rear-guard with the same card name as this card, COST [bind another <Donbrothers> normal unit from drop], and call this card to back row RC.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 17
 }
@@ -725,11 +735,15 @@ CardStat = 16801
 global.CardName[CardStat] = 'Shinken Green, Winter Wind’s Dance'
 global.CardText[CardStat] = 'Super Sentai/Shinkenger
 
+(STANDARD TH: Restricted to 2.)
+(STANDARD TH: You can only run this card if you do not have Shinken Blue, Ikenami Ryunosuke and Combined Strength of Two, Shinken Yellow & Shinken Pink in your deck.)
+
 CONT: If you have a "Samurai Sentai Shinkenger" crest, this card gets all of the following.
 • AUTO [RC]: At the end of the battle that this unit attacked, if your vanguard is grade 3 or greater and it is the first battle of this turn, COST [Soul Blast 1], and stand this unit.
 • AUTO [RC] 1/Turn: When this unit attacks a grade 3 or greater unit, this unit gets power +5000 until end of turn. If your vanguard is armed, this unit gets +10000 instead of +5000.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 17
+global.CardLimidet[CardStat] = 1
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -740,14 +754,19 @@ CardStat = 16802
 global.CardName[CardStat] = 'To Become a Manga Master, Onisister'
 global.CardText[CardStat] = 'Super Sentai/Donbrothers
 
+(STANDARD TH: Restricted to 2.)
+(STANDARD TH: You can only run this card if you do not have To Become a Fleeting Work Leave, Sarubrother and A Multifaceted Man, Kijibrother in your deck.)
+
 CONT: If you have an "Avataro Sentai Donbothers" crest, this card gets all of the following.
 • AUTO: When this unit is placed on RC from hand, look at the top five cards of your deck, choose up to one normal unit with "Don Momotaro", "Sarubrother", "Inubrother", or "Kijibrother", in its card name, or up to one Festival card, from among them, reveal it and put it into hand, and shuffle your deck. If you revealed, perform "You may Counter Blast 1. If you did not Counter Blast 1, choose a card from your hand, and discard it.".
 • AUTO [RC] 1/Turn: When this unit attacks a grade 3 or greater unit, this unit gets power +5000 until end of turn. If you are in the [Festival] state, this unit gets power +10000 instead of +5000.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 17
+global.CardLimidet[CardStat] = 1
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+global.ExtendedTextBox[CardStat] = 1
 
 
 CardStat = 16803
@@ -845,7 +864,7 @@ global.CardName[CardStat] = 'Warrior of the 35th Sentai, Gokai Yellow'
 global.CardText[CardStat] = 'Super Sentai/Gokaiger
 
 CONT: If you have a "Kaizoku Sentai Gokaiger" crest, this card gets all of the following.
-• Final Wave - ACT [RC] 1/Turn: If you did not use the Final Wave ability of a card with the same name as this card during this turn, choose a Ranger Key card in your order zone with grade less than or equal to this card, and activate its Greater Power.
+• Final Wave - ACT [RC] 1/Turn: If you did not use the Final Wave ability of a card with the same card name as this card during this turn, choose a Ranger Key card in your order zone with grade less than or equal to this card, and activate its Greater Power.
 • CONT [RC]: If your order zone has four or more Ranger Key cards, this unit gets power +5000. (Active on opponent’s turn too)'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 17
@@ -1120,12 +1139,15 @@ CardStat = 16829
 global.CardName[CardStat] = 'Super Sentai'
 global.CardText[CardStat] = 'Super Sentai/Super Sentai/Over Trigger
 
+(STANDARD TH: You can only run this card if you do not have Shinken Red, Shiba Takeru in your deck.)
+
 Additional Effect - Choose a card from your drop, put it into hand, and one crest 1/Fight ability can activate twice during this fight.'
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 17
-global.CardCopies[CardStat] = 1
-}
 global.TriggerUnit[CardStat] = 6
+global.CardCopies[CardStat] = 1
+global.CardLimidet[CardStat] = 1
+}
 global.PowerStat[CardStat] = 5000
 global.DefensePowerStat[CardStat] = 50000
 
@@ -1150,11 +1172,14 @@ CardStat = 16841
 global.CardName[CardStat] = 'Combined Strength of Two, Shinken Yellow & Shinken Pink'
 global.CardText[CardStat] = 'Super Sentai/Shinkenger
 
+(STANDARD TH: You can only run this card if you do not have Shinken Blue, Ikenami Ryunosuke and Shinken Green, Winter Wind’s Dance in your deck.)
+
 CONT: If you have a "Samurai Sentai Shinkenger" crest, this card gets all of the following.
 • AUTO: When this unit is placed on RC, COST [Counter Blast 1], search your deck for up to one Arms card, put it into hand, and shuffle the deck.
 • AUTO [Back Row Center RC]: When the attack that this unit boosted hits, COST [put this unit into soul], choose a normal unit from drop with the same card name as your vanguard, and put that card into hand.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 17
+global.CardLimidet[CardStat] = 1
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
@@ -1195,9 +1220,12 @@ CardStat = 16844
 global.CardName[CardStat] = 'Silly Little Duo, Sarubrother & Onisister'
 global.CardText[CardStat] = 'Super Sentai/Donbrothers
 
+(STANDARD TH: Banned.)
+
 ACT [RC]: COST [Put this unit into soul], choose one of your units, and that unit gets power +5000 until end of turn.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 17
+global.CardBanned[CardStat] = 1
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
@@ -1261,7 +1289,7 @@ CardStat = 16849
 global.CardName[CardStat] = 'Protecting Young Master, Shinken Green & Shinken Blue'
 global.CardText[CardStat] = 'Super Sentai/Shinkenger
 
-AUTO [RC]: When this unit attacks, if you have four or more cards in your damage zone, COST [discard a card from hand], and this unit gets power +15000 until end of battle.'
+AUTO [RC]: When this unit attacks, if you and your opponent have four or more cards in your damage zone, COST [discard a card from hand], and this unit gets power +15000 until end of battle.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 17
 global.PersonaRide[CardStat] = 1
@@ -1404,10 +1432,283 @@ CardStat = 16907
 global.CardName[CardStat] = 'A Multifaceted Man, Kijibrother'
 global.CardText[CardStat] = 'Super Sentai/Donbrothers
 
+(STANDARD TH: You can only run this card if you do not have To Become a Fleeting Work Leave, Sarubrother and To Become a Manga Master, Onisister.)
+
 CONT: If you have an "Avataro Sentai Donbothers" crest, this card gets all of the following.
 • AUTO [RC]: When this unit boosts, if you are in the [Festival] state, this unit gets power +5000 until end of that battle. At the end of the battle, return this unit to hand. (This effect is mandatory)'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 17
+global.CardLimidet[CardStat] = 1
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17451
+{
+global.CardName[CardStat] = 'The Burning Flame Element! The Red Mage, MagiRed'
+global.CardText[CardStat] = 'Super Sentai/Magiranger
+
+Red Fire - CONT [VC]: During your turn, you may play up to two normal orders, you may only play Spell cards and Regalis Piece, and you cannot play orders with the same card name as orders you played this turn.
+
+AUTO [VC] 1/Turn: When this unit attacks, COST [Counter Blast 1], choose one of your rear-guards, and stand it. If you played two or more orders this turn, choose a rear-guard in the same column as the unit stand by this ability, and stand that unit.
+
+Overflowing Courage Changes Into Magic - AUTO [VC] 1/Turn: When you play a normal order, if it is the second time you played an order this turn, COST [Soul Blast 1], choose one of your opponent’s rear-guards, retire that unit, and if you persona rode this turn, this unit gets drive +1 until end of turn.'
+global.UnitGrade[CardStat] = 3
+global.DCards[CardStat] = 17
+global.PersonaRide[CardStat] = 1
+}
+global.PowerStat[CardStat] = 13000
+global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17452
+{
+global.CardName[CardStat] = 'Kai Ozu, MagiRed'
+global.CardText[CardStat] = 'Super Sentai/Magiranger
+
+AUTO: When this unit is placed by riding from "Courageous High Schooler, MagiRed", choose up to one Spell card from your drop, and put it into hand.
+
+CONT [RC]: If you played a normal order this turn, this unit gets power +5000.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 17
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17453
+{
+global.CardName[CardStat] = 'Courageous High Schooler, MagiRed'
+global.CardText[CardStat] = 'Super Sentai/Magiranger
+
+AUTO: When this unit is placed by riding from "Mahou Sentai Magiranger", COST [say Magical Transformation, Maagi Magi Magiiro!], draw a card, you get a "Mahou Sentai Magiranger" crest, search your deck for up to one Spell card, reveal it and put it into hand, and shuffle your deck.
+
+CONT [RC]: If you played a normal order this turn, this unit gets power +2000.
+
+(You will be prompted to get the crest upon ride.)
+
+(Hold TAB to view the related card.)'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 17
+global.AnotherSide[CardStat] = 17455
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
+global.TokenSummoner[CardStat] = 17455
+global.TokenSummoner2[CardStat] = 2
+global.TokenSummonerPosition[CardStat] = 'V'
+global.TokenSummonerQuantity[CardStat] = 1
+
+
+CardStat = 17454
+{
+global.CardName[CardStat] = 'Mahou Sentai Magiranger'
+global.CardText[CardStat] = 'Super Sentai/Magiranger
+
+AUTO [VC]: When you Stand Up!!, you become a Sentai! (When you become a Sentai, put a <Mecha> from your hand or deck face up into your ride deck. If you put from deck, shuffle the deck. If you put from hand, draw a card.)
+
+AUTO: When this unit is rode upon, if you went second, draw a card.'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 17
+}
+global.PowerStat[CardStat] = 0
+global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17456
+{
+global.CardName[CardStat] = 'Magiking'
+global.CardText[CardStat] = 'Super Sentai/Mecha/MagiMachine
+
+CONT: Mecha (You may only have up to one card with "CONT: Mecha" in a deck, and you cannot normal ride this card.)
+
+Magical Climax! King Calibur Magic Slash! - AUTO [VC] 1/Turn: When this unit attacks, COST [say Checkmate!], and this unit gets critical +1 until end of turn.
+
+AUTO [VC]: At the end of your turn, put this card face up into your ride deck, choose a "The Burning Flame Element! The Red Mage, MagiRed" from soul, and ride it as rest.'
+global.UnitGrade[CardStat] = 4
+global.DCards[CardStat] = 17
+global.CardCopies[CardStat] = 1
+}
+global.PowerStat[CardStat] = 13000
+global.DefensePowerStat[CardStat] = 0
+global.AttackFromVBuff[CardStat] = 10000
+
+
+CardStat = 17457
+{
+global.CardName[CardStat] = 'The Galloping Thunder Element! The Yellow Mage, MagiYellow'
+global.CardText[CardStat] = 'Super Sentai/Magiranger
+
+CONT: If you have a "Mahou Sentai Magiranger" crest, this card gets all of the following.
+• AUTO: When this unit is placed on RC, COST [Counter Blast 1], look at the top five cards of your deck, choose up to one Spell card from among them, reveal it and put it into hand, and shuffle the deck. If you did not reveal, Counter Charge 1.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 17
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17458
+{
+global.CardName[CardStat] = 'The Shaking Water Element! The Blue Mage, MagiBlue'
+global.CardText[CardStat] = 'Super Sentai/Magiranger
+
+CONT: If you have a "Mahou Sentai Magiranger" crest, this card gets all of the following.
+• AUTO [Soul]: When you play a normal order, if your vanguard is grade 2 or greater and you do not have a rear-guard with the same card name as this card, COST [Energy Blast 2], and call this card to RC.
+• AUTO [Front Row Left RC]: At the end of the battle that this unit attacked, if you played a normal order this turn, COST [put this unit into soul], and draw a card.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 17
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17459
+{
+global.CardName[CardStat] = 'The Blowing Wind Element! The Pink Mage, MagiPink'
+global.CardText[CardStat] = 'Super Sentai/Magiranger
+
+CONT: If you have a "Mahou Sentai Magiranger" crest, this card gets all of the following.
+• AUTO [RC]: At the end of your turn, if you played a normal order this turn, and you do not have any other units with "MagiPink" in their card names, COST [Soul Blast 1], and return this card to hand.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 17
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17460
+{
+global.CardName[CardStat] = 'The Howling Earth Element! The Green Mage, MagiGreen'
+global.CardText[CardStat] = 'Super Sentai/Magiranger
+
+CONT: If you have a "Mahou Sentai Magiranger" crest, this card gets all of the following.
+• AUTO: When this unit is placed on RC, COST [Counter Blast 1 & Discard a card from hand], choose a Spell card from drop, and put it into hand.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 17
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17461
+{
+global.CardName[CardStat] = 'Magiiro Magika'
+global.CardText[CardStat] = 'Super Sentai/Normal Order/Spell
+
+Play this card if you have a <Magiranger> vanguard!
+
+Look at the top three cards of your deck, choose up to one Spell card from among them, reveal it and put it into hand, and shuffle the deck. If you did not reveal, draw a card.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 17
+global.CardInClan[CardStat] = 30
+}
+global.PowerStat[CardStat] = 0
+global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17462
+{
+global.CardName[CardStat] = 'Ji Jijiru'
+global.CardText[CardStat] = 'Super Sentai/Normal Order/Spell
+
+Play this card if you have a <Magiranger> vanguard!
+
+Look at the top five cards of your deck, choose up to one unit card with grade less than or equal to your vanguard from among them, call it to RC, and shuffle the deck.'
+global.UnitGrade[CardStat] = 3
+global.DCards[CardStat] = 17
+global.CardInClan[CardStat] = 30
+}
+global.PowerStat[CardStat] = 0
+global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17463
+{
+global.CardName[CardStat] = 'Jinga Majuna'
+global.CardText[CardStat] = 'Super Sentai/Magiranger
+
+CONT: Sentinel.
+
+AUTO: When this unit is put on GC, choose one of your units, and it cannot be hit until end of that battle. If your hand has two or more cards, choose a card from hand, and discard it.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 17
+}
+global.PowerStat[CardStat] = 6000
+global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17464
+{
+global.CardName[CardStat] = 'Overflowing Courage Changes Into Magic'
+global.CardText[CardStat] = 'Super Sentai/Magiranger/Over Trigger
+
+Additional Effect - Choose one of your units, and it gets power +100 Million until end of turn!'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 17
+global.TriggerUnit[CardStat] = 6
+global.CardCopies[CardStat] = 1
+}
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 50000
+
+
+CardStat = 17465
+{
+global.CardName[CardStat] = 'Time for the Finisher!!    '
+global.CardText[CardStat] = 'Super Sentai/Magiranger/Critical Trigger
+
+CONT: You may have up to eight "Time for the Finisher!!" in a deck.'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 17
+global.TriggerUnit[CardStat] = 2
+global.CardCopies[CardStat] = 8
+}
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 15000
+
+
+CardStat = 17466
+{
+global.CardName[CardStat] = 'We Are Super Sentai  '
+global.CardText[CardStat] = 'Super Sentai/Magiranger/Draw Trigger
+
+CONT: You may have up to eight "We Are Super Sentai" in a deck.'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 17
+global.TriggerUnit[CardStat] = 1
+global.CardCopies[CardStat] = 8
+}
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17467
+{
+global.CardName[CardStat] = 'Time to Call on Reinforcements  '
+global.CardText[CardStat] = 'Super Sentai/Magiranger/Front Trigger
+
+CONT: You may have up to eight "Time to Call on Reinforcements" in a deck.'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 17
+global.TriggerUnit[CardStat] = 5
+global.CardCopies[CardStat] = 8
+}
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 15000
+
+
+CardStat = 17468
+{
+global.CardName[CardStat] = 'It’s Morphin Time!    '
+global.CardText[CardStat] = 'Super Sentai/Magiranger/Heal Trigger
+
+(You may only have up to four cards with "HEAL" in a deck.)'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 17
+global.TriggerUnit[CardStat] = 4
+global.CardCopies[CardStat] = 8
+}
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 15000
