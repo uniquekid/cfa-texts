@@ -3646,9 +3646,9 @@ CardStat = 10742
 global.CardName[CardStat] = 'Sage of Elixir, Eliron'
 global.CardText[CardStat] = 'Keter Sanctuary/Giant
 
-AUTO: When this unit is rode upon by "Sage of Robust, Stogron", you declare either normal unit or trigger unit, and reveal the top card of your deck. You may put it into your hand if you revealed a card type you declared. If you did not put it into your hand, put that revealed card into your soul or on the top of your deck.
+AUTO: When this unit is rode upon by "Sage of Robust, Stogron", you declare either normal unit or trigger unit, and reveal the top card of your deck. If you revealed the card type you declared, you may put it into your hand. If you did not put a card into your hand, put that revealed card into the soul or on the top of the deck.
 
-AUTO: When this unit is placed on RC, if you have a vanguard with "Solrairon" in its card name, choose up to one normal unit from your hand, and reveal it. If you revealed a card, draw a card, and put that revealed card on the top of your deck.'
+AUTO: When this unit is placed on RC, if you have a vanguard with "Solrairon" in its card name, choose up to one normal unit from your hand, and reveal it. If you revealed a card, draw a card, and put that revealed card on the top of the deck.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 3
 }
@@ -12316,7 +12316,7 @@ CardStat = 15603
 global.CardName[CardStat] = 'Mofugaon'
 global.CardText[CardStat] = 'Keter Sanctuary/High Beast
 
-AUTO: When this unit is put on GC, if your vanguard’s grade is less than your opponent’s vanguard’s grade, or your opponent’s vanguard is grade 3 or greater, this unit gets shield+5000 until end of that battle. If your drop has five or more <High Beast>, it gets shield +10000 instead of +5000.'
+AUTO: When this unit is put on GC, if your vanguard’s grade is less than your opponent’s vanguard’s grade, or your opponent’s vanguard is grade 3 or greater, this unit gets shield +5000 until end of that battle. If your drop has five or more <High Beast>, it gets shield +10000 instead of +5000.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 3
 }
@@ -14661,3 +14661,17 @@ global.DCards[CardStat] = 3
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17495
+{
+global.CardName[CardStat] = 'Card Game Festival 2026 in Singapore   '
+global.CardText[CardStat] = 'Keter Sanctuary/Human
+
+(This card cannot be included in a deck.)'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 3
+global.CardBanned[CardStat] = 1
+}
+global.PowerStat[CardStat] = 2026
+global.DefensePowerStat[CardStat] = 2011
