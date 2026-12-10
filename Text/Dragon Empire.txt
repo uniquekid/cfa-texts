@@ -2645,7 +2645,7 @@ global.CardText[CardStat] = 'Dragon Empire/Flame Dragon
 
 CONT [RC]: During your turn, if your VC has two or more Arms, this unit gets power +5000.
 
-ACT [RC]: If there is an Arms card on your VC, COST [retire this unit], choose an Arms card from your hand or drop, and Arm it to one of your vanguards. If you Armed a card, you cannot Arm your vanguard until end of turn.'
+ACT [RC]: If your VC has an Arms, COST [retire this unit], choose an Arms card from your hand or drop, and Arm it to one of your vanguards. If you Armed a card, you cannot Arm your vanguard until end of turn.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
@@ -7598,7 +7598,7 @@ CardStat = 13527
 global.CardName[CardStat] = 'Comminute Spin Dragon'
 global.CardText[CardStat] = 'Dragon Empire/Dragonman
 
-ACT [RC] 1/Turn: COST [Energy Blast 3], until end of turn, this unit gets "Boost" and power +5000.'
+ACT [RC] 1/Turn: COST [Energy Blast 3], until end of turn, this unit gets "Boost", and power +5000.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
 }
@@ -13398,6 +13398,35 @@ global.CardText[CardStat] = 'Dragon Empire/Prayer Dragon
 ACT [Drop]: COST [Energy Blast 3], and call this card to RC. This ability may only be used by a card with the same card name once a turn.
 AUTO: When this card becomes an originalDress, COST [Soul Blast 1 card with "Nirvana" in its card name], Counter Charge 1, choose one of this cards outerDress units, and until end of your opponent’s next turn, it cannot be chosen by your opponent’s card effects. 
 CONT [RC/GC]: This unit gets "Boost", and shield +5000.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 1
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17492
+{
+global.CardName[CardStat] = 'Card Game Festival 2026 in Singapore'
+global.CardText[CardStat] = 'Dragon Empire/Human
+
+(This card cannot be included in a deck.)'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 1
+global.CardBanned[CardStat] = 1
+}
+global.PowerStat[CardStat] = 2026
+global.DefensePowerStat[CardStat] = 2011
+
+
+CardStat = 17501
+{
+global.CardName[CardStat] = 'Spartan Axe Dragon'
+global.CardText[CardStat] = 'Dragon Empire/Wind Dragon
+
+[My Vanguard]: "Varga" (If you have a grade 3 or greater vanguard with "Varga" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Varga" in its card name, the following abilities are active)
+AUTO: When this unit is placed on RC other than during the battle phase, COST [Counter Blast 1 or Energy Blast 3], look at the top seven cards of your deck, choose up to one non-sentinel normal unit with a different card name from this unit from among them, reveal it, put it into hand if it has "Varga" in its card name, and call it to RC if it does not have "Varga" in its card name and its grade is less than or equal to your vanguard’s grade. Shuffle the deck.
+CONT [Front Row RC]: If your vanguard is grade 3 or greater, this unit cannot be retired by your card effects, and gets power+5000. If your opponent’s vanguard is grade 3 or greater, it gets power +10000 instead of +5000. (Active on opponent’s turn too)'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
 }

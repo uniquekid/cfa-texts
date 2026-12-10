@@ -89,7 +89,7 @@ CardStat = 8259
 global.CardName[CardStat] = 'Looting Petal Stomalia'
 global.CardText[CardStat] = 'Stoicheia/Bioroid
 
-ACT [RC] 1/Turn: COST [Counter Blast 1 & Soul Blast 1], and until end of turn, this unit gets "Boost" and power +5000.'
+ACT [RC] 1/Turn: COST [Counter Blast 1 & Soul Blast 1], and until end of turn, this unit gets "Boost", and power +5000.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 4
 }
@@ -3369,7 +3369,7 @@ CardStat = 10685
 global.CardName[CardStat] = 'Genius Wise Wolf, Granfia'
 global.CardText[CardStat] = 'Stoicheia/Warbeast
 
-CONT [VC]: If there a Plant token is on your RC, and your soul has a "Future Suzerain, Granfia", when you would ride a grade 3 card with "Granfia" in its card name from your ride deck, you can ride without discarding a card from your hand.'
+CONT [VC]: If your RC has a Plant token, and your soul has a "Future Suzerain, Granfia", when you would ride a grade 3 card with "Granfia" in its card name from your ride deck, you can ride without discarding a card from hand.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 4
 }
@@ -9011,7 +9011,7 @@ CardStat = 14073
 global.CardName[CardStat] = 'Heavy Spike Grizzly'
 global.CardText[CardStat] = 'Stoicheia/High Beast
 
-CONT [RC]: During your turn, if you have a grade 3 or greater vanguard with "Skyruler" in its card name, and your drop has ten or more cards, this unit gets "Boost" and power +5000.'
+CONT [RC]: During your turn, if you have a grade 3 or greater vanguard with "Skyruler" in its card name, and your drop has ten or more cards, this unit gets "Boost", and power +5000.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 4
 }
@@ -12936,3 +12936,17 @@ global.ExtendedTextBox[CardStat] = 1
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17496
+{
+global.CardName[CardStat] = 'Card Game Festival 2026 in Singapore    '
+global.CardText[CardStat] = 'Stoicheia/Human
+
+(This card cannot be included in a deck.)'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 4
+global.CardBanned[CardStat] = 1
+}
+global.PowerStat[CardStat] = 2026
+global.DefensePowerStat[CardStat] = 2011

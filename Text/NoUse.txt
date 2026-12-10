@@ -1,6 +1,6 @@
 n = x
 
-global.AllCard = 17472
+global.AllCard = 17501
 
 global.Versia = 408
 global.GameUpdateText = 'NEW FEATURES:
@@ -1692,22 +1692,13 @@ CONT: You can only ride grade 3 or greater <Gokaiger> or <GokaiGalleon> cards.
 
 Final Wave - ACT 1/Turn: COST [Discard a card from your hand], choose a "Ranger Key - Gokaiger" in your order zone, and activate its Greater Power.
 
-Pirate Combination - ACT 1/Fight: If your order zone has four or more Ranger Key cards, COST [say Pirate Combination], choose up to one <GokaiGalleon> from your ride deck, and ride that card as stand.
-
-(SHIFT + left click to call tokens.)
-
-(Hold TAB to view the related card.)'
+Pirate Combination - ACT 1/Fight: If your order zone has four or more Ranger Key cards, COST [say Pirate Combination], choose up to one <GokaiGalleon> from your ride deck, and ride that card as stand.'
 global.UnitGrade[CardStat] = 0
 global.CardInClan[CardStat] = 29
-global.AnotherSide[CardStat] = 16828
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
-global.TokenSummoner[CardStat] = 16828
-global.TokenSummonerPosition[CardStat] = 'SHIFT'
-global.TokenSummonerQuantity[CardStat] = 1
 global.CardInClan[CardStat] = 29
-global.AnotherSide[CardStat] = 16828
 
 
 // a in Sentai is Cyrillic
@@ -2282,7 +2273,7 @@ Evolve: Diego (It can evolve if there are three corresponding Arcanas while this
 
 CONT: During your turn, the unit with this card as persona gauge gets "AUTO: When this unit attacks, choose from one of the [Skill] of this unit’s persona gauges, and use it.", and if your opponent’s vanguard is grade 3 or greater, it also gets power +5000.
 
-[Skill] Garula - COST [Energy Blast 1], and this unit gets power +5000 until end of that battle. If your opponent’s vanguard is grade 3 or greater, it also gets power+5000.
+[Skill] Garula - COST [Energy Blast 1], and this unit gets power +5000 until end of that battle. If your opponent’s vanguard is grade 3 or greater, it also gets power +5000.
 
 [Skill] Recarm - COST [Energy Blast 2], choose a non-sentinel <Phantom Thieves of Hearts> with a different card name from this unit from your drop, and call it to an open RC. 
 (Hold TAB to view the related card.)'
@@ -2292,8 +2283,8 @@ global.AnotherSide[CardStat] = 17029
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
-global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+global.TokenInHand[CardStat] = 1
 
 
 CardStat = 17029
@@ -3751,6 +3742,26 @@ CONT: You can only ride grade 3 or greater cards with <Magiranger> or <MagiMachi
 AUTO 1/Turn: When you play an order during your turn, if your opponent’s vanguard is grade 3 or greater, you get "All of your front row units get power +5000." until end of turn.
 
 Majin Fusion - AUTO 1/Fight: At the end of the battle that your vanguard attacked a grade 3 or greater unit, if you played two or more orders this turn, COST [say Maagi Giruma Magi Jinga!, and choose two cards from hand, and discard them], choose a <MagiMachine> from your ride deck, ride that card as stand, and that unit gets drive -1 until end of turn.'
+global.UnitGrade[CardStat] = 0
+global.CardInClan[CardStat] = 29
+}
+global.PowerStat[CardStat] = 0
+global.DefensePowerStat[CardStat] = 0
+
+
+// a in Sentai is Cyrillic
+CardStat = 17477
+{
+global.CardName[CardStat] = 'Ninpuu Sentаi Hurricaneger'
+global.CardText[CardStat] = 'Crest
+
+CONT: You can only ride grade 3 or greater cards with <Hurricaneger> or <Shinobi Machine>.
+
+CONT: During your turn, all of your non-<Hurricaneger> units placed from your Ninja Shadow gauge lose all of their original abilities, and their original power becomes 0.
+
+CONT: During your turn, if your opponent’s vanguard is grade 3 or greater, your front row <Hurricaneger> rear-guards placed from your Ninja Shadow gauge get power +5000.
+
+Ninpu Combine - ACT 1/Fight: If your vanguard is grade 3 or greater and did not ride from a grade 2 this turn and you have five or more rear-guards with different card names, COST [say Ninpu Combine], choose a <Shinobi Machine> from your ride deck, and ride that card as stand.'
 global.UnitGrade[CardStat] = 0
 global.CardInClan[CardStat] = 29
 }
