@@ -939,9 +939,7 @@ AUTO: When this unit is placed by riding from "Kaizoku Sentai Gokaiger", COST [s
 
 (You will be prompted to get the token upon ride.)
 
-(Hold TAB to view the related card.)
-
-(SHIFT + left click crest to call tokens.)'
+(Hold TAB to view the related card.)'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 17
 global.AnotherSide[CardStat] = 16826
@@ -1117,6 +1115,10 @@ global.DCards[CardStat] = 17
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
+global.TokenSummoner[CardStat] = 16828
+global.TokenSummonerPosition[CardStat] = 'RodeUpon'
+global.TokenSummonerRodeUponNumber[CardStat] = 16814
+global.TokenSummonerQuantity[CardStat] = 1
 
 
 CardStat = 16825
@@ -1336,7 +1338,7 @@ global.CardText[CardStat] = 'Super Sentai/Donbrothers/Critical Trigger
 
 CONT: Strikeout (You may only have up to four cards with "CONT: Strikeout" in a deck.)
 
-AUTO [RC]: At the end of the battle this unit boosted, COST [put this unit into your soul], choose one of your units, and it gets power+2000 until end of turn.'
+AUTO [RC]: At the end of the battle this unit boosted, COST [put this unit into your soul], choose one of your units, and it gets power +2000 until end of turn.'
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 17
 global.TriggerUnit[CardStat] = 2
@@ -1703,6 +1705,291 @@ CardStat = 17468
 {
 global.CardName[CardStat] = 'It’s Morphin Time!    '
 global.CardText[CardStat] = 'Super Sentai/Magiranger/Heal Trigger
+
+(You may only have up to four cards with "HEAL" in a deck.)'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 17
+global.TriggerUnit[CardStat] = 4
+global.CardCopies[CardStat] = 8
+}
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 15000
+
+
+CardStat = 17473
+{
+global.CardName[CardStat] = 'The Wind Howls, The Sky Rages! Air Ninja, HurricaneRed'
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger
+
+ACT [VC] 1/Turn: COST [Energy Blast any number], and choose one of your Ninja Shadow gauge for each Energy Blast 1 paid for this cost, and call those chosen cards to open RC.
+
+Super Ninpou: Shadow Dance - AUTO [VC] 1/Turn: When this unit attacks, COST [Counter Blast 1], choose up to two of your rear-guards, put them face down as your Ninja Shadow gauge, choose up to two of your Ninja Shadow gauge, and call them to RC in the same column.'
+global.UnitGrade[CardStat] = 3
+global.DCards[CardStat] = 17
+global.PersonaRide[CardStat] = 1
+}
+global.PowerStat[CardStat] = 13000
+global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17474
+{
+global.CardName[CardStat] = 'The Mighty Ninja, HurricaneRed'
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger
+
+AUTO: When this unit is placed by riding from "Ninja of the Hayate Way Academy, HurricaneRed", look at the top three cards of your deck, choose up to one card from among them, put the chosen card face down as your Ninja Shadow gauge, and shuffle your deck.
+
+ACT [VC] 1/Turn: COST [Choose a "Ninja of the Hayate Way Academy, HurricaneRed" from soul, and put it face down as your Shadow Ninja gauge], choose a card from your Ninja Shadow gauge, and call it to RC. At the end of the turn, put the unit called by this ability face down as your Ninja Shadow gauge.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 17
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17475
+{
+global.CardName[CardStat] = 'Ninja of the Hayate Way Academy, HurricaneRed'
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger
+
+AUTO: When this unit is placed by riding from "Ninpuu Sentai HurricaneRed", COST [say Ninpuu, Shinobi Change], draw a card, you get a "Ninpuu Sentai Hurricaneger" crest, search your deck or hand for up to one Hayata Way Ninja Academy card, reveal it and put it into your order zone, and shuffle your deck. If you put from hand, draw a card.
+
+AUTO [RC]: At the end of the battle that this unit boosted, if you have a <Hurricaneger> or <Shinobi Machine> vanguard, put this card face down as your Ninja Shadow gauge, Energy Charge 1, and you cannot use the original AUTO abilities of cards with the same card name as this card until end of turn.
+
+(You will be prompted to get the crest upon ride.)
+
+(Hold TAB to view the related card.)'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 17
+global.AnotherSide[CardStat] = 17477
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
+global.TokenSummoner[CardStat] = 17477
+global.TokenSummonerPosition[CardStat] = 'V'
+global.TokenSummonerQuantity[CardStat] = 1
+
+
+CardStat = 17476
+{
+global.CardName[CardStat] = 'Ninpuu Sentai Hurricaneger'
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger
+
+AUTO [VC]: When you Stand Up!!, you become a Sentai! (When you become a Sentai, put a <Mecha> from your hand or deck face up into your ride deck. If you put from deck, shuffle the deck. If you put from hand, draw a card.)
+
+AUTO: When this unit is rode upon, if you went second, draw a card.'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 17
+}
+global.PowerStat[CardStat] = 0
+global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17478
+{
+global.CardName[CardStat] = 'Senpujin'
+global.CardText[CardStat] = 'Super Sentai/Mecha/Shinobi Machine
+
+CONT: Mecha (You may only have up to one card with "CONT: Mecha" in a deck, and you cannot normal ride this card.)
+
+Super Ninpou: Shadow Splitting Ghoul Slash - AUTO [VC]: When this unit attacks, COST [Counter Blast 1 & say Super Ninpou: Shadow Splitting Slash], put any amount of your rear-guards face down as your Ninja Shadow gauge, choose any amount of your Ninja Shadow gauge, and call them to RC.
+
+AUTO [VC]: At the end of your turn, put this card face up into your ride deck, choose a "The Wind Howls, The Sky Rages! Air Ninja, HurricaneRed" from soul, and ride it as rest.'
+global.UnitGrade[CardStat] = 4
+global.DCards[CardStat] = 17
+global.CardCopies[CardStat] = 1
+}
+global.PowerStat[CardStat] = 13000
+global.DefensePowerStat[CardStat] = 0
+global.AttackFromVBuff[CardStat] = 10000
+
+
+CardStat = 17479
+{
+global.CardName[CardStat] = 'The Earth Trembles, The Flowers Sing! Land Ninja, HurricaneYellow'
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger
+
+CONT: If you have a "Ninpuu Sentai Hurricaneger" crest, this card gets all of the following.
+• AUTO: When this card is discarded from hand during your turn, put this card face down as your Ninja Shadow gauge.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 17
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17480
+{
+global.CardName[CardStat] = 'The Gentle Ninja, HurricaneYellow'
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger
+
+CONT: If you have a "Ninpuu Sentai Hurricaneger" crest, this card gets all of the following.
+• ACT [RC] 1/Turn: COST [Counter Blast 1], look at the top five cards of your deck, choose up to one card from among them, and put that chosen card face down as your Ninja Shadow gauge.
+• CONT [RC]: If this unit was placed on RC from your Ninja Shadow gauge this turn, during the battle that this unit attacks, your opponent cannot intercept.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 17
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17481
+{
+global.CardName[CardStat] = 'The Water Dances, The Waves Jump! Water Ninja, HurricaneBlue'
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger
+
+CONT: If you have a "Ninpuu Sentai Hurricaneger" crest, this card gets all of the following.
+• AUTO [RC]: At the end of the battle that this unit boosted, COST [put two <Hurricaneger> rear-guards in the same column as this unit face down as your Ninja Shadow gauge], draw a card, and until end of turn, you cannot activate the AUTO abilities with the same card name as this card.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 17
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17482
+{
+global.CardName[CardStat] = 'The Steadfast Ninja, HurricaneBlue'
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger
+
+CONT: If you have a "Ninpuu Sentai Hurricaneger" crest, this card gets all of the following.
+• AUTO [RC]: At the end of the battle that this unit boosted, put it face down as your Ninja Shadow gauge.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 17
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17483
+{
+global.CardName[CardStat] = 'Shadow Body Duplication, HurricaneYellow'
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger
+
+CONT [GC]: If you have a "Hayate Way Ninja Academy" in your order zone, this unit gets shield +5000.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 17
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17484
+{
+global.CardName[CardStat] = 'Super Ninpou: Shadow Dance'
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger
+
+CONT: Sentinel.
+
+AUTO: When this unit is put on GC, choose one of your units, and it cannot be hit until end of that battle. If your hand has two or more cards, choose a card from hand, and discard it.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 17
+}
+global.PowerStat[CardStat] = 6000
+global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17485
+{
+global.CardName[CardStat] = 'Hayate Way Ninja Academy'
+global.CardText[CardStat] = 'Super Sentai/Set Order/Ninja Academy
+
+CONT: You may only have one "Hayate Way Ninja Academy" in a deck.
+CONT [Order Zone]: You have Ninja Shadow gauge.
+ACT [Order Zone]: COST [rest this card], choose up to two cards from your circles other than VC, and put them face down as your Ninja Shadow gauge. If you put two, draw a card.
+AUTO [Order Zone] 1/Turn: At the beginning of your ride phase, if your vanguard is grade 3 or greater, COST [discard a card from hand], choose a card from your Ninja Shadow gauge, and put it into soul. If the card put to soul by this ability has the same card name as your vanguard, activate persona ride, and until end of turn, you cannot activate persona ride by other abilities, and you cannot normal ride.
+(Hold SHIFT to put Ninja Shadow gauges face down under this order or right click cards under this order to flip face down)
+(SHIFT + left click to activate persona ride)'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 17
+global.CardInClan[CardStat] = 30
+global.PersonaRideAct[CardStat] = 1
+global.CardCopies[CardStat] = 1
+}
+global.PowerStat[CardStat] = 0
+global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17486
+{
+global.CardName[CardStat] = 'Super Ninpou: Running on Water'
+global.CardText[CardStat] = 'Super Sentai/Blitz Order/Super Ninpou
+
+Play this card if you have a "Ninpuu Sentai Hurricaneger" crest with COST [discard a Ninja Shadow gauge]!
+
+Choose one of your opponent’s rear-guards, and that unit gets power -5000 until end of turn.'
+global.UnitGrade[CardStat] = 3
+global.DCards[CardStat] = 17
+global.CardInClan[CardStat] = 30
+}
+global.PowerStat[CardStat] = 0
+global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17487
+{
+global.CardName[CardStat] = 'Super Ninpou: Sky Dash'
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger/Over Trigger
+
+Additional Effect - Choose one of your units, and it gets power +100 Million until end of turn!'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 17
+global.TriggerUnit[CardStat] = 6
+global.CardCopies[CardStat] = 1
+}
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 50000
+
+
+CardStat = 17488
+{
+global.CardName[CardStat] = 'Time for the Finisher!!     '
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger/Critical Trigger
+
+CONT: You may have up to eight "Time for the Finisher!!" in a deck.'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 17
+global.TriggerUnit[CardStat] = 2
+global.CardCopies[CardStat] = 8
+}
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 15000
+
+
+CardStat = 17489
+{
+global.CardName[CardStat] = 'We Are Super Sentai   '
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger/Draw Trigger
+
+CONT: You may have up to eight "We Are Super Sentai" in a deck.'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 17
+global.TriggerUnit[CardStat] = 1
+global.CardCopies[CardStat] = 8
+}
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17490
+{
+global.CardName[CardStat] = 'Time to Call on Reinforcements   '
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger/Front Trigger
+
+CONT: You may have up to eight "Time to Call on Reinforcements" in a deck.'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 17
+global.TriggerUnit[CardStat] = 5
+global.CardCopies[CardStat] = 8
+}
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 15000
+
+
+CardStat = 17491
+{
+global.CardName[CardStat] = 'It’s Morphin Time!     '
+global.CardText[CardStat] = 'Super Sentai/Hurricaneger/Heal Trigger
 
 (You may only have up to four cards with "HEAL" in a deck.)'
 global.UnitGrade[CardStat] = 0

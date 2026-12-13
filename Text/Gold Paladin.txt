@@ -2244,10 +2244,12 @@ CardStat = 2895
 global.CardName[CardStat] = 'Sleimy'
 global.CardText[CardStat] = 'Gold Paladin/High Beast
 
-AUTO [RC] Generation Break 1 (This ability is active if you have one or more face up G units in total on your VC or G zone): [Retire this unit] At the beginning of the guard step of the battle that your vanguard is attacked, if the number of other rear-guards you have is three or more, you may pay the cost. If you do, look at three cards from the top of your deck, search for up to one card from among them, call it to GC as rest, and shuffle your deck.'
+AUTO [RC] Generation Break 1 (This ability is active if you have one or more face up G units in total on your VC or G zone): [Retire this unit] At the beginning of the guard step of the battle that your vanguard was attacked, if the number of other rear-guards you have is three or more, you may pay the cost. If you do, look at three cards from the top of your deck, search for up to one card from among them, call it to GC as rest, and shuffle your deck.'
 global.UnitGrade[CardStat] = 1
 global.CardInClan[CardStat] = 5
 }
+global.PowerStat[CardStat] = 6000
+global.DefensePowerStat[CardStat] = 5000
 
 
 CardStat = 2896
@@ -3015,12 +3017,13 @@ global.CardText[CardStat] = 'Gold Paladin/Cosmo Dragon
 
 Stride.
 
-AUTO [VC] Unite: [Counter Blast 1 & Choose a face down card named "Golden Dragon, Glorious Reigning Dragon" from your G zone, and turn it face up & Choose two of your rear-guards, and put them on the bottom of your deck in any order] When this unit attacks, you may pay the cost. If you do, look at seven cards from the top of your deck, search for up to the same number of cards from among them as the number of face up cards in your G zone, call them to separate RC, shuffle your deck, and if you called three or more cards, Counter Charge 1 / Soul Charge 1.'
+AUTO [VC] Unite: COST [Counter Blast 1 & Choose a face down card named "Golden Dragon, Glorious Reigning Dragon" from your G zone, and turn it face up & choose two of your rear-guards, and put them on the bottom of your deck in any order] When this unit attacks, you may pay the cost. If you do, look at seven cards from the top of your deck, search for up to the same number of cards from among them as the number of face up cards in your G zone, call them to separate RC, shuffle your deck, and if you called three or more cards, Counter Charge 1 / Soul Charge 1.'
 global.UnitGrade[CardStat] = 4
 global.CardInClan[CardStat] = 5
 global.ExtraDeck[CardStat] = 1
 }
 global.PowerStat[CardStat] = 15000
+global.DefensePowerStat[CardStat] = 0
 
 
 CardStat = 4099
