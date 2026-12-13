@@ -12714,13 +12714,14 @@ global.DefensePowerStat[CardStat] = 0
 
 CardStat = 15826
 {
-global.CardName[CardStat] = 'Draw Your Sword. Fulfill the Knight’s True Calling!'
+global.CardName[CardStat] = 'And Fulfill the Knight’s Ambition of Yore!'
 global.CardText[CardStat] = 'Keter Sanctuary/Normal Order
 
 Put this card into soul, draw a card, choose a card from hand, call it to RC if it is a unit card with grade less than or equal to your vanguard, and discard it if it is not. If your opponent’s vanguard is grade 3 or greater, the called unit gets "CONT [RC]: This unit cannot be chosen by your opponent’s card effects, and during your turn, this unit gets power +5000." until end of your opponent’s next turn.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 3
 global.CardInClan[CardStat] = 30
+global.Rarity[CardStat] = 'PR'
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
@@ -13637,15 +13638,14 @@ global.DCards[CardStat] = 3
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
-CardStat = 16717
-{
-global.CardName[CardStat] = 'Seraphic Notes, Lianorn "Fantome"'
+
+
 CardStat = 16717
 {
 global.CardName[CardStat] = 'Seraphic Notes, Lianorn "Fantome"'
 global.CardText[CardStat] = 'Keter Sanctuary/Angel/Fantome
 CONT [VC]: All of your units with "Seraphic Notes" in their card names get "Boost", and can intercept from the back row.
-AUTO [VC]: When this unit attacks, if all your rear-guards are rest, COST [Counter Blast 1], choose one of your units with "Seraphic Notes" in its card name other than the center column, stand it, and increase that unit’s power by the power of your other <Fantome> rear-guard in that column until end of turn. Until end of your opponent’s next turn, the chosen unit gets "CONT [RC]: This unit cannot be chosen by your opponent’s card effects, and can attack from the back row.". If your opponent’s vanguard is grade 3 or greater, you may choose up to one unit each with "Seraphic Notes" in its card name each from the left and right columns for this ability instead.
+AUTO [VC]: When this unit attacks, if all your rear-guards are rest, COST [Counter Blast 1], choose one of your units with "Seraphic Notes" in its card name not in the center column, stand it, and increase that unit’s power by the power of your other <Fantome> rear-guard in that column until end of turn. Until end of your opponent’s next turn, the chosen unit gets "CONT [RC]: This unit cannot be chosen by your opponent’s card effects, and can attack from the back row.". If your opponent’s vanguard is grade 3 or greater, you may choose up to one unit each with "Seraphic Notes" in its card name each from the left and right columns for this ability instead.
 [Fantome Skill] - ACT [VC] 1/Turn: COST [Bind a Crimson Moon card from hand, soul, or drop], search your deck or drop for up to one unit card with "Seraphic Notes" in its card name for each Crimson Moon card in your bind zone. Call the searched cards to RC, and they get power +5000 until end of turn. If you searched the deck, shuffle the deck.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 3
@@ -13654,7 +13654,10 @@ global.PersonaRide[CardStat] = 1
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
 global.EnableAttackFromBackRow[CardStat] = 1
-global.ExtendedTextBox = 1
+global.ExtendedTextbox[CardStat] = 1
+
+
+CardStat = 16718
 {
 global.CardName[CardStat] = 'Seraphic Notes, Telibeaut'
 global.CardText[CardStat] = 'Keter Sanctuary/Angel/Fantome
@@ -13689,7 +13692,7 @@ global.CardText[CardStat] = 'Keter Sanctuary/Angel/Fantome
 
 AUTO [Front Row Left RC]: When this unit stand by the ability of your grade 3 or greater vanguard with "Lianorn" in its card name, your vanguard gets critical +1 until end of turn.
 
-AUTO: When this unit intercepts from the front row left RC, if you have a grade 3 or greater vanguard with "Lianorn" in its card name, the attacking unit’s critical is 2 or greater, and its critical is increased by a non-trigger effect ability or its original critical is 2 or greater, this unit gets shield +10000 until end of battle.'
+AUTO: When this unit intercepts from the front row left RC, if you have a grade 3 or greater vanguard with "Lianorn" in its card name, the attacking unit’s critical is 2 or greater and its critical was increased by abilities other than trigger effects or its original critical is 2 or greater, this unit gets shield +10000 until end of battle.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 3
 }
@@ -13884,7 +13887,7 @@ global.DCards[CardStat] = 3
 }
 global.PowerStat[CardStat] = 18000
 global.DefensePowerStat[CardStat] = 0
-global.ExtendedTextBox = 1
+global.ExtendedTextbox[CardStat] = 1
 
 
 CardStat = 16770

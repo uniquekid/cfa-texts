@@ -10912,9 +10912,11 @@ AUTO [RC]: When this unit attacks, if you have a grade 3 or greater vanguard wit
 AUTO [RC] 1/Turn: When your grade 3 or greater vanguard with "Messiah" in its card name attacks, COST [Energy Blast 3], and stand this unit.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
+global.Rarity[CardStat] = 'PR'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+global.AttackFromRBuff[CardStat] = 5000
 
 
 CardStat = 15837
@@ -11409,7 +11411,7 @@ global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
-global.ExtendedTextBox = 1
+global.ExtendedTextBox[CardStat] = 1
 
 
 CardStat = 16697
@@ -11417,7 +11419,7 @@ CardStat = 16697
 global.CardName[CardStat] = 'Librate Battalion, Merhavach Dragon'
 global.CardText[CardStat] = 'Brandt Gate/Space Dragon/Fantome
 
-CONT [RC/GC]: If you have a <Fantome> vanguard, this unit gets "Intercept" and shield +5000. If you have a grade 3 or greater vanguard, this unit also gets power +5000. (Active on opponent’s turn too)
+CONT [RC/GC]: If you have a <Fantome> vanguard, this unit gets "Intercept" and shield +5000. If your vanguard is grade 3 or greater, this unit also gets power +5000. (Active on opponent’s turn too)
 
 ACT [RC]: If you have a grade 3 or greater vanguard with "Aelquilibra" in its card name, COST [Soul Blast 1], choose a Product card from your drop, and put it into hand. You cannot activate the ACT abilities of a unit with the same card name as this unit until end of turn.'
 global.UnitGrade[CardStat] = 3
@@ -11507,6 +11509,7 @@ global.CardText[CardStat] = 'Brandt Gate/Battleroid
 AUTO: When this unit is rode upon, if you went second, draw a card.'
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 5
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 6000
 global.DefensePowerStat[CardStat] = 5000
@@ -11517,7 +11520,7 @@ CardStat = 16750
 global.CardName[CardStat] = 'Diabolweapon, Tokkoumaru'
 global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
-AUTO: When this unit is placed by riding from "Tokkoumaru", COST [reveal a grade 3 with "Tokkoumaru" in its card name from ride deck], and put a Toy Hangar token in the order zone.
+AUTO: When this unit is placed by riding from "Tokkoumaru", COST [reveal a grade 3 with "Tokkoumaru" in its card name from ride deck], and put a Toy Hangar token in your order zone.
 
 (You will be prompted to get the token upon ride.)
 
@@ -11525,6 +11528,7 @@ AUTO: When this unit is placed by riding from "Tokkoumaru", COST [reveal a grade
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 5
 global.AnotherSide[CardStat] = 16753
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
@@ -11541,6 +11545,7 @@ global.CardText[CardStat] = 'Brandt Gate/Battleroid
 AUTO: When this unit is rode upon by a grade 3 with "Tokkoumaru" in its card name, search your deck for up to one card with "Battle Beast Machine" in its card name and up to one card with "Overdrive" in its card name, dock them in your Toy Hangar, and shuffle the deck.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -11557,6 +11562,8 @@ ACT [VC] 1/Turn: COST [Soul Blast 1], choose one of your docked cards, and call 
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 5
 global.PersonaRide[CardStat] = 1
+global.SetCode[CardStat] = 'DZ-BT16-008'
+global.Rarity[CardStat] = '3R'
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
@@ -11569,9 +11576,10 @@ global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
 AUTO: When this unit is placed on RC, choose up to one card with "Battle Beast Machine" or "Overdrive" in its card name from your drop, and dock it in your Toy Hangar.
 
-AUTO [RC/Hand]: At the beginning of the guard step of the battle your unit with "Tokkoumaru" in its card name was attacked, COST [bind this card], choose a unit being attacked, and it gets power +10000 until end of that battle. (Performed before calling guardians and intercepting)'
+AUTO [RC/Hand]: At the beginning of the guard step of the battle your unit with "Tokkoumaru" in its card name was attacked, COST [bind this card], and that unit gets power +10000 until end of that battle. (Performed before calling guardians and intercepting)'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 5
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
@@ -11587,6 +11595,7 @@ AUTO: When this unit is placed on RC, look at the top three cards of your deck, 
 CONT [RC/GC]: If you have a grade 3 or greater vanguard with "Tokkoumaru" in its card name, this unit gets power +5000 / shield +5000. (Active on your opponent’s turn too)'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
+global.Rarity[CardStat] = 'PR'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -11602,6 +11611,7 @@ AUTO: When this unit is placed on RC, if you have a vanguard with "Tokkoumaru" i
 CONT [RC]: If you have a grade 3 or greater vanguard with "Overdrive" in its card name and your opponent’s vanguard is grade 3 or greater, this unit gets power +5000.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 5
+global.Rarity[CardStat] = 'Rare'
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
@@ -11614,9 +11624,10 @@ global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
 ACT [Order Zone]: COST [rest a Toy Hangar in your order zone], and call this docked card to RC.
 
-AUTO [RC]: When this unit attacks, if you have a grade 3 or greater vanguard with "Tokkoumaru" in its card name, this unit gets power +10000 until end of battle. If your vanguard attacked two or more times this turn, or this unit stand by the ability got from your vanguard this turn, it gets power +15000 instead of +10000.'
+AUTO [RC]: When this unit attacks, if you have a grade 3 or greater vanguard with "Tokkoumaru" in its card name, this unit gets power +10000 until end of battle. If your vanguard attacked two or more times this turn, or this unit stand by an ability gotten from your vanguard this turn, it gets power +15000 instead of +10000.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
+global.Rarity[CardStat] = 'Rare'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -11636,6 +11647,8 @@ Put this card into soul, perform one of the following, and if you searched the d
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
 global.CardInClan[CardStat] = 30
+global.SetCode[CardStat] = 'DZ-BT16-057'
+global.Rarity[CardStat] = 'Rare'
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
@@ -11652,6 +11665,8 @@ AUTO [VC]: At the end of your turn, choose a card with the [Overdrive] ability f
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 5
 global.PersonaRide[CardStat] = 1
+global.SetCode[CardStat] = 'DZ-BT16-030'
+global.Rarity[CardStat] = '2R'
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
@@ -11673,6 +11688,8 @@ AUTO [VC]: At the end of your turn, choose a card with the [Overdrive] ability f
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 5
 global.PersonaRide[CardStat] = 1
+global.SetCode[CardStat] = 'DZ-BT16-007'
+global.Rarity[CardStat] = '3R'
 }
 global.PowerStat[CardStat] = 18000
 global.DefensePowerStat[CardStat] = 0
