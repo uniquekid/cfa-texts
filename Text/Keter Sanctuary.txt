@@ -14598,7 +14598,7 @@ CardStat = 17402
 global.CardName[CardStat] = 'Bright Blade to Open the Future, Religial'
 global.CardText[CardStat] = 'Keter Sanctuary/Elf
 
-[My Vanguard]: "Liael" (If you have a grade 3 or greater vanguard with "Liael" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Liael" in its card name, the following abilities are active)
+[My Vanguard]: "Liael"
 CONT [RC/Deck/Drop/Bind Zone]: This card is also regarded as "Knight of Bright Blade, Religial".
 AUTO: When this card is discarded from hand during your turn, COST [Counter Blast 1 or Energy Blast 3], and draw a card.
 AUTO [RC]: When this unit attacks, if you have a grade 3 or greater vanguard, this unit gets power +5000 until end of battle. If you have a "Blest Dragon, Gabwelius" or another "Knight of Bright Blade, Religial" on your RC or in your bind zone, it gets power +10000 instead of +5000, and COST [discard a card with "Liael" in its card name from your hand & put two cards from your bind zone on the bottom of your deck], draw a card, then this unit also gets power +5000 / critical +1 until end of battle. You cannot pay the cost for AUTO abilities of "Bright Blade to Open the Future, Religial" until end of turn.'
@@ -14607,7 +14607,6 @@ global.DCards[CardStat] = 3
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
-global.ExtendedTextBox[CardStat] = 1
 
 
 CardStat = 17419
@@ -14680,7 +14679,7 @@ global.DefensePowerStat[CardStat] = 2011
 CardStat = 17503
 {
 global.CardName[CardStat] = 'Battle Maiden, Mutsuki '
-global.CardText[CardStat] = 'Keter Sanctuary/Genesis/Human
+global.CardText[CardStat] = 'Keter Sanctuary/Genesis/Shinemon Icon/Human
 
 [My Vanguard]: "Uranus"
 
@@ -14694,3 +14693,25 @@ global.Rarity[CardStat] = 'PR'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17511
+{
+global.CardName[CardStat] = 'Knight of Revered Virtue, Singfrid'
+global.CardText[CardStat] = 'Keter Sanctuary/Elf
+
+[My Vanguard]: "Rezael"
+
+AUTO: When this unit is placed on RC, COST [Counter Blast 1], and perform all of the following.
+• Look at the top seven cards of your deck, choose up to one grade 3 or greater card with "Rezael" in its card name from among them, reveal it and put it into hand, and shuffle the deck. If you did not reveal a card, draw a card.
+• Until end of your opponent’s next turn, this unit cannot be chosen or retired by your opponent’s card effects.
+AUTO [RC]: When this unit attacks, if your vanguard is grade 3 or greater, this unit gets power +5000 until end of that battle.
+AUTO [Drop]: When your unit with "Mythisch" in its card name is placed on RC during your battle phase, COST [remove this card], and it gets "CONT [RC]: This unit cannot be affected by your opponent’s cards." until end of your opponent’s next turn.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 3
+global.SetCode[CardStat] = 'DZ-SS23-021'
+global.Rarity[CardStat] = '3R'
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+global.AttackFromRBuff[CardStat] = 5000
