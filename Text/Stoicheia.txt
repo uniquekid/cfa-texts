@@ -12850,7 +12850,6 @@ CardStat = 17421
 global.CardName[CardStat] = 'Seraphic Harmony'
 global.CardText[CardStat] = 'Stoicheia/Keter Sanctuary/Normal Order
 [My Vanguard]: "Lianorn" (If you have a grade 3 or greater vanguard with "Lianorn" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Lianorn" in its card name, the following abilities are active)
-
 This card can be played from drop.
 Bind this card, and perform one of the following.
 • Look at the top seven cards of your deck, choose up to one card from among them, reveal it, put it into hand if it has "Lianorn" in its card name, and call it to RC if it does not have "Lianorn" in its card name and has grade less than or equal to your vanguard. Shuffle the deck.
@@ -12869,7 +12868,7 @@ CardStat = 17427
 {
 global.CardName[CardStat] = 'Researching Prison Dragon'
 global.CardText[CardStat] = 'Stoicheia/Brandt Gate/Genomegel/Fantome
-[My Vanguard]: "Zorga" (If you have a grade 3 or greater vanguard with "Zorga" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Zorga" in its card name, the following abilities are active)
+[My Vanguard]: "Zorga"
 AUTO [Drop]: When you play a normal order, you may call this card to RC. If you do, this unit gets power +5000 until end of turn for each grade of your opponent’s vanguard. If you did Alchemagic, this unit gets critical +1 until end of turn.
 AUTO [Drop]: When you Alchemix, if you have a Demonic Beast Alchemix Body, Ubermensch token on your front row RC, and you do not have a rear-guard with the same card name as this card, you may call this card to RC. If you do, this unit gets power +15000 until end of turn.
 AUTO [RC]: At the end of your turn, if your vanguard is grade 3 or greater, COST [bind this unit & retire another rear-guard], choose up to one normal order or up to one card with "Regrain Researcher" in its card name from your drop, and put it into hand.
@@ -12877,7 +12876,6 @@ CONT [GC]: This unit gets shield +5000 for each grade of your vanguard.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 4
 global.DCards2[CardStat] = 5
-global.ExtendedTextBox[CardStat] = 1
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 0
@@ -12904,7 +12902,9 @@ CardStat = 17447
 {
 global.CardName[CardStat] = 'Sylvan Horned Beast of Remembrance, Giunosla'
 global.CardText[CardStat] = 'Stoicheia/Lyrical Monasterio/High Beast/Fantome
-[My Vanguard]: "Magnolia" (If you have a grade 3 or greater vanguard with "Magnolia" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Magnolia" in its card name, the following abilities are active)
+
+[My Vanguard]: "Magnolia"
+
 CONT: This card is also regarded as "LettiaMateS, Giunosla".
 AUTO: When this card is discarded from hand during your turn, COST [Soul Blast 1 or Energy Blast 3], and draw a card.
 AUTO [Back Row RC]: When this unit attacks, COST [Counter Blast 1 or Soul Blast 1 grade 3 card with "Magnolia" in its card name], choose one of your other rear-guards, until end of turn, increase that units power by this unit’s power, and you cannot use the AUTO abilities of a card with "Giunosla" in its card names.
@@ -12913,7 +12913,6 @@ global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 4
 global.DCards2[CardStat] = 6
 global.PersonaRide[CardStat] = 1
-global.ExtendedTextBox[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
@@ -12923,7 +12922,9 @@ CardStat = 17470
 {
 global.CardName[CardStat] = 'One Who Arrived at Paradise, Sothis'
 global.CardText[CardStat] = 'Stoicheia/Sylph
-[My Vanguard]: "Nannaclir" (If you have a grade 3 or greater vanguard with "Nannaclir" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Nannaclir" in its card name, the following abilities are active)
+
+[My Vanguard]: "Nannaclir"
+
 AUTO: When this unit is placed on RC from hand, look at the top seven cards of your deck, choose a card from among them, discard it, and shuffle the deck.
 AUTO [Drop]: When your grade 3 or greater vanguard is placed, COST [Soul Blast 1], and call this card to RC.
 AUTO [Back Row Center RC]: When this unit boosts a grade 3 or greater unit, COST [Counter Blast 1], perform one of the following, and this unit gets power +5000 until the end of that battle.
@@ -12932,7 +12933,6 @@ AUTO [Back Row Center RC]: When this unit boosts a grade 3 or greater unit, COST
 CONT [RC/GC]: This unit gets "Intercept", can intercept from the back row, and gets shield +5000.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 4
-global.ExtendedTextBox[CardStat] = 1
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
@@ -12967,4 +12967,44 @@ global.ExtendedTextBox[CardStat] = 1
 global.Rarity[CardStat] = 'PR'
 }
 global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17510
+{
+global.CardName[CardStat] = 'Cowl the Night'
+global.CardText[CardStat] = 'Stoicheia/Warbeast
+
+AUTO: When this unit is placed on a RC with a unit with original power 6000 or less, COST [Soul Blast 1], draw a card, and if your VG is grade 3 or greater, this unit gets power +5000 until end of turn.
+
+CONT [RC]: During your turn, if your drop has ten or more cards, this unit gets power +5000, and if it has fifteen or more cards, your other grade 2 unit in the same column as this unit gets "Boost".
+
+ACT [Drop]: If you have a grade 3 or greater VG with "Skyruler" in its card name, COST [discard the top two cards of the deck], call this card to RC, and this unit gets "AUTO [RC]: At the end of your turn, COST [bind this unit], choose up to two trigger cards other than heal trigger or over trigger from your drop, and return them to the deck and shuffle it." until end of turn. This ability may only be used by a card with the same card name once a turn.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 4
+global.Rarity[CardStat] = 'PR'
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17512
+{
+global.CardName[CardStat] = 'Sagacity Lycapilio'
+global.CardText[CardStat] = 'Stoicheia/Keter Sanctuary/Warbeast/Fantome
+
+[My Vanguard]: "Levidras"
+
+ACT [Drop]: If your vanguard is grade 3 or greater, COST [remove this card], look at the top seven cards of your deck, choose up to one card from among them, discard it, perform one of the following, and shuffle the deck. You cannot perform an effect you chose by the ability of a card with the same card name as this card this turn.
+• If the discarded card has "Levidras" in its card name, put that card into hand.
+• Your vanguard gets "AUTO [VC]: When this unit attacks, COST [remove one of your Infinity Eyes marker or Infinity Lens marker], and this unit gets "Triple Drive" until end of that battle." until end of turn.
+
+CONT [RC/GC]: This unit gets "Intercept", and shield +5000.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 4
+global.DCards2[CardStat] = 3
+global.SetCode[CardStat] = 'DZ-SS23-039'
+global.Rarity[CardStat] = '3R'
+}
+global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
