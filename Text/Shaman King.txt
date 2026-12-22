@@ -340,7 +340,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 9177
 {
-global.CardName[CardStat] = 'Ominous Presenmce, Faust VIII'
+global.CardName[CardStat] = 'Ominous Presence, Faust VIII'
 global.CardText[CardStat] = 'Shaman King/Shaman
 
 AUTO: When this unit is placed on VC by riding from "Faust VIII", discard five cards from the top of your deck, choose up to one card with "Eliza" in its card name from your drop, and put it into your hand.'
@@ -429,7 +429,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 9183
 {
-global.CardName[CardStat] = 'Korpokkur are Firends, Horohoro'
+global.CardName[CardStat] = 'Korpokkur are Friends, Horohoro'
 global.CardText[CardStat] = 'Shaman King/Shaman
 
 AUTO: When this unit is placed on VC by riding from "Horohoro", search your deck for up to one "Korpokkur, Kororo", call it to your back row center RC, and shuffle your deck.'
@@ -976,7 +976,7 @@ CardStat = 9235
 global.CardName[CardStat] = 'Destined Fight, Tao Ren'
 global.CardText[CardStat] = 'Shaman King/Shaman
 
-AUTO [VC]: When this unit attacks while boosted by a rear-guard with "Bason" in its card name hits, draw a card.
+AUTO [VC]: When this unit’s attack boosted by a rear-guard with "Bason" in its card name hits, draw a card.
 
 CONT [RC]: During your turn, this unit gets power +2000.'
 global.UnitGrade[CardStat] = 2
@@ -1017,9 +1017,14 @@ CardStat = 9238
 global.CardName[CardStat] = 'Over Soul Strike!'
 global.CardText[CardStat] = 'Shaman King/Trigger Order/Over Trigger
 
-Additional Effect - Choose one of your opponent’s vanguards, and deal one damage! (Damage check first even if there are drive checks remaining.)
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Choose one of your units, and it gets power +100 Million until end of turn. Choose one of your opponent’s vanguards, and deal one damage. (Damage check first even if there are drive checks remaining.) 
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
 
-Play Effect (Resolve this effect when played as an order!) - If your vanguard OverSoul this turn, retire all of your opponent’s rear-guards.'
+Play Effect (Resolve this effect when played as an order!) - If your vanguard OverSoul this turn, retire all of your opponent’s rear-guards.
+
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 9
 global.CardCopies[CardStat] = 1
@@ -1474,9 +1479,14 @@ CardStat = 9268
 global.CardName[CardStat] = 'The Close Pair Under the Moonlit Night'
 global.CardText[CardStat] = 'Shaman King/Trigger Order/Over Trigger
 
-Additional Effect - Choose one of your opponent’s vanguards, and deal one damage! (Damage check first even if there are drive checks remaining.)
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Choose one of your units, and it gets power +100 Million until end of turn. Choose one of your opponent’s vanguards, and deal one damage. (Damage check first even if there are drive checks remaining.) 
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
 
-Play Effect (Resolve this effect when played as an order!) - If your vanguard OverSoul this turn, retire all of your opponent’s rear-guards.'
+Play Effect (Resolve this effect when played as an order!) - If your vanguard OverSoul this turn, retire all of your opponent’s rear-guards.
+
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 9
 global.CardCopies[CardStat] = 1
@@ -1491,7 +1501,12 @@ CardStat = 9269
 global.CardName[CardStat] = 'Thoughts for the Future, Anna'
 global.CardText[CardStat] = 'Shaman King/Shaman/Over Trigger
 
-Additional Effect - Choose one of your units, and it gets power +100 Million until end of turn!'
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Perform "Choose one of your units, and it gets power +100 Million until end of turn." two times.
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
+
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 9
 global.CardCopies[CardStat] = 1
@@ -1828,7 +1843,7 @@ global.AttackFromRBuff[CardStat] = 5000
 
 CardStat = 9706
 {
-global.CardName[CardStat] = 'Winds of Laughter that will Save the World, Joco'
+global.CardName[CardStat] = 'Wind of Laughter that will Save the World, Joco'
 global.CardText[CardStat] = 'Shaman King/Shaman
 
 AUTO: When this unit is placed on RC, if you have a grade 3 or greater vanguard with "Tao Ren" or "Horohoro" in its card name, COST [Counter Blast 1 & Soul Blast 1], look at five cards from the top of your deck, choose up to one unit card with "Tao Ren" or "Horohoro" in its card name from among them, reveal it and put it into your hand, and shuffle your deck. If you did not reveal a card, Counter Charge 1.'
@@ -1955,7 +1970,7 @@ CardStat = 9745
 global.CardName[CardStat] = '21 Team-mates'
 global.CardText[CardStat] = 'Shaman King/Spirit
 
-AUTO [RC]: When the attack of a "Big Touchdown, Big Guy Bill" on RC this unit boosted hits, COST [Counter Blast 1], stand this unit, exchange the position of that "Big Touchdown, Big Guy Bill" with this unit, and this unit gets power +5000 / critical +1 until end of turn.
+AUTO [RC]: When the attack this unit boosted a "Big Touchdown, Big Guy Bill" on your RC hits, COST [Counter Blast 1], stand this unit, swap this unit’s position with that "Big Touchdown, Big Guy Bill", and this unit gets power +5000 / critical +1 until end of turn.
 
 (The original critical of this unit is 0.)'
 global.UnitGrade[CardStat] = 1
@@ -2137,7 +2152,7 @@ global.CardText[CardStat] = 'Shaman King/Shaman
 
 AUTO: When this unit is placed on RC, if you have a grade 3 or greater vanguard with "Hao" in its card name, COST [Soul Blast 1], search your deck or drop for up to one ""Old Iron" Ashcroft", call it to RC, and if you searched your deck, shuffle your deck.
 
-AUTO [RC]: When this unit’s attack hits a vanguard while boosted by ""Old Iron" Ashcroft", choose one of your opponent’s grade 2 or greater rear-guards, and retire it.'
+AUTO [RC]: When this unit’s attack boosted by ""Old Iron" Ashcroft" hits a vanguard, choose one of your opponent’s grade 2 or greater rear-guards, and retire it.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 9
 }
@@ -2659,7 +2674,7 @@ global.CardText[CardStat] = 'Shaman King/Shaman
 
 AUTO [VC]: When this unit is boosted by a unit with "Morphea" in its card name, COST [Counter Blast 1], look at two cards from the top of your deck, choose one card from among them, put it into your hand, and put the rest on the top of your deck.
 
-CONT [RC]: This unit gets power +2000.'
+CONT [RC]: During your turn, this unit gets power +2000.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 9
 }
@@ -2807,7 +2822,12 @@ CardStat = 12084
 global.CardName[CardStat] = 'Shaman King Nation King'
 global.CardText[CardStat] = 'Shaman King/Over Trigger
 
-Additional Effect - Choose one of your units, and it gets power +100 Million until end of turn!'
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Perform "Choose one of your units, and it gets power +100 Million until end of turn." two times.
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
+
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 9
 global.CardCopies[CardStat] = 1

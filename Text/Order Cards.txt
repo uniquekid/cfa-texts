@@ -1059,6 +1059,7 @@ global.CardInClan2[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 15317
@@ -1082,6 +1083,7 @@ global.CardInClan2[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 15725
@@ -1131,7 +1133,7 @@ global.CardText[CardStat] = 'Set Order
 
 Regalis Piece (You may only have one Regalis Piece in your deck, and use it a total of one time in a fight)
 
-CONT:  This card cannot be put in your order zone by a card’s ability.
+CONT: This card cannot be put in your order zone by a card’s ability.
 
 AUTO: When this card is put in the order zone, draw a card, and this card loses Regalis Piece until end of this fight.
 
@@ -1143,6 +1145,7 @@ global.DCards[CardStat] = 8
 global.CardInClan[CardStat] = 25
 global.CardInClan2[CardStat] = 30
 global.CardCopies[CardStat] = 1
+global.Rarity[CardStat] = '3R'
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
@@ -1190,3 +1193,22 @@ global.ExtendedTextBox[CardStat] = 1
 global.TokenSummoner[CardStat] = 10626
 global.TokenSummonerPosition[CardStat] = 'SHIFT'
 global.TokenSummonerQuantity[CardStat] = 1
+
+
+CardStat = 17548
+{
+global.CardName[CardStat] = 'Formulights Sign: Ecliptica'
+global.CardText[CardStat] = 'Normal Order
+
+Regalis Piece (You may only have one Regalis Piece in your deck, and use it a total of one time in a fight)
+
+Draw 2 cards, and if your opponent’s VG is grade 3 or greater, look at the top card of your deck, and put it on the top or bottom of the deck.'
+global.UnitGrade[CardStat] = 2
+global.CardInClan[CardStat] = 25
+global.CardInClan2[CardStat] = 30
+global.DCards[CardStat] = 8
+global.CardCopies[CardStat] = 1
+}
+global.PowerStat[CardStat] = 0
+global.DefensePowerStat[CardStat] = 0
+global.RegalisPiece[CardStat] = 1

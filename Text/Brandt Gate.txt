@@ -409,9 +409,12 @@ CardStat = 8363
 global.CardName[CardStat] = 'Star Dragon Deity of Infinitude, Eldobreath'
 global.CardText[CardStat] = 'Brandt Gate/Space Dragon/Over Trigger
 
-(You may only have one over trigger in a deck. When revealed as a trigger, remove that card, draw a card, choose one of your units, and it gets power +100 Million until end of turn! If revealed during drive check, activate its additional effect!)
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Choose one of your units, and it gets power +100 Million until end of turn. Choose two of your front row units, and double their power and critical until end of turn.
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
 
-Additional Effect - Double the power and critical of all of your front row units until end of turn! (Increase to double its power and critical when activated.)'
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 5
 global.CardCopies[CardStat] = 1
@@ -3586,7 +3589,12 @@ CardStat = 10833
 global.CardName[CardStat] = 'Gleaming Dragon Emperor of Decimation, Anaiams'
 global.CardText[CardStat] = 'Brandt Gate/Space Dragon/Over Trigger
 
-Additional Effect - Double the power and critical of all of your front row units until end of turn! (Increase to double its power and critical when activated.)'
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Choose one of your units, and it gets power +100 Million until end of turn. Choose two of your front row units, and double their power and critical until end of turn.
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
+
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 5
 global.CardCopies[CardStat] = 1
@@ -4930,7 +4938,12 @@ CardStat = 12078
 global.CardName[CardStat] = 'Brandt Gate Nation King'
 global.CardText[CardStat] = 'Brandt Gate/Over Trigger
 
-Additional Effect - Choose one of your units, and it gets power +100 Million until end of turn!'
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Perform "Choose one of your units, and it gets power +100 Million until end of turn." two times.
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
+
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 5
 global.CardCopies[CardStat] = 1
@@ -6931,16 +6944,22 @@ CardStat = 13372
 global.CardName[CardStat] = 'Star Quaking Dragon of Maximal Destruction, Vazquais'
 global.CardText[CardStat] = 'Brandt Gate/Space Dragon/Over Trigger
 
+(STANDARD JP & EN: You can only run this card if you do not have Sugary and Scary Land, Heartluru in your deck.)
 CONT: This card is also regarded as "Spiritual King of Ignition, Valnout".
-
-Additional Effect - Choose one of your stand rear-guards, and it gets "AUTO [RC] 1/Turn: At the end of the battle this unit attacked, stand this unit." until end of turn. If you did not choose a card, draw a card, choose up to one unit card from hand, and call it to RC.'
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Choose one of your units, and it gets power +100 Million until end of turn. Choose one of your stand RG, and it gets "AUTO [RC] 1/Turn: At the end of the battle this unit attacked, stand this unit." until end of turn. If you did not choose a card, draw a card, choose up to one unit card from your hand, and call it to RC. 
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 5
 global.CardCopies[CardStat] = 1
+global.ExtendedTextBox[CardStat] = 1
 }
 global.TriggerUnit[CardStat] = 6
 global.PowerStat[CardStat] = 5000
 global.DefensePowerStat[CardStat] = 50000
+global.CardLimidet[CardStat] = 1
 
 
 CardStat = 13453
@@ -10912,9 +10931,11 @@ AUTO [RC]: When this unit attacks, if you have a grade 3 or greater vanguard wit
 AUTO [RC] 1/Turn: When your grade 3 or greater vanguard with "Messiah" in its card name attacks, COST [Energy Blast 3], and stand this unit.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
+global.Rarity[CardStat] = 'PR'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+global.AttackFromRBuff[CardStat] = 5000
 
 
 CardStat = 15837
@@ -11328,10 +11349,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16568
 {
-global.CardName[CardStat] = 'Operator Girl, Ludebeckia'
+global.CardName[CardStat] = 'Operator Girl, Reudbeckia'
 global.CardText[CardStat] = 'Brandt Gate/Human/Fantome
 
-AUTO: When this unit is placed on RC from deck or hand, if you have a <Fantome> vanguard, and you did not put a card into hand by the ability of a card with the same card name as this unit this turn, look at the top five cards of your deck, choose up to one card with "Margaret" in its card name or up to one grade 3 or greater card without Regalis Piece from among them, reveal it and put it into hand, and shuffle the deck.
+AUTO: When this unit is placed on RC from deck or hand, if you have a <Fantome> vanguard, and you did not put a card into hand by the ability of a card with the same card name as this unit this turn, look at the top five cards of your deck, choose up to one card with "Margaret" in its card name or up to one grade 3 card without Regalis Piece from among them, reveal it and put it into hand, and shuffle the deck.
 
 CONT [RC]: If you have a <Fantome> vanguard, this unit gets "Intercept", and can intercept from the back row.
 
@@ -11362,7 +11383,7 @@ global.DefensePowerStat[CardStat] = 50000
 
 CardStat = 16646
 {
-global.CardName[CardStat] = 'White Star Bow of Comet Rays, Brumsta'
+global.CardName[CardStat] = 'White Star Bow of Cometlight, Brumsta'
 global.CardText[CardStat] = 'Brandt Gate/Cyberoid/Draw Trigger
 
 AUTO: When this unit is put on GC, COST [Soul Blast 1 or Energy Blast 2], and this unit gets shield +10000 until end of that battle. If your vanguard’s grade is less than your opponent’s vanguard’s grade, or your opponent’s vanguard is grade 3 or greater, it gets shield +15000 instead of +10000.'
@@ -11404,12 +11425,12 @@ ACT [RC]: COST [Retire this unit], search your deck or drop for up to one "Libra
 
 Overcharge - AUTO [RC]: When this unit is chosen by the ability of your grade 3 or greater vanguard with "Aelquilibra" in its card name, you may Soul Charge 1. Until the end of your opponent’s next turn, this unit cannot be chosen by your opponent’s card effects and gets power +2000.'
 global.UnitGrade[CardStat] = 1
-global.CardInClan[CardStat] = 30
 global.DCards[CardStat] = 5
-global.ExtendedTextBox[CardStat]=1
+global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+global.ExtendedTextBox[CardStat] = 1
 
 
 CardStat = 16697
@@ -11417,9 +11438,9 @@ CardStat = 16697
 global.CardName[CardStat] = 'Librate Battalion, Merhavach Dragon'
 global.CardText[CardStat] = 'Brandt Gate/Space Dragon/Fantome
 
-CONT [RC/GC]: If you have a <Fantome> vanguard, this unit gets "Intercept" and shield +5000. If you have a grade 3 or greater vanguard, this unit also gets power +5000. (Active on opponent’s turn too)
+CONT [RC/GC]: If you have a <Fantome> vanguard, this unit gets "Intercept" and shield +5000. If your vanguard is grade 3 or greater, this unit also gets power +5000. (Active on opponent’s turn too)
 
-ACT [RC]: If you have a grade 3 or greater vanguard with "Aelquilibra" in its card name, COST [Soul Blast 1], choose a Product card from your drop, and put it into hand. You cannot activate the ACT abilities of units with the same card name as this unit until end of turn.'
+ACT [RC]: If you have a grade 3 or greater vanguard with "Aelquilibra" in its card name, COST [Soul Blast 1], choose a Product card from your drop, and put it into hand. You cannot activate the ACT abilities of a unit with the same card name as this unit until end of turn.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 5
 global.PersonaRide[CardStat] = 1
@@ -11451,7 +11472,7 @@ global.CardText[CardStat] = 'Brandt Gate/Human
 
 ACT [RC]: If your order zone has a Product, COST [Energy Blast 2 & retire this unit], choose a Product card from your drop, and put it into hand.
 
-AUTO [RC]: When this unit attacks, if your vanguard is grade 3 or greater, and you have a card with the Operate ability on your RC, this unit gets power +5000 until end of battle.'
+AUTO [RC]: When this unit attacks, if your vanguard is grade 3 or greater, and your RC has a card with the Operate ability, this unit gets power +5000 until end of battle.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
 }
@@ -11488,7 +11509,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16731
 {
-global.CardName[CardStat] = 'Reticent Pilot, Paitie'
+global.CardName[CardStat] = 'Reticent Pilot, Payte'
 global.CardText[CardStat] = 'Brandt Gate/Human
 
 ACT [RC]: COST [Bind this unit], look at the top five cards of your deck, choose up to one grade 2 or less non-sentinel <Battleroid> from among them, reveal it and put it into hand, and shuffle the deck.'
@@ -11507,6 +11528,7 @@ global.CardText[CardStat] = 'Brandt Gate/Battleroid
 AUTO: When this unit is rode upon, if you went second, draw a card.'
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 5
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 6000
 global.DefensePowerStat[CardStat] = 5000
@@ -11514,10 +11536,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16750
 {
-global.CardName[CardStat] = 'Diabol Weapon, Tokkoumaru'
+global.CardName[CardStat] = 'Diabolweapon, Tokkoumaru'
 global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
-AUTO: When this unit is placed by riding from "Tokkoumaru", COST [reveal a grade 3 with "Tokkoumaru" in its card name from ride deck], and put a Toy Hangar token in the order zone.
+AUTO: When this unit is placed by riding from "Tokkoumaru", COST [reveal a grade 3 with "Tokkoumaru" in its card name from ride deck], and put a Toy Hangar token in your order zone.
 
 (You will be prompted to get the token upon ride.)
 
@@ -11525,22 +11547,24 @@ AUTO: When this unit is placed by riding from "Tokkoumaru", COST [reveal a grade
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 5
 global.AnotherSide[CardStat] = 16753
-global.TokenSummoner[CardStat] = 16753
-global.TokenSummonerPosition[CardStat] = 'V'
-global.TokenSummonerQuantity[CardStat] = 1
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+global.TokenSummoner[CardStat] = 16753
+global.TokenSummonerPosition[CardStat] = 'V'
+global.TokenSummonerQuantity[CardStat] = 1
 
 
 CardStat = 16751
 {
-global.CardName[CardStat] = 'Magnum Weapon, Tokkoumaru'
+global.CardName[CardStat] = 'Magnumweapon, Tokkoumaru'
 global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
-AUTO: When this unit is rode upon by a grade 3 with "Tokkoumaru" in its card name, search your deck for up to one card with "Combat Beast Machine" in its card name and up to one card with "Overdrive" in its card name, store them in your Toy Hangar, and shuffle the deck.'
+AUTO: When this unit is rode upon by a grade 3 with "Tokkoumaru" in its card name, search your deck for up to one card with "Battle Beast Machine" in its card name and up to one card with "Overdrive" in its card name, dock them in your Toy Hangar, and shuffle the deck.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -11548,15 +11572,17 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16752
 {
-global.CardName[CardStat] = 'Ultimate Weapon, Tokkoumaru'
+global.CardName[CardStat] = 'Ultimweapon, Tokkoumaru'
 global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
-[Overdrive] - ACT [VC]: COST [Counter Blast 1], choose one of your stored cards with "Overdrive" in its card name, and ride it as stand. If you rode, bind this card.
+[Overdrive] - ACT [VC]: COST [Counter Blast 1], choose one of your docked cards with "Overdrive" in its card name, and ride it as stand. If you rode a card, bind this card.
 
-ACT [VC] 1/Turn: COST [Soul Blast 1], choose one of your stored cards, and call it to RC. If your opponent’s vanguard is grade 3 or greater, that called unit gets power +5000 until end of turn.'
+ACT [VC] 1/Turn: COST [Soul Blast 1], choose one of your docked cards, and call it to RC. If your opponent’s vanguard is grade 3 or greater, that called unit gets power +5000 until end of turn.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 5
 global.PersonaRide[CardStat] = 1
+global.SetCode[CardStat] = 'DZ-BT16-008'
+global.Rarity[CardStat] = '3R'
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
@@ -11564,14 +11590,15 @@ global.DefensePowerStat[CardStat] = 0
 
 CardStat = 16754
 {
-global.CardName[CardStat] = 'Combat Beast Machine, Kujakumaru'
+global.CardName[CardStat] = 'Battle Beast Machine, Kujakumaru'
 global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
-AUTO: When this unit is placed on RC, choose up to one card with "Combat Beast Machine" or "Overdrive" in its card name from your drop, and store it in your Toy Hangar.
+AUTO: When this unit is placed on RC, choose up to one card with "Battle Beast Machine" or "Overdrive" in its card name from your drop, and dock it in your Toy Hangar.
 
-AUTO [RC/Hand]: At the beginning of the guard step of the battle your unit with "Tokkoumaru" in its card name was attacked, COST [bind this card], choose a unit being attacked, and it gets power +10000 until end of that battle. (Performed before calling guardians and intercepting)'
+AUTO [RC/Hand]: At the beginning of the guard step of the battle your unit with "Tokkoumaru" in its card name was attacked, COST [bind this card], and that unit gets power +10000 until end of that battle. (Performed before calling guardians and intercepting)'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 5
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
@@ -11579,14 +11606,15 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16755
 {
-global.CardName[CardStat] = 'Combat Beast Machine, Gouzoumaru'
+global.CardName[CardStat] = 'Battle Beast Machine, Gouzoumaru'
 global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
-AUTO: When this unit is placed on RC, look at the top three cards of your deck, choose up to one card with "Combat Beast Machine" or "Overdrive" in its card name from among them, store it in your Toy Hangar, and shuffle the deck.
+AUTO: When this unit is placed on RC, look at the top three cards of your deck, choose up to one card with "Battle Beast Machine" or "Overdrive" in its card name from among them, dock it in your Toy Hangar, and shuffle the deck.
 
 CONT [RC/GC]: If you have a grade 3 or greater vanguard with "Tokkoumaru" in its card name, this unit gets power +5000 / shield +5000. (Active on your opponent’s turn too)'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
+global.Rarity[CardStat] = 'PR'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -11594,14 +11622,15 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16756
 {
-global.CardName[CardStat] = 'Combat Beast Machine, Seiroumaru'
+global.CardName[CardStat] = 'Battle Beast Machine, Seiroumaru'
 global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
-AUTO: When this unit is placed on RC, if you have a vanguard with "Tokkoumaru" in its card name, draw a card, choose up to one card withh "Combat Beast Machine" or "Overdrive" in its card name from your hand, store it in your Toy Hangar, and if you did not store a card, perform "You may Counter Blast 1. If you did not Counter Blast 1, choose a card from your hand, and discard it.".
+AUTO: When this unit is placed on RC, if you have a vanguard with "Tokkoumaru" in its card name, draw a card, choose up to one card withh "Battle Beast Machine" or "Overdrive" in its card name from your hand, dock it in your Toy Hangar, and if you did not dock a card, perform "You may Counter Blast 1. If you did not Counter Blast 1, choose a card from your hand, and discard it.".
 
 CONT [RC]: If you have a grade 3 or greater vanguard with "Overdrive" in its card name and your opponent’s vanguard is grade 3 or greater, this unit gets power +5000.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 5
+global.Rarity[CardStat] = 'Rare'
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
@@ -11609,14 +11638,15 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16757
 {
-global.CardName[CardStat] = 'Combat Beast Machine, Enjishimaru'
+global.CardName[CardStat] = 'Battle Beast Machine, Enjishimaru'
 global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
-ACT [Order Zone]: COST [rest a Toy Hangar in your order zone], and call this stored card to RC.
+ACT [Order Zone]: COST [rest a Toy Hangar in your order zone], and call this docked card to RC.
 
-AUTO [RC]: When this unit attacks, if you have a grade 3 or greater vanguard with "Tokkoumaru" in its card name, this unit gets power +10000 until end of battle. If your vanguard attacked two or more times this turn, or this unit stand by the ability got from your vanguard this turn, it gets power +15000 instead of +10000.'
+AUTO [RC]: When this unit attacks, if you have a grade 3 or greater vanguard with "Tokkoumaru" in its card name, this unit gets power +10000 until end of battle. If your vanguard attacked two or more times this turn, or this unit stand by an ability gotten from your vanguard this turn, it gets power +15000 instead of +10000.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
+global.Rarity[CardStat] = 'Rare'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -11630,12 +11660,14 @@ global.CardText[CardStat] = 'Brandt Gate/Normal Order
 Play this if you have a vanguard with "Tokkoumaru" in its card name!
 
 Put this card into soul, perform one of the following, and if you searched the deck, shuffle the deck. If your vanguard is grade 3 or greater, perform two instead of one.
-• Search your deck or drop for up to one card with "Combat Beast Machine" in its card name, and store it in your Toy Hangar.
-• Search your deck or drop for up to one card with "Overdrive" in its card name, and store it in your Toy Hangar.
-• Choose one of your stored cards, and call it to RC.'
+• Search your deck or drop for up to one card with "Battle Beast Machine" in its card name, and dock it in your Toy Hangar.
+• Search your deck or drop for up to one card with "Overdrive" in its card name, and dock it in your Toy Hangar.
+• Choose one of your docked cards, and call it to RC.'
 global.UnitGrade[CardStat] = 2
-global.CardInClan[CardStat] = 30
 global.DCards[CardStat] = 5
+global.CardInClan[CardStat] = 30
+global.SetCode[CardStat] = 'DZ-BT16-057'
+global.Rarity[CardStat] = 'Rare'
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
@@ -11646,12 +11678,14 @@ CardStat = 16759
 global.CardName[CardStat] = 'Tokkoumaru, Overdrive Strike'
 global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
-AUTO: When this unit is placed on VC by the [Overdrive] ability, choose one of your rear-guards, until end of turn, it gets "AUTO [RC] 1/Turn: When your vanguard attacks, stand this unit. If you do, at the end of that turn, store this unit in your Toy Hangar." and this unit gets "Triple Drive". If your opponent’s vanguard is grade 3 or greater, all of your front row units get power +5000 until end of turn.
+AUTO: When this unit is placed on VC by the [Overdrive] ability, choose one of your rear-guards, until end of turn, it gets "AUTO [RC] 1/Turn: When your vanguard attacks, stand this unit. If you do, at the end of that turn, dock this unit in your Toy Hangar." and this unit gets "Triple Drive". If your opponent’s vanguard is grade 3 or greater, all of your front row units get power +5000 until end of turn.
 
 AUTO [VC]: At the end of your turn, choose a card with the [Overdrive] ability from your bind zone, and ride it as rest.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 5
 global.PersonaRide[CardStat] = 1
+global.SetCode[CardStat] = 'DZ-BT16-030'
+global.Rarity[CardStat] = '2R'
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
@@ -11665,18 +11699,20 @@ global.CardText[CardStat] = 'Brandt Gate/Battleroid
 CONT: This card cannot be called, and cannot be ridden except by the [Overdrive] ability.
 AUTO: When this unit is placed on VC by the [Overdrive] ability, perform one of the following.
 • This unit gets "AUTO [VC] 1/Turn: At the end of the battle this unit attacked, stand this unit, and it gets drive -2 until end of turn." until end of turn.
-• If you persona rode this turn, COST [bind a card with the same card name as this unit from hand], and until end of turn, this unit’s drive becomes 1, this unit does not rest when it attacks, and this unit can attack up to three times this turn.
-AUTO [VC]: At the end of your turn, choose a card with the [Overdrive] ability from your bind zone, and ride it as rest. If you rode, bind this card.
+• If you persona rode this turn, COST [bind a card with the same card name as this unit from hand], and until end of turn, this unit’s drive becomes 1, this unit does not rest when it attacks, and this unit can attack up to three times.
+AUTO [VC]: At the end of your turn, choose a card with the [Overdrive] ability from your bind zone, and ride it as rest. If you rode a card, bind this card.
 (SHIFT + left click to count up attacks.)
 (SHIFT + right click to count down attacks.)
 (Middle click or hover and press SPACE to set number of attacks.)'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 5
 global.PersonaRide[CardStat] = 1
-global.UseCounters[CardStat] = 1
+global.SetCode[CardStat] = 'DZ-BT16-007'
+global.Rarity[CardStat] = '3R'
 }
 global.PowerStat[CardStat] = 18000
 global.DefensePowerStat[CardStat] = 0
+global.UseCounters[CardStat] = 1
 
 
 CardStat = 16765
@@ -11795,7 +11831,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16865
 {
-global.CardName[CardStat] = 'Observe Ring Doctor'
+global.CardName[CardStat] = 'Observe Ringdoctor'
 global.CardText[CardStat] = 'Brandt Gate/Warbeast
 
 CONT [RC/GC]: If an attack hit your vanguard this turn, this unit gets "Intercept", can intercept from the back row, and if your damage zone has four or more cards, this unit gets shield +5000.'
@@ -11826,7 +11862,7 @@ global.CardText[CardStat] = 'Brandt Gate/Battleroid/Fantome
 
 AUTO: When this unit is placed on VC, COST [put a "Malefics, Ominakitty" from soul or drop in the order zone], and that card is regarded as a set order until end of this fight. Search your deck, hand, or drop for up to one trigger card, and put it face up as the gauge of the card put for this cost. If you searched the deck, shuffle the deck. If you put a card from hand, draw a card. You cannot ride grade 3 or greater cards without "Ominagruzio" in their card names until end of this fight.
 
-AUTO [VC/Order Zone]: At the beginning of your battle phase, choose the same number of set orders with "Malefics" in their card names as your opponent’s vanguard grade from your order zone. Until end of your opponent’s next turn, the power increase of trigger effects of cards revealed by your drive check or damage check with the same trigger icon as the gauges of the chosen cards becomes +15000.'
+AUTO [VC/Order Zone]: At the beginning of your battle phase, choose the same number of set orders with "Malefics" in their card names as your opponent’s vanguard’s grade from your order zone. Until end of your opponent’s next turn, the power increase of trigger effects of cards revealed by your drive check or damage check with the same trigger icon as the gauges of the chosen cards becomes +15000.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 5
 }
@@ -11933,7 +11969,7 @@ global.CardText[CardStat] = 'Brandt Gate/Space Dragon/Fantome
 
 CONT: If you have a vanguard with "Malefics" in its card name, this card gets all of the following.
 • AUTO [RC]: When your vanguard stand during your battle phase, this unit gets power +5000 until end of turn.
-• AUTO: When this card is put in the trigger zone, until end of turn, your vanguard gets power +5000, and if it is your turn, your vanguard gets drive +1 until end of turn, and at the end of that battle, your vanguard gets drive -1 until end of turn. If it is your opponent’s turn, draw a card.
+• AUTO: When this card is put in the trigger zone, until end of turn, your vanguard gets power +5000, your vanguard gets drive +1 until end of turn, and at the end of that battle, your vanguard gets drive -1 until end of turn if it is your turn, and draw a card if it is your opponent’s turn.
 • ACT [Damage Zone]: COST [Energy Blast 3], call this card to RC, and put the top card of your deck in the damage zone.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
@@ -11944,10 +11980,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16879
 {
-global.CardName[CardStat] = 'Light-hearted Harrier'
+global.CardName[CardStat] = 'Lighearted Harrier'
 global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
-AUTO [Front Row RC]: When your grade 3 or greater vanguard attacks, COST [retire this unit], choose one of your vanguards, and it gets power +5000 until end of that battle. Then, if there are three or more of any players cards in your order zone, COST [Soul Blast 1], and it gets power +10000 instead of +5000.'
+AUTO [Front Row RC]: When your grade 3 or greater vanguard attacks, COST [retire this unit], choose one of your vanguards, and it gets power +5000 until end of that battle. If your order zone has three or more of any player’s cards, COST [Soul Blast 1], and it gets power +10000 instead of +5000.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
 }
@@ -11957,10 +11993,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16882
 {
-global.CardName[CardStat] = 'Freezing Monster, Hidwaver'
+global.CardName[CardStat] = 'Condensed Frost Monster, Hedwaver'
 global.CardText[CardStat] = 'Brandt Gate/Alien/Fantome
 
-AUTO [RC]: When your drive check reveals a trigger card or a "Misery Wing Dragon", if you have a vanguard with "Malefics" in its card name, this unit gets power +5000 until end of turn.'
+AUTO [RC]: When your drive check reveals a card with "Misery Wing" in its card name or  a trigger card, if you have a vanguard with "Malefics" in its card name, this unit gets power +5000 until end of turn.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
 }
@@ -11983,7 +12019,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16894
 {
-global.CardName[CardStat] = 'Thwarter of Star Path'
+global.CardName[CardStat] = 'Obstructor of Starry Path'
 global.CardText[CardStat] = 'Brandt Gate/Space Dragon/Fantome
 
 CONT [RC]: If you have more rear-guards than your opponent, all of your rear-guards in the same column as this unit cannot be chosen by your opponent’s card effects.'
@@ -12016,7 +12052,7 @@ CardStat = 16921
 global.CardName[CardStat] = 'Rugged Accomplisher'
 global.CardText[CardStat] = 'Brandt Gate/Battleroid
 
-AUTO [RC]: When this unit attacks a grade 3 or greater unit, COST [discard a <Battleroid> from hand], and this unit gets power +10000 until end of that battle. If a card with the same card name as this unit was discarded for this cost, draw a card.'
+AUTO [RC]: When this unit attacks a grade 3 or greater unit, COST [discard a <Battleroid> from hand], and this unit gets power +10000 until end of that battle. If you discarded a card with the same card name as this unit for this cost, draw a card.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 5
 }
@@ -12032,7 +12068,7 @@ global.CardText[CardStat] = 'Brandt Gate/Warbeast
 
 AUTO [RC]: When this unit boosts, if your vanguard is grade 3 or greater, COST [rest a set order from the order zone], and this unit gets power +5000 until end of that battle.
 
-AUTO [RC]: At the end of the battle this unit boosted, if your order zone has a set order and you did not Energy Charge by the ability of a unit with the same card name as this unit thiss turn, COST [retire this unit], and Energy Charge 3.'
+AUTO [RC]: At the end of the battle this unit boosted, if your order zone has a set order and you did not Energy Charge by the ability of your card with the same card name as this unit this turn, COST [retire this unit], and Energy Charge 3.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 5
 }
@@ -12507,3 +12543,20 @@ global.Rarity[CardStat] = 'PR'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17534
+{
+global.CardName[CardStat] = 'Star Dragon Deity of Infinitude, Eldobreath '
+global.CardText[CardStat] = 'Brandt Gate/Space Dragon/Over Trigger
+
+(You may only have one over trigger in a deck. When revealed as a trigger, remove that card, draw a card, choose one of your units, and it gets power +100 Million until end of turn! If revealed during drive check, activate its additional effect!)
+
+Additional Effect - Double the power and critical of all of your front row units until end of turn! (Increase to double its power and critical when activated.)'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 5
+global.CardCopies[CardStat] = 1
+}
+global.TriggerUnit[CardStat] = 6
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 50000

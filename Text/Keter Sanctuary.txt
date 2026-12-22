@@ -383,9 +383,12 @@ CardStat = 8369
 global.CardName[CardStat] = 'Light Dragon Deity of Honors, Amartinoa'
 global.CardText[CardStat] = 'Keter Sanctuary/Cosmo Dragon/Over Trigger
 
-(You may only have one over trigger in a deck. When revealed as a trigger, remove that card, draw a card, choose one of your units, and it gets power +100 Million until end of turn! If revealed during drive check, activate its additional effect!)
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Choose one of your units, and it gets power +100 Million until end of turn. Your VG gets critical +1 until end of that battle. Until end of turn, you also perform drive checks for the battles your RG attack. 
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
 
-Additional Effect - Until end of turn, you also perform drive checks for the battles your rear-guards attack!'
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 3
 global.CardCopies[CardStat] = 1
@@ -3761,7 +3764,12 @@ CardStat = 10835
 global.CardName[CardStat] = 'True Arbiter Dragon of Hundred Swords, Duralvalse'
 global.CardText[CardStat] = 'Keter Sanctuary/Cosmo Dragon/Over Trigger
 
-Additional Effect - Until end of turn, you also perform drive checks for the battles your rear-guards attack!'
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Choose one of your units, and it gets power +100 Million until end of turn. Your VG gets critical +1 until end of that battle. Until end of turn, you also perform drive checks for the battles your RG attack. 
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
+
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 3
 global.CardCopies[CardStat] = 1
@@ -5160,7 +5168,12 @@ CardStat = 12079
 global.CardName[CardStat] = 'Keter Sanctuary Nation King'
 global.CardText[CardStat] = 'Keter Sanctuary/Over Trigger
 
-Additional Effect - Choose one of your units, and it gets power +100 Million until end of turn!'
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Perform "Choose one of your units, and it gets power +100 Million until end of turn." two times.
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
+
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 3
 global.CardCopies[CardStat] = 1
@@ -5592,7 +5605,7 @@ global.CardText[CardStat] = 'Keter Sanctuary/Cosmo Dragon
 
 AUTO: When this unit is placed on RC, COST [Soul Blast 1 & reveal a card with "Bastion" in its card name from your hand], choose one of your opponent’s rear-guards, and retire it.
 
-CONT [RC/GC/Hand/Trigger Zone]: If you have a vanguard with "Bastion" in its card name, this card gets grade +1 / shield + 5000. (Active on opponent’s turn too)'
+CONT [RC/GC/Hand/Trigger Zone]: If you have a vanguard with "Bastion" in its card name, this card gets grade +1 / shield +5000. (Active on opponent’s turn too)'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 3
 }
@@ -8481,16 +8494,22 @@ CardStat = 13639
 global.CardName[CardStat] = 'Wise Dragon Emperor of Valliant Valor, Colledegras'
 global.CardText[CardStat] = 'Keter Sanctuary/Cosmo Dragon/Over Trigger
 
+(STANDARD JP & EN: You can only run this card if you do not have Sugary and Scary Land, Heartluru in your deck.)
 CONT: This card is regarded as "Spiritual King of Ignition, Valnout".
-
-Additional Effect - Choose one of your stand rear-guards, and it gets "AUTO [RC] 1/Turn: At the end of the battle this unit attacked, stand this unit." until end of turn. If you did not choose a card, draw a card, choose up to one unit card from hand, and call it to RC.'
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Choose one of your units, and it gets power +100 Million until end of turn. Choose one of your stand RG, and it gets "AUTO [RC] 1/Turn: At the end of the battle this unit attacked, stand this unit." until end of turn. If you did not choose a card, draw a card, choose up to one unit card from your hand, and call it to RC. 
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 3
 global.CardCopies[CardStat] = 1
+global.ExtendedTextBox[CardStat] = 1
 }
 global.TriggerUnit[CardStat] = 6
 global.PowerStat[CardStat] = 5000
 global.DefensePowerStat[CardStat] = 50000
+global.CardLimidet[CardStat] = 1
 
 
 CardStat = 13651
@@ -8722,7 +8741,12 @@ global.CardText[CardStat] = 'Keter Sanctuary/Over Trigger
 
 CONT: This card is also regarded as "Light Dragon Deity of Honors, Amartinoa".
 
-Additional Effect - Until end of turn, you also perform drive checks for the battles your rear-guards attack!'
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Choose one of your units, and it gets power +100 Million until end of turn. Your VG gets critical +1 until end of that battle. Until end of turn, you also perform drive checks for the battles your RG attack. 
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
+
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 3
 global.CardCopies[CardStat] = 1
@@ -11544,7 +11568,7 @@ CONT: This card is also regarded as "Eternal Light Dragon, Regulastar Dragon".
 
 AUTO: When this unit is placed on RC, COST [Soul Blast 1 & reveal a card with "Bastion" in its card name from your hand], choose one of your opponent’s rear-guards, and retire it.
 
-CONT [RC/GC/Hand/Trigger Zone]: If you have a vanguard with "Bastion" in its card name, this card gets grade +1 / shield + 5000. (Active on opponent’s turn too)'
+CONT [RC/GC/Hand/Trigger Zone]: If you have a vanguard with "Bastion" in its card name, this card gets grade +1 / shield +5000. (Active on opponent’s turn too)'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 3
 }
@@ -12714,13 +12738,14 @@ global.DefensePowerStat[CardStat] = 0
 
 CardStat = 15826
 {
-global.CardName[CardStat] = 'Draw Your Sword. Fulfill the Knight’s True Calling!'
+global.CardName[CardStat] = 'And Fulfill the Knight’s Ambition of Yore!'
 global.CardText[CardStat] = 'Keter Sanctuary/Normal Order
 
 Put this card into soul, draw a card, choose a card from hand, call it to RC if it is a unit card with grade less than or equal to your vanguard, and discard it if it is not. If your opponent’s vanguard is grade 3 or greater, the called unit gets "CONT [RC]: This unit cannot be chosen by your opponent’s card effects, and during your turn, this unit gets power +5000." until end of your opponent’s next turn.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 3
 global.CardInClan[CardStat] = 30
+global.Rarity[CardStat] = 'PR'
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
@@ -13537,10 +13562,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16569
 {
-global.CardName[CardStat] = 'Knight of Heavy Mace, Yuthra'
+global.CardName[CardStat] = 'Knight of Intense Hammer, Yusrah'
 global.CardText[CardStat] = 'Keter Sanctuary/Angel/Fantome
 
-AUTO: When this unit is placed on RC from deck or hand, if you have a <Fantome> vanguard, and you did not put a card into hand by the ability of a card with the same card name as this unit this turn, look at the top five cards of your deck, choose up to one card with "Colgaflan" in its card name or up to one grade 3 or greater card without Regalis Piece from among them, reveal it and put it into hand, and shuffle the deck.
+AUTO: When this unit is placed on RC from deck or hand, if you have a <Fantome> vanguard, and you did not put a card into hand by the ability of a card with the same card name as this unit this turn, look at the top five cards of your deck, choose up to one card with "Colgaflan" in its card name or up to one grade 3 card without Regalis Piece from among them, reveal it and put it into hand, and shuffle the deck.
 
 CONT [RC]: If you have a <Fantome> vanguard, this unit gets "Intercept", and can intercept from the back row.
 
@@ -13571,7 +13596,7 @@ global.DefensePowerStat[CardStat] = 50000
 
 CardStat = 16647
 {
-global.CardName[CardStat] = 'Sage of Index, Indiron'
+global.CardName[CardStat] = 'Sage of Index, Ideron'
 global.CardText[CardStat] = 'Keter Sanctuary/Giant/Draw Trigger
 
 AUTO: When this unit is put on GC, COST [Soul Blast 1 or Energy Blast 2], and this unit gets shield +10000 until end of that battle. If your vanguard’s grade is less than your opponent’s vanguard’s grade, or your opponent’s vanguard is grade 3 or greater, it gets shield +15000 instead of +10000.'
@@ -13639,27 +13664,26 @@ global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
 
 
-//2nd skill heavily abbreviated for space, keep in mind when translating
 CardStat = 16717
 {
 global.CardName[CardStat] = 'Seraphic Notes, Lianorn "Fantome"'
 global.CardText[CardStat] = 'Keter Sanctuary/Angel/Fantome
 CONT [VC]: All of your units with "Seraphic Notes" in their card names get "Boost", and can intercept from the back row.
-AUTO [VC]: When this unit attacks, if all your rear-guards are rest, COST [Counter Blast 1], choose one of your units with "Seraphic Notes" in its card name other than the center column, stand it, and increase that unit’s power by the power of your other <Fantome> rear-guard in that column until end of turn. Until end of your opponent’s next turn, the chosen unit gets "CONT [RC]: This unit cannot be chosen by your opponent’s card effects, and can attack from the back row.". If your opponent’s vanguard is grade 3 or greater, you may choose up to one unit with "Seraphic Notes" in its card name each in your right and left columns for this ability instead.
+AUTO [VC]: When this unit attacks, if all your rear-guards are rest, COST [Counter Blast 1], choose one of your units with "Seraphic Notes" in its card name not in the center column, stand it, and increase that unit’s power by the power of your other <Fantome> rear-guard in that column until end of turn. Until end of your opponent’s next turn, the chosen unit gets "CONT [RC]: This unit cannot be chosen by your opponent’s card effects, and can attack from the back row.". If your opponent’s vanguard is grade 3 or greater, you may choose up to one unit each with "Seraphic Notes" in its card name each from the left and right columns for this ability instead.
 [Fantome Skill] - ACT [VC] 1/Turn: COST [Bind a Crimson Moon card from hand, soul, or drop], search your deck or drop for up to one unit card with "Seraphic Notes" in its card name for each Crimson Moon card in your bind zone. Call the searched cards to RC, and they get power +5000 until end of turn. If you searched the deck, shuffle the deck.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 3
 global.PersonaRide[CardStat] = 1
-global.EnableAttackFromBackRow[CardStat] = 1
-global.ExtendedTextBox[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
+global.EnableAttackFromBackRow[CardStat] = 1
+global.ExtendedTextbox[CardStat] = 1
 
 
 CardStat = 16718
 {
-global.CardName[CardStat] = 'Seraphic Notes, Tiribott'
+global.CardName[CardStat] = 'Seraphic Notes, Telibeaut'
 global.CardText[CardStat] = 'Keter Sanctuary/Angel/Fantome
 
 AUTO [Back Row Center RC]: When your unit with "Lianorn" in its card name is attacked, COST [retire this unit], and that unit gets power +15000 until end of battle.'
@@ -13672,7 +13696,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16719
 {
-global.CardName[CardStat] = 'Seraphic Notes, Bertiena'
+global.CardName[CardStat] = 'Seraphic Notes, Vertiena'
 global.CardText[CardStat] = 'Keter Sanctuary/Angel/Fantome
 
 AUTO [Back Row Left RC]: When this unit stand by the ability of your grade 3 or greater vanguard with "Lianorn" in its card name, your vanguard gets drive +1 until end of that battle.
@@ -13687,12 +13711,12 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16720
 {
-global.CardName[CardStat] = 'Seraphic Notes, Ferktes'
+global.CardName[CardStat] = 'Seraphic Notes, Feructess'
 global.CardText[CardStat] = 'Keter Sanctuary/Angel/Fantome
 
 AUTO [Front Row Left RC]: When this unit stand by the ability of your grade 3 or greater vanguard with "Lianorn" in its card name, your vanguard gets critical +1 until end of turn.
 
-AUTO: When this unit intercepts from the front row left RC, if you have a grade 3 or greater vanguard with "Lianorn" in its card name, the attacking unit’s critical is 2 or greater, and its critical is increased by a non-trigger effect ability or its original critical is 2 or greater, this unit gets shield +10000 until end of battle.'
+AUTO: When this unit intercepts from the front row left RC, if you have a grade 3 or greater vanguard with "Lianorn" in its card name, the attacking unit’s critical is 2 or greater and its critical was increased by abilities other than trigger effects or its original critical is 2 or greater, this unit gets shield +10000 until end of battle.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 3
 }
@@ -13887,7 +13911,7 @@ global.DCards[CardStat] = 3
 }
 global.PowerStat[CardStat] = 18000
 global.DefensePowerStat[CardStat] = 0
-global.ExtendedTextBox[CardStat] = 1
+global.ExtendedTextbox[CardStat] = 1
 
 
 CardStat = 16770
@@ -13942,10 +13966,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16889
 {
-global.CardName[CardStat] = 'Bel-Fiore, Leti'
+global.CardName[CardStat] = 'Bel-Fiore, Reiti'
 global.CardText[CardStat] = 'Keter Sanctuary/Human
 
-AUTO [Drop/Order Zone]: When your opponent’s grade 4 or greater unit is placed on VC or RC, if all of your rear-guards have different card names from this card, COST [Soul Blast 1], and call this card to RC.
+AUTO [Drop/Order Zone]: When a grade 4 or greater unit is placed on your opponent’s VC or RC, if all of your rear-guards have different card names from this card, COST [Soul Blast 1], and call this card to RC.
 
 CONT [RC/GC]: If your opponent’s vanguard is grade 4 or greater, this unit gets power +5000 / shield +5000. (Active on opponent’s turn too)'
 global.UnitGrade[CardStat] = 1
@@ -13957,10 +13981,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16890
 {
-global.CardName[CardStat] = 'Bel-Fiore, Colca'
+global.CardName[CardStat] = 'Bel-Fiore, Corqa'
 global.CardText[CardStat] = 'Keter Sanctuary/Human
 
-AUTO: When this unit is placed on RC, if you have a vanguard with "Bel-Fiore" in its card name, COST [Counter Blast 1 or put a card from hand into soul], draw a card, and if your vanguard is grade 3 or greater, choose a card with "Bel-Fiore" in its card name from your drop, engage it in your Garden, and this unit gets power +5000 until end of turn.'
+AUTO: When this unit is placed on RC, if you have a vanguard with "Bel-Fiore" in its card name, COST [Counter Blast 1 or put a card from hand into soul], draw a card, and if your vanguard is grade 3 or greater, choose up to one card with "Bel-Fiore" in its card name from your drop, engage it to your Garden, and this unit gets power +5000 until end of turn.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 3
 }
@@ -13990,6 +14014,7 @@ CardStat = 16953
 {
 global.CardName[CardStat] = 'Pristine Dragon'
 global.CardText[CardStat] = 'Keter Sanctuary/Cosmo Dragon
+
 AUTO: When this unit is placed on RC from drop, if you have a grade 3 or greater vanguard with "Rezael" in its card name, until end of your opponent’s next turn, this unit gets "Intercept", can intercept from the back row, and cannot be retired from RC by card effects.
 
 CONT [GC]: If you have a grade 3 or greater vanguard with "Rezael" in its card name, this unit gets shield +5000.'
@@ -14053,8 +14078,8 @@ global.CardName[CardStat] = 'Rishium Dragon of Infinity, Levidras "Fantome"'
 global.CardText[CardStat] = 'Keter Sanctuary/Cosmo Dragon/Fantome
 
 ACT [VC] 1/Turn: COST [Counter Blast 1], choose one of your RC without any Infinity Lens markers, and put an Infinity Lens marker.
-AUTO [VC]: When your unit on a RC with an Infinity Lens marker attacks or boosts, Energy Charge 1, and that unit gets power +5000 until end of that battle.
-[Fantome Skill] - ACT [VC] 1/Turn: COST [Bind a Crimson Moon card from hand, soul, or drop], look at the same number of cards from the top of your deck as the number of Crimson Moon cards in your bind zone, choose up to two cards from among them, put them on the top of the deck in any order, and put the rest on the bottom of the deck in any order. If your opponent’s vanguard is grade 3 or greater, for each card put on the bottom of the deck by this effect, choose one of your units, and it gets power +5000 until end of turn.
+AUTO [VC]: When a unit on a RC with your Infinity Lens marker attacks or boosts, Energy Charge 1, and that unit gets power +5000 until end of that battle.
+[Fantome Skill] - ACT [VC] 1/Turn: COST [Bind a Crimson Moon card from hand, soul, or drop], look at the same number of cards from the top of your deck as the number of Crimson Moon cards in your bind zone, choose up to two cards from among them, put them on the top of the deck in any order, and put the rest on the bottom of the deck in any order. If your opponent’s vanguard is grade 3 or greater, choose one of your units for each card put on th bottom of the deck by this effect, and they get power +5000 until end of turn.
 (SHIFT +Left Click to get Infinity Lens marker)
 (Hold TAB to view the related card.)'
 global.UnitGrade[CardStat] = 3
@@ -14071,10 +14096,10 @@ global.TokenSummonerQuantity[CardStat] = 1
 
 CardStat = 16958
 {
-global.CardName[CardStat] = 'Inaxible Saberia'
+global.CardName[CardStat] = 'Inacsible Sirberia'
 global.CardText[CardStat] = 'Keter Sanctuary/High Beast/Fantome
 
-CONT [RC]: If this unit is on an Infinity Lens marker, this unit cannot be chosen by your opponent’s card effects, and gets power +5000. (Active on opponent’s turn too)'
+CONT [RC]: If this unit is on a RC with an Infinity Lens marker, this unit cannot be chosen by your opponent’s card effects, and gets power +5000. (Active on opponent’s turn too)'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 3
 }
@@ -14084,7 +14109,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16959
 {
-global.CardName[CardStat] = 'Rishium Beast, Satur Urkt'
+global.CardName[CardStat] = 'Rishium Beast, Sutle Wolct'
 global.CardText[CardStat] = 'Keter Sanctuary/High Beast/Fantome
 
 CONT [RC]: If this unit is on a RC with an Infinity Lens marker, this unit gets "AUTO: When this unit intercepts, COST [Soul Blast 1], and this unit get shield +15000 until end of that battle.".'
@@ -14100,7 +14125,7 @@ CardStat = 16960
 global.CardName[CardStat] = 'Sage of Silent Illusion, Clarence'
 global.CardText[CardStat] = 'Keter Sanctuary/Giant/Fantome
 
-AUTO [RC]: At the end of the battle this unit boosted, if you have three or more Infinity Lens markers, and you did not Counter Charge this turn, COST [put this unit into soul], and Counter Charge 1.
+AUTO [RC]: At the end of the battle this unit boosted, if there are three or more of your Infinity Lens markers, and you did not Counter Charge this turn, COST [put this unit into soul], and Counter Charge 1.
 
 AUTO [RC]: When this unit boosts, if the boosted unit is on a RC with an Infinity Lens marker, this unit gets power +5000 until end of that battle.'
 global.UnitGrade[CardStat] = 1
@@ -14112,10 +14137,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16961
 {
-global.CardName[CardStat] = 'Silent Realm Magic, Ralveite'
+global.CardName[CardStat] = 'Magic of Serenity, Lalveite'
 global.CardText[CardStat] = 'Keter Sanctuary/Human/Fantome
 
-AUTO [RC]: When this unit on a RC with an Infinity Lens marker attacks, COST [Energy Blast 2], and perform one of the following according to the number of trigger cards revealed during drive checks this turn.
+AUTO [RC]: When this unit attacks from a RC with an Infinity Lens marker, COST [Energy Blast 2], and perform one of the following according to the number of trigger cards your drive check revealed this turn.
 • One or less - This unit get power +5000 until end of turn.
 • Two or more - Look at the top card of your deck, put it on the top of the deck or into soul, and this unit gets power +10000 until end of turn.
 
@@ -14135,7 +14160,7 @@ global.CardText[CardStat] = 'Keter Sanctuary/High Beast/Fantome
 
 CONT [RC]: During the battle this unit boosted, if you have a grade 3 or greater vanguard with "Levidras" in its card name, this unit gets power +2000.
 
-AUTO [RC]: When this unit boosts a grade 3 or greater vanguard with "Levidras" in its card name, if this unit is on an Infinity Lens marker, COST [Counter Blast 1], choose one of your rear-guards on a RC with an Infinity Lens marker, and stand it. If you have four or more Infinity Lens markers, stand all of your rear-guards in the same column as that chosen unit. '
+AUTO [RC]: When this unit boosts a grade 3 or greater vanguard with "Levidras" in its card name, if this unit is on an Infinity Lens marker, COST [Counter Blast 1], choose a rear-guard on your front row RC with an Infinity Lens marker, and stand it. If there are four or more of your Infinity Lens markers, stand all of your rear-guards in the same column as the chosen unit. '
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 3
 }
@@ -14148,9 +14173,9 @@ CardStat = 16963
 global.CardName[CardStat] = 'Sage of Formosity, Charmnet'
 global.CardText[CardStat] = 'Keter Sanctuary/Giant/Fantome
 
-ACT [Drop]: If you have two or more Infinity Lens markers, and all of your rear-guards have different card names from this card, COST [Energy Blast 3], and call this card to RC.
+ACT [Drop]: If there are two or more of your Infinity Lens markers, and all of your rear-guards have different card names from this card, COST [Energy Blast 3], and call this card to RC.
 
-AUTO [RC]: When this unit attacks a grade 3 or greater unit, if this unit is on a RC with an Infinity Lens marker, this unit gets power +10000 unitl end of that battle, at the end of that battle, COST [put this unit into soul], and draw a card.'
+AUTO [RC]: When this unit attacks a grade 3 or greater unit, if this unit is on a RC with an Infinity Lens marker, until end of that battle, this unit gets power +10000, at the end of that battle, COST [put this unit into soul], and draw a card.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 3
 global.PersonaRide[CardStat] = 1
@@ -14166,7 +14191,7 @@ global.CardText[CardStat] = 'Keter Sanctuary/Cosmo Dragon/Fantome
 
 AUTO: When this unit is placed on RC, COST [Counter Blast 1], and draw a card. If you have a grade 3 or greater vanguard with "Levidras" in its card name, this unit gets power +5000 until end of turn.
 
-AUTO [RC] 1/Turn: When your grade 3 or greater vanguard with "Levidras" in its card name attacks, if this unit is on a RC with an Infinity Lens marker, COST [Energy Blast 3], stand this unit, it gets power +5000 until end of turn, and you cannot stand rear-guards by the ability of units with the same card name as this unit until end of turn.'
+AUTO [RC] 1/Turn: When your grade 3 or greater vanguard with "Levidras" in its card name attacks, if this unit is on a RC with an Infinity Lens marker, COST [Energy Blast 3], stand this unit, it gets power +5000 until end of turn, and you cannot stand rear-guards with the ability of cards with the same card name as this unit until end of turn.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 3
 }
@@ -14224,10 +14249,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 17062
 {
-global.CardName[CardStat] = 'Patrol of Truths, Ventesta'
+global.CardName[CardStat] = 'Patrol of True Veracity, Ventesta'
 global.CardText[CardStat] = 'Keter Sanctuary/Angel
 
-AUTO: When this unit is rode upon by "Knight of True Courage, Ascensior", look at the top seven cards of your deck, choose up to one card with "Rezael" or "Mythisch" in its card name from among them, reveal it and put it into hand, and shuffle the deck. If you did not reveal a card, you may call this card to RC. If you called a card, Soul Charge 1.'
+AUTO: When this unit is rode upon by "Knight of True Bravery, Ascensior", look at the top seven cards of your deck, choose up to one card with "Rezael" or "Mythisch" in its card name from among them, reveal it and put it into hand, and shuffle the deck. If you did not reveal a card, you may call this card to RC. If you called a card, Soul Charge 1.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 3
 }
@@ -14237,10 +14262,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 17063
 {
-global.CardName[CardStat] = 'Knight of True Courage, Ascensior'
+global.CardName[CardStat] = 'Knight of True Bravery, Ascensior'
 global.CardText[CardStat] = 'Keter Sanctuary/Angel
 
-AUTO: When this unit is rode upon by a grade 3, if that unit’s original name is "Fated One of Miracles, Rezael", put a Moon Gate token in your order zone.
+AUTO: When this unit is rode upon by a grade 3, if that unit’s original card name is "Fated One of Miracles, Rezael", put a Moon Gate token in your order zone.
 
 (You will be prompted to get the token upon ride.)
 
@@ -14248,13 +14273,13 @@ AUTO: When this unit is rode upon by a grade 3, if that unit’s original name i
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 3
 global.AnotherSide[CardStat] = 17065
-global.TokenSummoner[CardStat] = 17065
-global.TokenSummonerPosition[CardStat] = 'RodeUpon'
-global.TokenSummonerRodeUponNumber[CardStat] = 12537
-global.TokenSummonerQuantity[CardStat] = 1
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+global.TokenSummoner[CardStat] = 17065
+global.TokenSummonerPosition[CardStat] = 'RodeUpon'
+global.TokenSummonerQuantity[CardStat] = 1
+global.TokenSummonerRodeUponNumber[CardStat] = 12537
 
 
 CardStat = 17064
@@ -14264,9 +14289,9 @@ global.CardText[CardStat] = 'Keter Sanctuary/Angel
 
 CONT: This card can only ride from a card with "Rezael" in its card name.
 
-CONT [VC]: During your turn, all of your units get power +5000, and if your soul or drop has a "Fated One of Miracles, Rezael", this unit gets all of its [Divine Skill].
+CONT [VC]: During your turn, all of your units get power +5000, and if your soul or drop has a "Fated One of Miracles, Rezael", this unit gets all of their [Divine Skill].
 
-AUTO [VC] 1/Turn: When this unit attacks, COST [Counter Blast 1], choose up to two grade 2 or greater cards with different card names from your drop, and call them to RC. Then, COST [discard a card with the same card name as this unit or with "Mythisch" in its card name from hand], choose a grade 3 or less card from your drop, call it to RC, and all of the units called by this effect get power +5000 until end of turn.'
+AUTO [VC] 1/Turn: When this unit attacks, COST [Counter Blast 1], choose up to two grade 2 or greater cards with different card names from your drop, and call them to RC. Then, COST [discard a card with the same card name as this unit or a card with "Mythisch" in its card name from hand], choose a grade 3 or less card from your drop, call it to RC, and all of the units called by this effect get power +5000 until end of turn.'
 global.UnitGrade[CardStat] = 4
 global.DCards[CardStat] = 3
 }
@@ -14276,7 +14301,7 @@ global.DefensePowerStat[CardStat] = 0
 
 CardStat = 17066
 {
-global.CardName[CardStat] = 'Patrol of Forefront, Thredda'
+global.CardName[CardStat] = 'Knight of Premise, Sledda'
 global.CardText[CardStat] = 'Keter Sanctuary/Human
 
 AUTO: When this unit is put on GC, choose a grade 3 with "Rezael" in its card name from your ride deck, and you may reveal it. If you revealed a card, or you have a grade 3 or greater vanguard with "Rezael" in its card name, until end of that battle, this unit gets shield +5000, and when this unit would be retired from GC, put it into soul instead.
@@ -14294,11 +14319,11 @@ CardStat = 17067
 global.CardName[CardStat] = 'Flower Rain Angel'
 global.CardText[CardStat] = 'Keter Sanctuary/Angel
 
-AUTO: When this unit is placed on RC from hand, choose a grade 3 card with "Rezael" in its card name from your ride deck, and you may reveal it. If you revealed a card, or you have a grade 3 or greater vanguard with "Rezael" in its card name, COST [Counter Blast 1], and perform one of the following.
+AUTO: When this unit is placed on RC from hand, choose a grade 3 with "Rezael" in its card name from your ride deck, and you may reveal it. If you revealed a card, or you have a grade 3 or greater vanguard with "Rezael" in its card name, COST [Counter Blast 1], and perform one of the following.
 • Draw a card.
-• If its not the battle phase, and your order zone has Moon Gate, choose a grade 2 or greater card from your drop, and call it to RC.
+• If its not the battle phase, and your order zone has a "Moon Gate", choose a grade 2 or greater card from your drop, and call it to RC.
 
-CONT [RC]: If your order zone has Moon Gate, this unit gets "Boost".'
+CONT [RC]: If your order zone has a "Moon Gate", this unit gets "Boost".'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 3
 }
@@ -14308,14 +14333,14 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 17068
 {
-global.CardName[CardStat] = 'Mythisch of Twin Skies, Freyvuls'
+global.CardName[CardStat] = 'Mythisch of Twin Skies, Hrasvelz'
 global.CardText[CardStat] = 'Keter Sanctuary/Mythisch
 
-CONT [RC/GC]: This unit gets shield +10000, and if your order zone has Moon Gate, it also gets "Intercept".
+CONT [RC/GC]: This unit gets shield +10000, and if your order zone has a "Moon Gate", it also gets "Intercept".
 
-CONT: If your order zone has Moon Gate, this card gets all of the following.
+CONT: If your order zone has a "Moon Gate", this card gets all of the following.
 • AUTO [RC]: When this unit attacks, if your opponent’s vanguard is grade 3 or greater, this unit gets power +5000 until end of that battle.
-• AUTO [Front Row RC] 1/Turn: At the end of the battle "Miracles of the Moon, Rezael Veritas" on your VC attacked, if this unit was placed by your vanguard’s ability this turn, and your vanguard did not stand during this battle phase, COST [rest this unit and put two cards with "Mythisch" in their card names from drop on the bottom of the deck in any order], stand your vanguard, and until end of turn, that unit gets drive -3, and increase its power  by this unit’s power.'
+• AUTO [Front Row RC] 1/Turn: At the end of the battle the "Miracles of the Moon, Rezael Veritas" on your VC attacked, if this unit was placed by your vanguard’s ability this turn, and your vanguard did not stand this battle phase, COST [rest this unit & choose two cards with "Mythisch" in their card names from drop, and put them on the bottom of the deck in any order], stand your vanguard, until end of turn, it gets drive -3, and increase that unit’s power  by this unit’s power.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 3
 global.PersonaRide[CardStat] = 1
@@ -14715,3 +14740,65 @@ global.Rarity[CardStat] = '3R'
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
 global.AttackFromRBuff[CardStat] = 5000
+
+
+CardStat = 17515
+{
+global.CardName[CardStat] = 'Formulights, "Zo=V" Gorleon '
+global.CardText[CardStat] = 'Keter Sanctuary/Zodiac
+AUTO [RC]: When placed by the ability of a card with "Nox" in its card name, until end of your opponent’s next turn, this unit cannot be chosen by your opponent’s card effects, and it gets critical +1.
+AUTO [RC] [On Attack]: If you have a grade 3 or greater VG with "Nox" in its card name, this unit gets power +10000 until end of that battle.
+CONT [RC/GC]: If you have a VG with "Formulights" in its card name, this unit gets "Intercept", and shield +10000.'
+
+DualisName = 'Formulights Sign: Combination'
+DualisText = 'Keter Sanctuary/Normal Order
+Play this with COST [Soul Blast 1] if you have a VG with "Formulights" in its card name!
+
+Energy Charge 1, and call this card to RC as a unit. If your VG is grade 3 or greater, COST [Counter Blast 1 or Soul Blast 1 grade 3 or greater card with "Nox" in its card name], choose a grade 1 or less card with "Formulights" in its card name from your drop, and call it to a back row RC in the same column as this unit.'
+
+global.UnitGrade[CardStat] = 3
+global.DCards[CardStat] = 3
+global.CardInClan[CardStat] = 30
+global.PersonaRide[CardStat] = 1
+global.SetCode[CardStat] = 'VL-SS02-005'
+global.Rarity[CardStat] = 'TD'
+global.ExtendedTextBox[CardStat] = 1
+}
+global.PowerStat[CardStat] = 13000
+global.DefensePowerStat[CardStat] = 0
+global.AttackFromRBuff[CardStat] = 10000
+AddDualis(CardStat, DualisName, DualisText, 2)
+
+
+CardStat = 17535
+{
+global.CardName[CardStat] = 'Light Dragon Deity of Honors, Amartinoa '
+global.CardText[CardStat] = 'Keter Sanctuary/Cosmo Dragon/Over Trigger
+
+(You may only have one over trigger in a deck. When revealed as a trigger, remove that card, draw a card, choose one of your units, and it gets power +100 Million until end of turn! If revealed during drive check, activate its additional effect!)
+
+Additional Effect - Until end of turn, you also perform drive checks for the battles your rear-guards attack!'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 3
+global.CardCopies[CardStat] = 1
+}
+global.TriggerUnit[CardStat] = 6
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 50000
+
+
+CardStat = 17547
+{
+global.CardName[CardStat] = 'Formulights, "Zo=VIII" Scorvius'
+global.CardText[CardStat] = 'Keter Sanctuary/Zodiac
+
+AUTO [RC]: When this is placed from deck or hand, look at the top five cards of your deck, choose up to one card with "Formulights" in its different card name from this unit, reveal it and put it into hand, and shuffle the deck. If you put a card into to hand, perform "You may Energy Blast 3. If you did not, choose a card from your hand, and discard it.".
+
+CONT [RC]: If your Formula Count is at least four, this unit gets power +5000. (Active on opponent’s turn too)
+
+AUTO [RC/Hand]: At the beginning of the guard step of the battle that your unit with "Formulights" in its card name is attacked, COST [bind this card], choose one of your units being attacked, and it gets power +10000 until end of that battle. (Performed before calling guardians and intercepting)'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 3
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
