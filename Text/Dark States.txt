@@ -286,12 +286,15 @@ CardStat = 8323
 global.CardName[CardStat] = 'Hades Dragon Deity of Resentment, Gallmageheld'
 global.CardText[CardStat] = 'Dark States/Abyss Dragon/Over Trigger
 
-(You may only have one over trigger in a deck. When revealed as a trigger, remove that card, draw a card, choose one of your units, and it gets power +100 Million until end of turn! If revealed during drive check, activate its additional effect!)
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Choose one of your units, and it gets power +100 Million until end of turn. Draw a card. All of your front row units get power +10000 until end of turn. You get "During your turn, all of your VG get power +10000 / critical +1" until end of this fight.
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
 
-Additional Effect - You get "During your turn, all of your vanguards get power +10000 / critical +1" until end of this fight!'
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 2
 global.CardCopies[CardStat] = 1
+global.AnotherSide[CardStat] = 17514
 }
 global.TriggerUnit[CardStat] = 6
 global.PowerStat[CardStat] = 5000
@@ -3649,7 +3652,12 @@ CardStat = 10834
 global.CardName[CardStat] = 'Terrifying Wicked Dragon King, Vamfrieze'
 global.CardText[CardStat] = 'Dark States/Abyss Dragon/Over Trigger
 
-Additional Effect - You get "During your turn, all of your vanguards get power +10000 / critical +1" until end of this fight!'
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Choose one of your units, and it gets power +100 Million until end of turn. Draw a card. All of your front row units get power +10000 until end of turn. You get "During your turn, all of your VG get power +10000 / critical +1" until end of this fight.
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
+
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 2
 global.CardCopies[CardStat] = 1
@@ -5064,7 +5072,12 @@ CardStat = 12077
 global.CardName[CardStat] = 'Dark States Nation King'
 global.CardText[CardStat] = 'Dark States/Over Trigger
 
-Additional Effect - Choose one of your units, and it gets power +100 Million until end of turn!'
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Perform "Choose one of your units, and it gets power +100 Million until end of turn." two times.
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
+
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 2
 global.CardCopies[CardStat] = 1
@@ -6664,10 +6677,14 @@ global.CardName[CardStat] = 'Sword Emperor Dragon of Supremacy, Mordigarrah'
 global.CardText[CardStat] = 'Dark States/Abyss Dragon/Over Trigger
 
 (STANDARD JP & EN: You can only run this card if you do not have Sugary and Scary Land, Heartluru in your deck.)
-
 CONT: This card is regarded as "Spiritual King of Ignition, Valnout".
 
-Additional Effect - Choose one of your stand rear-guards, and it gets "AUTO [RC] 1/Turn: At the end of the battle this unit attacked, stand this unit." until end of turn. If you did not choose a card, draw a card, choose up to one unit card from hand, and call it to RC.'
+(You may only have one over trigger in a deck. When revealed as a trigger, remove this card, draw a card, and perform the following.)
+• Drive Check - Choose one of your units, and it gets power +100 Million until end of turn. Choose one of your stand RG, and it gets "AUTO [RC] 1/Turn: At the end of the battle this unit attacked, stand this unit." until end of turn. If you did not choose a card, draw a card, choose up to one unit card from your hand, and call it to RC. 
+• Damage Check - Choose one of your units, and it gets power +10000 until end of turn. Choose a card from your damage zone, turn it face up, and put a Over Shield ticket into hand.
+
+CONT: When this unit would be moved to other zones from GC, remove it instead. This ability cannot be affected by anything other than this card. (Also removed when retired and bound)'
+global.AnotherSide[CardStat] = 17514
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 2
 global.CardCopies[CardStat] = 1
@@ -12479,3 +12496,290 @@ global.Rarity[CardStat] = '3R'
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17516
+{
+global.CardName[CardStat] = 'Turuturul'
+global.CardText[CardStat] = 'Dark States/High Beast
+
+AUTO: When this unit is rode upon, if you went second, draw a card.'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 2
+global.SetCode[CardStat] = 'VL-SS01-004'
+global.Rarity[CardStat] = 'TD'
+}
+global.PowerStat[CardStat] = 6000
+global.DefensePowerStat[CardStat] = 5000
+global.TokenSummoner[CardStat] = 17518
+global.TokenSummonerPosition[CardStat] = 'RodeUpon'
+global.TokenSummonerRodeUponNumber[CardStat] = 17517
+global.TokenSummonerQuantity[CardStat] = 1
+
+
+CardStat = 17517
+{
+global.CardName[CardStat] = 'Sasasalutare'
+global.CardText[CardStat] = 'Dark States/Warbeast
+
+AUTO [VC]: When placed by riding from "Turuturul", choose one of your front row RC, put a Veil marker, and you cannot ride grade 3 or greater cards without "Carpe Diem" in their card names until end of this fight.
+
+AUTO: When this unit is rode upon by "Iris, Iactor", if you have a Veil marker on your RC, choose one of your front row RC without any Veil markers, and put a Veil marker.
+
+(You will be prompted to get the marker upon ride.)
+(Hold TAB to view the related card.)'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 2
+global.SetCode[CardStat] = 'VL-SS01-003'
+global.Rarity[CardStat] = 'TD'
+global.AnotherSide[CardStat] = 17518
+global.TokenSummoner[CardStat] = 17518
+global.TokenSummonerPosition[CardStat] = 'RodeUpon'
+global.TokenSummonerRodeUponNumber[CardStat] = 17519
+global.TokenSummonerQuantity[CardStat] = 1
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17519
+{
+global.CardName[CardStat] = 'Iris, Iactor'
+global.CardText[CardStat] = 'Dark States/Human
+
+AUTO: When this unit is rode upon by a grade 3 with "Carpe Diem" in its card name, if you have a Veil marker on your RC, choose one of your VC, and put a Veil marker.
+
+AUTO [VC] 1/Turn: When this unit is attacked, if your opponent’s VG is grade 3 or greater, COST [Energy Blast 1], choose one of your Veil cards, and turn it face up.
+
+(You will be prompted to get the marker upon ride.)
+(Hold TAB to view the related card.)'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 2
+global.SetCode[CardStat] = 'VL-SS01-002'
+global.Rarity[CardStat] = 'TD'
+global.AnotherSide[CardStat] = 17518
+global.TokenSummoner[CardStat] = 17518
+global.TokenSummonerPosition[CardStat] = 'RodeUpon'
+global.TokenSummonerRodeUponNumber[CardStat] = 17520
+global.TokenSummonerQuantity[CardStat] = 1
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17520
+{
+global.CardName[CardStat] = 'Magear Performer, Reezes'
+global.CardText[CardStat] = 'Dark States/Workeroid
+
+CONT [RC]: If this unit was placed from Veil Zone this turn, this unit gets power +10000.'
+
+DualisName = 'Amazing UnVeil!'
+DualisText = 'Dark States/Normal Order/Trick
+
+CONT: This card cannot be played.
+
+AUTO [Veil Zone]: When this card is turned face up during your opponent’s turn, choose one of your VG, and it gets power +20000 until end of that battle.'
+
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 2
+global.CardInClan[CardStat] = 30
+global.SetCode[CardStat] = 'VL-SS01-006'
+global.Rarity[CardStat] = 'TD'
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+AddDualis(CardStat, DualisName, DualisText, 2)
+
+
+CardStat = 17521
+{
+global.CardName[CardStat] = 'Carpe Diem, Illus'
+global.CardText[CardStat] = 'Dark States/Workeroid
+
+ACT [VC] 1/Turn: COST [Energy Blast 1], choose up to three of your Veil Zones without any Veil cards, and put one card from your hand in each of them. If you put one or more cards, draw a card. Then, if your opponent’s VG is grade 3 or greater, you get "All of your front row units get power +5000." until end of turn.
+
+AUTO [VC] [When Attack]: COST [Counter Blast 1 & return a RG to hand], choose one of your Veil cards, call it to an open RC, and that unit gets power +10000 until end of turn.
+
+AUTO [VC]: When this unit is attacked, COST [Energy Blast 1], choose up to one of your Veil cards, and turn it face up.'
+global.UnitGrade[CardStat] = 3
+global.DCards[CardStat] = 2
+global.PersonaRide[CardStat] = 1
+global.SetCode[CardStat] = 'VL-SS01-001'
+global.Rarity[CardStat] = 'TD'
+}
+global.PowerStat[CardStat] = 13000
+global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17522
+{
+global.CardName[CardStat] = 'Magear Magician, Actiesta '
+global.CardText[CardStat] = 'Dark States/Workeroid
+
+AUTO [RC] [When Attack]: This unit gets power +5000 until end of that battle. If it was placed from the Veil Zone this turn, this unit also gets power +5000 / critical +1.'
+
+DualisName = 'Marvelous Vanish!'
+DualisText = 'Dark States/Normal Order/Trick
+
+CONT: This card cannot be played.
+
+AUTO [Veil Zone]: When this card is turned face up during your opponent’s turn, COST [Counter Blast 1 & discard a trigger card from hand], choose one of your opponent’s attacking RG, and return it to hand.'
+
+global.UnitGrade[CardStat] = 3
+global.DCards[CardStat] = 2
+global.CardInClan[CardStat] = 30
+global.PersonaRide[CardStat] = 1
+global.SetCode[CardStat] = 'VL-SS01-005'
+global.Rarity[CardStat] = 'TD'
+}
+global.PowerStat[CardStat] = 13000
+global.DefensePowerStat[CardStat] = 0
+AddDualis(CardStat, DualisName, DualisText, 3)
+
+
+CardStat = 17523
+{
+global.CardName[CardStat] = 'Magear Beast, Croux'
+global.CardText[CardStat] = 'Dark States/Gear Beast
+
+AUTO [Drop]: When a Veil card is put in your Veil Zone during your turn, if you have a VG with "Carpe Diem" in its card name, and your unit with the same card name as this card was not placed from drop this turn, call this card to a back row RC, and if your opponent’s VG is grade 3 or greater, this unit gets power +5000 until end of turn.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 2
+global.SetCode[CardStat] = 'VL-SS01-011'
+global.Rarity[CardStat] = 'TD'
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17524
+{
+global.CardName[CardStat] = 'Magear Performer, Rudelk'
+global.CardText[CardStat] = 'Dark States/Workeroid
+
+AUTO [RC] [When Attack]: If you have a VG with "Carpe Diem" in its card name, this unit gets power +5000 until end of that battle.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 2
+global.SetCode[CardStat] = 'VL-SS01-007'
+global.Rarity[CardStat] = 'TD'
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+global.AttackFromRBuff[CardStat] = 5000
+
+
+CardStat = 17525
+{
+global.CardName[CardStat] = 'Magear Performer, Rayball'
+global.CardText[CardStat] = 'Dark States/Workeroid
+
+AUTO [RC]: When placed, if there is a Veil marker on this units’ circle, COST [Counter Blast 1], and draw a card. You may Soul Charge 1 .
+
+AUTO [RC] [When Attack]: If you have a VG with "Carpe Diem" in its card name, this unit gets power +5000 until end of that battle.
+
+CONT [RC]: If you have a Veil marker in the same column as this unit, this unit gets "Boost".'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 2
+global.SetCode[CardStat] = 'VL-SS01-008'
+global.Rarity[CardStat] = 'TD'
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+global.AttackFromRBuff[CardStat] = 5000
+
+
+CardStat = 17526
+{
+global.CardName[CardStat] = 'Show Of The Stage!'
+global.CardText[CardStat] = 'Dark States/Normal Order/Trick
+
+[My Vanguard]: "Carpe Diem, Illus" (If you have a grade 3 or greater VG with "Carpe Diem, Illus"" in its card name, or your VG is grade 2 or less and your ride deck has a grade 3 with "Carpe Diem, Illus"" in its card name, the following abilities are active)
+
+This card can be played from Veil Zone.
+
+Put this card into soul, look at the top seven cards of your deck, choose up to one unit card with "Magear" or "Carpe Diem" in its card name, or up to one Trick card with a different card name from this card from among them, reveal it and put it into hand, and shuffle the deck.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 2
+global.CardInClan[CardStat] = 30
+global.SetCode[CardStat] = 'VL-SS01-018'
+global.Rarity[CardStat] = 'TD'
+}
+global.PowerStat[CardStat] = 0
+global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17527
+{
+global.CardName[CardStat] = 'Excrates Dragon'
+global.CardText[CardStat] = 'Dark States/Abyss Dragon
+
+CONT: Sentinel (You may only have up to four cards with "CONT: Sentinel" in a deck. When it would be moved to other zones from GC, it is removed by the rules.)
+
+AUTO: When this unit is put on GC, choose one of your units, and it cannot be hit until end of that battle. If your hand has two or more cards, choose a card from your hand, and discard it.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 2
+global.SetCode[CardStat] = 'VL-SS01-012'
+global.Rarity[CardStat] = 'TD'
+}
+global.PowerStat[CardStat] = 6000
+global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17528
+{
+global.CardName[CardStat] = 'Magear Beast, Leodies'
+global.CardText[CardStat] = 'Dark States/Human/Critical Trigger'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 2
+global.SetCode[CardStat] = 'VL-SS01-015'
+global.Rarity[CardStat] = 'TD'
+}
+global.TriggerUnit[CardStat] = 2
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 15000
+
+
+CardStat = 17529
+{
+global.CardName[CardStat] = 'Magear Beast, Pirakka'
+global.CardText[CardStat] = 'Dark States/Gear Beast/Front Trigger'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 2
+global.SetCode[CardStat] = 'VL-SS01-016'
+global.Rarity[CardStat] = 'TD'
+}
+global.TriggerUnit[CardStat] = 5
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 15000
+
+
+CardStat = 17530
+{
+global.CardName[CardStat] = 'Magear Performer, Filram'
+global.CardText[CardStat] = 'Dark States/Gear Beast/Heal Trigger'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 2
+global.SetCode[CardStat] = 'VL-SS01-017'
+global.Rarity[CardStat] = 'TD'
+}
+global.TriggerUnit[CardStat] = 4
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 15000
+
+
+CardStat = 17531
+{
+global.CardName[CardStat] = 'Hades Dragon Deity of Resentment, Gallmageheld '
+global.CardText[CardStat] = 'Dark States/Abyss Dragon/Over Trigger
+
+(You may only have one over trigger in a deck. When revealed as a trigger, remove that card, draw a card, choose one of your units, and it gets power +100 Million until end of turn! If revealed during drive check, activate its additional effect!)
+
+Additional Effect - You get "During your turn, all of your vanguards get power +10000 / critical +1" until end of this fight!'
+global.UnitGrade[CardStat] = 0
+global.DCards[CardStat] = 2
+global.CardCopies[CardStat] = 1
+}
+global.TriggerUnit[CardStat] = 6
+global.PowerStat[CardStat] = 5000
+global.DefensePowerStat[CardStat] = 50000
