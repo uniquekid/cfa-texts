@@ -15438,14 +15438,14 @@ CardStat = 17450
 global.CardName[CardStat] = 'Moonflower Extravagance, Naalia'
 global.CardText[CardStat] = 'Lyrical Monasterio/Dragon Empire/Warbeast/ Fantome
 
-[My Vanguard]: "Lisciafael" (If you have a grade 3 or greater vanguard with "Lisciafael" in its card name, or your vanguard is grade 2 or less and your ride deck has a grade 3 with "Lisciafael" in its card name, the following abilities are active)
+[My Vanguard]: "Lisciafael"
+
 AUTO: When this card is discarded from hand during your turn, put this card into soul, look at the top seven cards of your deck, choose up to one normal order from among them, reveal it and put it into hand, and shuffle the deck.
 AUTO: When this unit is put on GC from hand, until end of that battle, this unit gets "AUTO: When this unit is retired from GC, put this card into soul.", and shield +5000.
 ACT [Soul]: If your opponent’s vanguard is grade 2 or greater, and you do not have a rear-guard with the same card name as this card, COST [Soul Blast 2 cards other than this card], call this card to RC, and if your vanguard is grade 3 or greater, perform "this unit gets power +5000 until end of turn" or "this unit gets "Boost" until end of turn".'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 6
 global.DCards2[CardStat] = 1
-global.ExtendedTextBox[CardStat] = 1
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -15463,3 +15463,23 @@ global.CardBanned[CardStat] = 1
 }
 global.PowerStat[CardStat] = 2026
 global.DefensePowerStat[CardStat] = 2011
+
+
+CardStat = 17504
+{
+global.CardName[CardStat] = 'Sky’s The Limit, Latphiel'
+global.CardText[CardStat] = 'Lyrical Monasterio/Angel
+
+[My Vanguard]: "Alestiel"
+
+AUTO: When this card is discarded from hand during your turn, COST [Soul Blast 1 or Energy Blast 3], and draw a card. If your VG is grade 3 or greater, choose up to one card with "Alestiel" in its card name from your drop, and put it on the bottom of the deck.
+
+AUTO [RC]: When placed, COST [Energy Blast 2 & discard a card from hand], and draw two cards.
+
+White Wings (Active when you have an "Alestiel" VG and only odd grades bound) - CONT [RC/GC]: This unit gets "Intercept", and shield +5000 for each grade of your VG. If your opponent’s VG is grade 3 or greater, this unit gets power +10000.'
+global.UnitGrade[CardStat] = 3
+global.DCards[CardStat] = 6
+global.Rarity[CardStat] = 'PR'
+}
+global.PowerStat[CardStat] = 13000
+global.DefensePowerStat[CardStat] = 0
