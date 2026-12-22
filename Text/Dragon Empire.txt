@@ -11375,15 +11375,15 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 15604
 {
-global.CardName[CardStat] = 'Dragon of Dojima, Kazuma Kiryu'
+global.CardName[CardStat] = 'The Dragon of Dojima, Kazuma Kiryu'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza/Tojo Clan
 
 (You can have a total of four cards in your ride deck made up of this card and three <Yakuza> cards)
 
-CONT [VC]: This unit gets grade +1 / power +2000 for each grade 1 or greater <Yakuza> in your soul or drop that were in the ride deck. (Active on opponent’s turn too)
-AUTO [VC]: At the beginning of your main phase, choose up to one <Yakuza> from your ride deck, and put it into your soul. Then, perform 1 of the following according to your vanguard’s grade.
-• Grade 1 - Choose up to one "Energy Generator" from your ride deck, and put it into the crest zone. If you do, and you went second, Energy Charge 3.
-• Grade 3 - Search your deck or hand for up to one grade 3 with "Kazuma Kiryu" in its card name, ride it as stand, and if you searched your deck, shuffle your deck.'
+CONT [VC]: This unit gets grade +1 / power +2000 for each different grade 1 or greater <Yakuza> in your soul or drop in total that was in the ride deck. (Active on opponent’s turn too)
+AUTO [VC]: At the beginning of your main phase, choose up to one <Yakuza> from your ride deck, and put it into your soul. Perform one of the following according to your vanguard’s grade.
+• Grade 1 - Choose up to one "Energy Generator" from your ride deck, and put it in the crest zone. If you put a card, and you went second, Energy Charge 3 .
+• Grade 3 - Search your deck or hand for up to one grade 3 with "Kazuma Kiryu" in its card name, ride it as stand, and if you searched the deck, shuffle the deck.'
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 1
 }
@@ -11396,9 +11396,9 @@ CardStat = 15605
 global.CardName[CardStat] = 'Kazuma Kiryu'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza/Tojo Clan
 
-CONT [VC]: During your turn, this unit gets power +1000 for every <Yakuza> in your soul or bind zone.
+CONT [VC]: During your turn, this unit gets power +1000 for each <Yakuza> in your soul and bind zone.
 
-ACT [VC] 1/Turn: COST [Put a <Yakuza> from your RC or hand into your soul], look at the top seven cards of your deck, choose up to one <Yakuza> without sentinel from among them, reveal it and put it into your hand, and shuffle the deck.
+ACT [VC] 1/Turn: COST [Put a <Yakuza> from RC or hand into soul], look at the top seven cards of your deck, choose up to one non-sentinel <Yakuza> from among them, reveal it and put it into your hand, and shuffle the deck.
 
 AUTO [VC] 1/Turn: At the end of the battle this unit attacked, COST [Counter Blast 1], stand this unit, and it gets drive -1 until end of turn.'
 global.UnitGrade[CardStat] = 3
@@ -11414,7 +11414,7 @@ CardStat = 15606
 global.CardName[CardStat] = 'Yumi Sawamura'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza
 
-ACT [Soul]: If you have a vanguard with "Kazuma Kiryu" in its card name, you have a rear-guard with "Akira Nishikiyama" in its card name and all cards in your bind zone have different card names from this card, COST [bind this card], and draw a card.'
+ACT [Soul]: If you have a vanguard with "Kazuma Kiryu" in its card name, a rear-guard with "Akira Nishikiyama" in its card name, and all of the cards in your bind zone have different card names from this card, COST [bind this card], and draw a card.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
@@ -11424,10 +11424,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 15607
 {
-global.CardName[CardStat] = 'Ten Billion Yen Girl, Haruka Sawamura'
+global.CardName[CardStat] = 'The Girl Worth 10 Billion Yen, Haruka Sawamura'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza
 
-AUTO: When this card is put from ride deck into soul by the ability of "Dragon of Dojima, Kazuma Kiryu", if you have a card with "Yumi Sawamura" in its card name in your soul, COST [put a card from hand into your soul, and reveal a card with "Reina" in its card name from your ride deck], search your deck for up to one card with "Makoto Date" in its card name, reveal it and put it into hand, and shuffle the deck.'
+AUTO: When this card is put from ride deck into soul by the ability of "The Dragon of Dojima, Kazuma Kiryu", if your soul has a card with "Yumi Sawamura" in its card name, COST [put a card from hand into soul & reveal a card with "Reina" in its card name from ride deck], search your deck for up to one card with "Makoto Date" in its card name, reveal it and put it into hand, and shuffle the deck.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
 }
@@ -11440,7 +11440,7 @@ CardStat = 15608
 global.CardName[CardStat] = 'Makoto Date'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza/Police
 
-ACT [Drop]: If your grade 3 or greater vanguard with "Kazuma Kiryu" in its card name was placed this turn and you have a rear-guard with "Akira Nishikiyama" in its card name, COST [Energy Blast 3], and call this card to RC.
+ACT [Drop]: If your grade 3 or greater vanguard with "Kazuma Kiryu" in its card name was placed this turn, and you have a rear-guard with "Akira Nishikiyama" in its card name, COST [Energy Blast 3], and call this card to RC.
 
 CONT [RC/GC]: If you have a vanguard with "Kazuma Kiryu" in its card name, this unit gets shield +5000. If your vanguard is grade 3 or greater, it also gets power +5000. (Active on opponent’s turn too)'
 global.UnitGrade[CardStat] = 2
@@ -11455,7 +11455,7 @@ CardStat = 15609
 global.CardName[CardStat] = 'Reina'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza
 
-ACT [Soul]: If your opponent’s vanguard is grade 3 or greater and all cards in your bind zone have different card names from this card, COST [bind this card], choose one of your units with "Akira Nishikiyama" in its card name, and that unit’s original power becomes 15000 until end of turn.'
+ACT [Soul]: If your opponent’s vanguard is grade 3 or greater, and all of the cards in your bind zone have different card names from this card, COST [bind this card], choose one of your units with "Akira Nishikiyama" in its card name, and that unit’s original power becomes 15000 until end of turn.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 1
 global.PersonaRide[CardStat] = 1
@@ -11473,7 +11473,7 @@ ACT [Soul]: If you have a grade 3 or greater vanguard with "Kazuma Kiryu" in its
 
 AUTO: When this unit is placed on RC, COST [Counter Blast 1], look at the top seven cards of your deck, choose up to one <Nishikiyama Family> from among them, reveal it and put it into hand, and shuffle the deck. If you did not reveal a card, Counter Charge 1 .
 
-AUTO [Left Front Row RC] 1/Turn: When your vanguard with "Kazuma Kiryu" in its card name stand during your battle phase, if your soul or bind zone has a card with "Reina" in its card name that was in the ride deck, COST [Energy Blast 3], stand this unit, and it gets power +5000 until end of turn.'
+AUTO [Front Row Left RC] 1/Turn: When your grade 3 or greater vanguard with "Kazuma Kiryu" in its card name stand during your battle phase, if your soul or bind zone has a card with "Reina" in its card name that was in the ride deck, COST [Energy Blast 3], stand this unit, and it gets power +5000 until end of turn.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
 }
@@ -11486,8 +11486,8 @@ CardStat = 15611
 global.CardName[CardStat] = 'Matsushige'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza/Tojo Clan/Nishikiyama Family
 
-CONT: If you have a <Yakuza> vanguard and all other cards in your soul, drop, and bind zone have different card names from this card, this card gets all of the following.
-• AUTO: When this card is put into soul from RC or hand by your card’s ability during your turn, if you have a rear-guard with "Akira Nishikiyama" in its card name, Counter Charge 1 .
+CONT: If you have a <Yakuza> vanguard, and all other cards in your soul, drop, and bind zone have different card names from this card, this card gets all of the following.
+• AUTO: When this card is put from RC or hand into soul by your card’s ability during your turn, if you have a rear-guard with "Akira Nishikiyama" in its card name, Counter Charge 1 .
 • ACT [Soul]: COST [Bind this card], and Energy Charge 3.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
@@ -11503,7 +11503,7 @@ global.CardText[CardStat] = 'Dragon Empire/Yakuza/Tojo Clan/Nishikiyama Family
 
 AUTO [RC] 1/Turn: At the end of the battle this unit boosted, if the boosted unit has "Akira Nishikiyama" or "Kazuma Kiryu" in its card name, stand this unit.
 
-AUTO [RC/Hand]: At the beginning of the guard step of the battle your vanguard with "Kazuma Kiryu" in its card name is attacked, COST [bind this card], choose a unit being attacked, and that unit gets power +10000 until end of that battle. (Performed before calling guardians and intercepting)'
+AUTO [RC/Hand]: At the beginning of the guard step of the battle your vanguard with "Kazuma Kiryu" in its card name is attacked, COST [bind this card], and that unit gets power +10000 until end of that battle. (Performed before calling guardians and intercepting)'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
@@ -11516,7 +11516,7 @@ CardStat = 15613
 global.CardName[CardStat] = 'Tamiyo Sayama'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza
 
-AUTO: When this card is put from ride deck into soul by the ability of "Dragon of Dojima, Kazuma Kiryu", COST [put a card from hand into soul], search your deck for up to one card with "Kaoru Sayama" in its card name, reveal it and put it into hand, and shuffle the deck.'
+AUTO: When this card is put from ride deck into soul by the ability of "The Dragon of Dojima, Kazuma Kiryu", COST [put a card from hand into soul], search your deck for up to one card with "Kaoru Sayama" in its card name, reveal it and put it into hand, and shuffle the deck.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
@@ -11529,7 +11529,7 @@ CardStat = 15614
 global.CardName[CardStat] = 'Kaoru Sayama'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza/Police
 
-ACT [Drop]: If your grade 3 or greater vanguard with "Kazuma Kiryu" in its card name was placed this turn and you have a rear-guard with "Ryuji Goda" in its card name, COST [Energy Blast 3], and call this card to RC.
+ACT [Drop]: If your grade 3 or greater vanguard with "Kazuma Kiryu" in its card name was placed this turn, and you have a rear-guard with "Ryuji Goda" in its card name, COST [Energy Blast 3], and call this card to RC.
 
 CONT [RC/GC]: If you have a vanguard with "Kazuma Kiryu" in its card name, this unit gets shield +5000. If your vanguard is grade 3 or greater, it also gets shield +5000.'
 global.UnitGrade[CardStat] = 2
@@ -11544,9 +11544,9 @@ CardStat = 15615
 global.CardName[CardStat] = 'Yayoi Dojima'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza/Tojo Clan
 
-ACT [Soul]: If you have a grade 3 or greater vanguard with "Kazuma Kiryu" in its card name and all cards in your bind zone have different card names from this card, COST [bind this card], and perform one of the following.
+ACT [Soul]: If you have a grade 3 or greater vanguard with "Kazuma Kiryu" in its card name, and all of the cards in your bind zone have different card names from this card, COST [bind this card], and perform one of the following.
 • If you have a rear-guard with "Ryuji Goda" in its card name, draw a card.
-• If you have a "Morning Glory Orphanage: Precious Place" in your soul, COST [put a card from hand into soul], search your deck for up to one card with "Daigo Dojima" in its card name, call it to RC, and shuffle the deck.'
+• If your soul has a "Morning Glory: A Precious Place", COST [put a card from hand into soul], search your deck for up to one card with "Daigo Dojima" in its card name, call it to RC, and shuffle the deck.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
 }
@@ -11559,7 +11559,7 @@ CardStat = 15616
 global.CardName[CardStat] = 'Jin Goda'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza/Omi Alliance
 
-ACT [Soul]: If your opponent’s vanguard is grade 3 or greater and all cards in your bind zone have different card names from this card, COST [Energy Blast 3 & and bind this card], choose a card with "Kaoru Sayama" in its card name from your drop, call it to RC, choose a card with "Ryuji Goda" in its card name from your drop, and put it into soul.'
+ACT [Soul]: If your opponent’s vanguard is grade 3 or greater, and all of cards in your bind zone have different card names from this card, COST [Energy Blast 3 & and bind this card], choose a card with "Kaoru Sayama" in its card name from your drop, call it to RC, choose a card with "Ryuji Goda" in its card name from your drop, and put it into soul.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 1
 global.PersonaRide[CardStat] = 1
@@ -11588,11 +11588,11 @@ CardStat = 15618
 global.CardName[CardStat] = 'Ryuji Goda'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza/Omi Alliance
 
-ACT [Soul]: If you have a grade 3 or greater vanguard with "Kazuma Kiryu" in its card name, COST [Soul Blast 1 card other than this card], call this card to a front row left RC, and it gets power +5000 until end of turn.
+ACT [Soul]: If you have a grade 3 or greater vanguard with "Kazuma Kiryu" in its card name, COST [Soul Blast 1 card other than this card], call this card to the front row left RC, and it gets power +5000 until end of turn.
 
 AUTO [Front Row Left RC] 1/Turn: When this unit attacks, if you have a vanguard with "Kazuma Kiryu" in its card name, perform one of the following. Then, if your vanguard is grade 3 or greater, this unit gets power +5000 until end of turn.
 • COST [Energy Blast 3], and draw a card.
-• If your opponent’s vanguard is grade 3 or greater and your soul or bind zone has a card with "Jin Goda" in its card name that was in the ride deck, COST [discard a card from hand], and this unit performs drive checks until end of that battle.'
+• If your opponent’s vanguard is grade 3 or greater and your soul or bind zone has a card with "Jin Goda" in its card name that was in the ride deck, and your vanguard stand this battle phase, COST [discard a card from hand], and this unit performs drive checks until end of that battle.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
 }
@@ -11617,10 +11617,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 15620
 {
-global.CardName[CardStat] = 'Morning Glory Orphanage: Precious Place'
+global.CardName[CardStat] = 'Morning Glory: A Precious Place'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza
 
-AUTO: When this card is put from ride deck into soul by the ability of "Dragon of Dojima, Kazuma Kiryu", COST [reveal a "Morning Glory Orphanage’s Eldest Daughter, Haruka Sawamura" from ride deck], search your deck for up to one card with "Osamu Kashiwagi" in its card name, put it into soul, and shuffle the deck.'
+AUTO: When this card is put from ride deck into soul by the ability of "The Dragon of Dojima, Kazuma Kiryu", COST [reveal a "Eldest Daughter of Morning Glory, Haruka Sawamura" from ride deck], search your deck for up to one card with "Osamu Kashiwagi" in its card name, put it into soul, and shuffle the deck.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
@@ -11633,7 +11633,7 @@ CardStat = 15621
 global.CardName[CardStat] = 'Osamu Kashiwagi'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza/Tojo Clan/Kazama Family
 
-CONT: If you have a <Yakuza> vanguard and all cards in your bind zone have different card names from this card, this card gets all of the following.
+CONT: If you have a <Yakuza> vanguard and all other cards in your bind zone have different card names from this card, this card gets all of the following.
 • CONT [RC/Soul/Bind Zone]: The original power of all of your rear-guards with "Daigo Dojima" in its card name become 15000. (Active on opponent’s turn too)
 • AUTO [Soul]: When your vanguard with "Kazuma Kiryu" in its card name is attacked, COST [bind this card], and that unit gets power +10000 until end of that battle.'
 global.UnitGrade[CardStat] = 1
@@ -11645,10 +11645,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 15622
 {
-global.CardName[CardStat] = 'Morning Glory Orphanage’s Eldest Daughter, Haruka Sawamura'
+global.CardName[CardStat] = 'Eldest Daughter of Morning Glory, Haruka Sawamura'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza
 
-ACT [Soul]: If you have a grade 3 or greater vanguard with "Kazuma Kiryu" in its card name and you have a "Morning Glory Orphanage: Precious Place" in your soul, COST [put this card that was in the ride deck into the ride deck face up, and put a card from hand into soul], search your deck or drop for up to one card with "Kazuma Kiryu" in its card name, reveal it and put it into hand. If you searched the deck, shuffle the deck.'
+ACT [Soul]: If you have a grade 3 or greater vanguard with "Kazuma Kiryu" in its card name, and your soul has a "Morning Glory: A Precious Place", COST [put this card that was in the ride deck into the ride deck face up & put a card from hand into soul], search your deck or drop for up to one card with "Kazuma Kiryu" in its card name, and reveal it and put it into hand. If you searched the deck, shuffle the deck.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 1
 global.PersonaRide[CardStat] = 1
@@ -11674,22 +11674,20 @@ global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
 
 
-//Abbreviated card text barely fits, keep in mind for EN TL
 CardStat = 15624
 {
 global.CardName[CardStat] = 'Yoshitaka Mine'
 global.CardText[CardStat] = 'DragonEmpire/Yakuza/Tojo Clan/Hakuho Clan
-AUTO: When placed on a front row left RC, if you have a vanguard with "Kazuma Kiryu" in its card name and your soul has a "Morning Glory Orphanage: Precious Place", COST [Energy Blast 3 or put a card from hand into soul], and draw a card.
+AUTO: When placed on the front row left RC, if you have a vanguard with "Kazuma Kiryu" in its card name and your soul has a "Morning Glory: A Precious Place", COST [Energy Blast 3 or put a card from hand into soul], and draw a card.
 CONT [Front Row Left RC]: If you have a grade 3 or greater vanguard with "Kazuma Kiryu" in its card name, your unit with "Tsuyoshi Kanda" in its card name in the same column as this unit can attack and intercept from the back row, and its original power becomes 15000. (Active on opponent’s turn too)
 AUTO [Front Row Left RC]: When your grade 3 or greater vanguard with "Kazuma Kiryu" in its card name stand by that unit’s original ability, choose one of your rear-guards with "Tsuyoshi Kanda" in its card name, and increase this unit’s power by that unit’s original power until end of turn. If your opponent’s vanguard is grade 3 or greater and your bind zone does not have a card with "Tsuyoshi Kanda" in its card name, COST [bind your unit with "Tsuyoshi Kanda" in its card name in the same column as this unit], and your vanguard gets drive +1 until end of turn'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
-global.EnableAttackFromBackRow[CardStat] = 1
-global.ExtendedTextBox[CardStat] = 1
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
-
+global.EnableAttackFromBackRow[CardStat] = 1
+global.ExtendedTextBox[CardStat] = 1
 
 CardStat = 15625
 {
@@ -11733,7 +11731,7 @@ AUTO: When this unit is placed on RC, if you have a vanguard with "Kazuma Kiryu"
 
 CONT [RC]: If you have a grade 3 or greater vanguard with "Kazuma Kiryu" in its card name, this unit gets power +5000. (Active on opponent’s turn too)
 
-AUTO [Back Row Center RC]: When your vanguard with "Kazuma Kiryu" in its card name attacks, COST [rest this unit], and increase that unit’s power by this unit’s power until end of that battle. Then at the end of that battle, COST [put this unit into soul], choose a <Yakuza> from your drop, and put it into soul.'
+AUTO [Back Row Center RC]: When your vanguard with "Kazuma Kiryu" in its card name attacks, COST [rest this unit], and increase that unit’s power by this unit’s power until end of that battle. At the end of that battle, COST [put this unit into soul], choose a <Yakuza> from your drop, and put it into soul.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
 }
@@ -11747,7 +11745,7 @@ CardStat = 15628
 global.CardName[CardStat] = 'Kazuki'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza
 
-CONT: If you have a <Yakuza> vanguard and all other cards in your soul, drop, and bind zone have different card names from this card, this card gets all of the following.
+CONT: If you have a <Yakuza> vanguard, and all other cards in your soul, drop, and bind zone have different card names from this card, this card gets all of the following.
 • AUTO: When this card is put from RC or hand into soul by your card’s ability during your turn, draw a card.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
@@ -11824,8 +11822,8 @@ global.CardName[CardStat] = 'Bob Utsunomiya'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza/Draw Trigger'
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 1
-}
 global.TriggerUnit[CardStat] = 1
+}
 global.PowerStat[CardStat] = 5000
 global.DefensePowerStat[CardStat] = 5000
 
@@ -11844,14 +11842,14 @@ global.DefensePowerStat[CardStat] = 15000
 
 CardStat = 15635
 {
-global.CardName[CardStat] = 'Kamurocho Foodie'
+global.CardName[CardStat] = 'The Gourmet of Kamurocho'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza/Heal Trigger
 
 (You may only have up to four cards with "HEAL" in a deck.)'
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 1
-}
 global.TriggerUnit[CardStat] = 4
+}
 global.PowerStat[CardStat] = 5000
 global.DefensePowerStat[CardStat] = 15000
 
@@ -11892,7 +11890,7 @@ global.CardName[CardStat] = 'Gary Buster Holmes'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza
 
 CONT: If you have a <Yakuza> vanguard and all other cards in your soul, drop, and bind zone have different card names from this card, this card gets all of the following.
-• ACT [Drop]: If you have a grade 3 or greater vanguard, COST [Counter Blast 1], and call this card to RC. After that, if you have ten or more cards in your drop, this unit gets power +5000 until end of turn.'
+• ACT [Drop]: If you have a grade 3 or greater vanguard, COST [Counter Blast 1], and call this card to RC. If your drop has ten or more cards, this unit gets power +5000 until end of turn.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
@@ -11905,7 +11903,7 @@ CardStat = 15639
 global.CardName[CardStat] = 'Sotaro Komaki'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza
 
-CONT: If you have a <Yakuza> vanguard and all other cards in your soul, drop, and bind zone have different card names from this card, this card gets all of the following.
+CONT: If you have a <Yakuza> vanguard, and all other cards in your soul, drop, and bind zone have different card names from this card, this card gets all of the following.
 • AUTO: When this card is put from RC or hand into soul by your card’s ability during your turn, Energy Charge 3, and your vanguard gets power +5000 until end of turn.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
@@ -11919,8 +11917,8 @@ CardStat = 15640
 global.CardName[CardStat] = 'The Florist of Sai'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza
 
-CONT: If you have a <Yakuza> vanguard and all other cards in your soul, drop, and bind zone have different card names from this card, this card gets all of the following.
-• AUTO: When this card is put from RC or hand into soul by your card’s ability during your turn, look at the top two cards of your deck, choose up to one card from among them, put it on the top of your deck, and put the rest each on the bottom of your deck or into soul.'
+CONT: If you have a <Yakuza> vanguard, and all other cards in your soul, drop, and bind zone have different card names from this card, this card gets all of the following.
+• AUTO: When this card is put from RC or hand into soul by your card’s ability during your turn, look at the top two cards of your deck, choose up to one card from among them, put it on the top of your deck, and put each of the rest on the bottom of the deck or into soul.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
@@ -11933,14 +11931,13 @@ CardStat = 15641
 global.CardName[CardStat] = 'Pocket Circuit Fighter'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza
 
-CONT: If you have a <Yakuza> vanguard and all other cards in your soul, drop, and bind zone have different card names from this card, this card gets all of the following.
-• AUTO: When this card is put from RC or hand into soul by your card’s ability during your turn, you and your opponent reveal the top three cards of your decks, and put them on the bottom of the deck in any order. If the total grades of your cards revealed by this effect is greater than the total grades of your opponent’s cards revealed by this effect you draw a card, if they are the same both you and your opponent draw a card, and if they are lower than your opponent’s, your opponent draws a card.'
+CONT: If you have a <Yakuza> vanguard, and all other cards in your soul, drop, and bind zone have different card names from this card, this card gets all of the following.
+• AUTO: When this card is put from RC or hand into soul by your card’s ability during your turn, you and your opponent reveal the top three cards of your decks, and put them on the bottom of the deck in any order. You draw a card if the sum of the grades of your cards revealed by this effect is greater than the sum of the grades of your opponent’s cards revealed by this effect, you and your opponent draw a card if the sums are equal, and your opponenet draws a card if it is less.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
-
 
 CardStat = 15642
 {
@@ -11952,10 +11949,10 @@ global.CardText[CardStat] = 'Dragon Empire/Yakuza
 AUTO [Soul]: When your vanguard with "Kazuma Kiryu" in its card name is attacked, you may call this card to GC. If you do, this unit gets shield +5000 until end of that battle. If your soul has a card with "Kazuki" in its card name, it gets shield +10000 instead of +5000.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
+global.CardLimidet[CardStat] = 1
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
-global.CardLimidet[CardStat] = 1
 
 
 CardStat = 15643
@@ -11976,10 +11973,10 @@ global.DefensePowerStat[CardStat] = 0
 
 CardStat = 15644
 {
-global.CardName[CardStat] = 'Il Yu-Jin'
+global.CardName[CardStat] = 'Il Yu-jin'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza
 
-AUTO [Soul]: At the end of your opponent’s turn, if your card with the same card name as this card was not put from soul into deck this turn and your grade 3 or greater vanguard with "Kazuma Kiryu" in its card name was attacked five or more times this turn and was not hit this turn, COST [put this card on the bottom of your deck], and draw a card.'
+AUTO [Soul]: At the end of your opponent’s turn, if your card with the same card name as this card was not put from soul into deck this turn, and your grade 3 or greater vanguard with "Kazuma Kiryu" in its card name was attacked five or more times this turn and was not hit this turn, COST [put this card on the bottom of your deck], and draw a card.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
@@ -11989,11 +11986,11 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 15645
 {
-global.CardName[CardStat] = 'Miya'
+global.CardName[CardStat] = 'Miya-san'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza
 
 CONT: If you have a <Yakuza> vanguard and all other cards in your soul, drop, and bind zone have different card names from this card, this card gets all of the following.
-• AUTO: When this card is put from RC or hand into soul by your card’s ability during your turn, choose up to three <Yakuza> trigger units with different card names from each other from your drop, and put them into soul.'
+• AUTO: When this card is put from RC or hand into soul by your card’s ability during your turn, choose up to three <Yakuza> trigger cards with different card names from each other from your drop, and put them into soul.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
@@ -12006,7 +12003,7 @@ CardStat = 15646
 global.CardName[CardStat] = 'Shintaro Kazama'
 global.CardText[CardStat] = 'Dragon Empire/Yakuza/Tojo Clan/Kazama Family
 
-CONT: If you have a <Yakuza> vanguard and all other cards in your soul, drop, and bind zone have different card names from this card, this card gets all of the following.
+CONT: If you have a <Yakuza> vanguard, and all other cards in your soul, drop, and bind zone have different card names from this card, this card gets all of the following.
 • AUTO: When this card is put from RC or hand into soul by your card’s ability other than during the battle phase, search your deck for up to one card with "Akira Nishikiyama" in its card name, call it to RC, and shuffle the deck.
 • AUTO [Soul]: When your vanguard with "Kazuma Kiryu" in its card name is attacked, COST [bind this card], and that unit gets power +10000 until end of that battle.'
 global.UnitGrade[CardStat] = 3
@@ -12136,7 +12133,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 15823
 {
-global.CardName[CardStat] = 'Dancing Princess of Echoing Rock, Atilyl'
+global.CardName[CardStat] = 'Dancing Princess of Resonating Rock, Outily'
 global.CardText[CardStat] = 'Dragon Empire/Human
 
 AUTO: When this unit is placed on RC from hand, choose a grade 3 card with "Gandeeva" in its card name from your ride deck, and you may reveal it. If you revealed a card or you have a grade 3 or greater vanguard with "Gandeeva" in its card name, look at the top five cards of your deck, choose up to one card with "Gandeeva" in its card name or up to one "Masque of Hydragrum", reveal it and put it into hand, and shuffle the deck.
@@ -12144,6 +12141,7 @@ AUTO: When this unit is placed on RC from hand, choose a grade 3 card with "Gand
 AUTO [RC]: At the end of the battle this unit boosted, if you have a grade 3 or greater vanguard with "Gandeeva" in its card name, COST [retire this unit], and Energy Charge 3.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
+global.Rarity[CardStat] = 'PR'
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
@@ -12675,9 +12673,9 @@ CardStat = 16543
 global.CardName[CardStat] = 'Moonflower Stealth Fiend, Viilea'
 global.CardText[CardStat] = 'Dragon Empire/Warbeast/Fantome
 
-AUTO: When this unit is rode upon by "Moonflower Stealth Fiend, Lutikca", choose up to one card with "Moonflower" in its card name and up to one Crimson Moon card from your deck, put them into soul, and shuffle the deck.
+AUTO: When this unit is rode upon by "Moonflower Stealth Fiend, Lutikca", search your deck for up to one card with "Moonflower" in its card name and up to one Crimson Moon card, put them into soul, and shuffle the deck.
 
-ACT [Drop]: If you have a grade 3 or greater vanguard with "Lisciafael" in its card name and all of your rear-guards have different card names from this card, COST [Soul Blast 1], call this card to RC, and if your opponent’s vanguard is grade 3 or greater, this unit gets power +2000 until end of turn.'
+ACT [Drop]: If you have a grade 3 or greater vanguard with "Lisciafael" in its card name, and all of your rear-guards have different card names from this card, COST [Soul Blast 1], call this card to RC, and if your opponent’s vanguard is grade 3 or greater, this unit gets power +2000 until end of turn.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
@@ -12705,9 +12703,9 @@ CardStat = 16545
 global.CardName[CardStat] = 'Moonflower Stealth Princess, Lisciafael "Fantome"'
 global.CardText[CardStat] = 'Dragon Empire/Warbeast/Fantome
 
-AUTO [VC] 1/Turn: When this unit attacks, COST [Counter Blast 1 & put two or more of your rear-guards into soul], search your deck for up to one unit card with "Moonflower" in its card name for every two cards put into soul for this cost, and reveal them. Call the revealed cards to RC in the same column, and shuffle the your deck. All of your front row units get power +5000 until end of turn for every two cards put into soul for this cost.
+AUTO [VC] 1/Turn: When this unit attacks, COST [Counter Blast 1 & put two or more rear-guards into soul], and search your deck for up to one unit card with "Moonflower" in its card name for every two cards put into soul for this cost. Call the searched cards each to a RC in the same column, and shuffle the deck. All of your front row units get power +5000 until end of turn for every two cards put into soul for this cost.
 
-[Fantome Skill] - AUTO [VC] 1/Turn: When this unit is attacked, COST [bind a Crimson Moon card from hand, soul, or drop], choose any number of cards with "Moonflower" in their different card names from your soul, and call them to GC.'
+[Fantome Skill] - AUTO [VC] 1/Turn: When this unit is attacked, COST [bind a Crimson Moon card from hand, soul, or drop], choose any number of cards each with "Moonflower" in their different card names from your soul, and call them to GC.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 1
 global.PersonaRide[CardStat] = 1
@@ -12718,10 +12716,10 @@ global.DefensePowerStat[CardStat] = 0
 
 CardStat = 16546
 {
-global.CardName[CardStat] = 'Moonflower Stealth Fiend, Pretoush'
+global.CardName[CardStat] = 'Moonflower Stealth Fiend, Pletoush'
 global.CardText[CardStat] = 'Dragon Empire/Warbeast/Fantome
 
-AUTO: When this unit is placed on RC, if you have a grade 3 or greater vanguard with "Lisciafael" in its card name, COST [put a card with "Moonflower" in its card name from your drop on the bottom of the deck], and this unit gets power +5000 until end of turn.'
+AUTO: When this unit is placed on RC, if you have a grade 3 or greater vanguard with "Lisciafael" in its card name, COST [put a card with "Moonflower" in its card name from drop on the bottom of the deck], and this unit gets power +5000 until end of turn.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
@@ -12751,7 +12749,7 @@ global.CardText[CardStat] = 'Dragon Empire/Warbeast/Fantome
 
 CONT [RC/GC]: If you have a grade 3 or greater vanguard with "Lisciafael" in its card name, this unit gets power +5000 / shield +5000. (Active on opponent’s turn too)
 
-AUTO: When this unit is put into soul from RC by the ability of your grade 3 or greater vanguard with "Lisciafael" in its card name, choose up to two unit cards with "Moonflower" in their card names from your drop, and put them on the bottom of the deck.'
+AUTO: When this unit is put into soul from RC by the ability of your grade 3 or greater vanguard with "Lisciafael" in its card name, choose up to two unit cards with "Moonflower" in their card names from your drop, and put them on the bottom of the deck in any order.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
 }
@@ -12766,7 +12764,7 @@ global.CardText[CardStat] = 'Dragon Empire/Warbeast/Fantome
 
 CONT [RC/GC]: If you have a grade 3 or greater vanguard with "Lisciafael" in its card name, this unit gets power +5000 / shield +5000. (Active on opponent’s turn too)
 
-AUTO [RC] 1/Turn: When this unit attacks a grade 3 or greater unit, if this unit was placed this turn by the ability of your <Fantome> vanguard with "Lisciafael" in its card name, COST [Energy Blast 3], and this unit gets critical +1 until end of turn.
+AUTO [RC] 1/Turn: When this unit attacks a grade 3 or greater unit, if this unit was placed by the ability of your <Fantome> vanguard with "Lisciafael" in its card name this turn, COST [Energy Blast 3], and this unit gets critical +1 until end of turn.
 
 AUTO: When this unit is put into soul from RC by the ability of your grade 3 or greater vanguard with "Lisciafael" in its card name, choose one of your opponent’s front row rear-guards, and retire it.'
 global.UnitGrade[CardStat] = 3
@@ -12779,12 +12777,12 @@ global.DefensePowerStat[CardStat] = 0
 
 CardStat = 16550
 {
-global.CardName[CardStat] = 'Moonflower Stealth Fiend, Chernachika'
+global.CardName[CardStat] = 'Moonflower Stealth Fiend, Cernacika'
 global.CardText[CardStat] = 'Dragon Empire/Warbeast/Fantome
 
 CONT [RC/GC]: If you have a grade 3 or greater vanguard with "Lisciafael" in its card name, this unit gets power +5000 / shield +5000. (Active on opponent’s turn too)
 
-AUTO: When this unit is placed on RC, COST [choose up to three cards with "Moonflower" in their card names from your drop & put them on the bottom of the deck in any order & Soul Blast 1], choose a card with "Moonflower" in its different card name from this unit from your soul or drop with the same grade as the number of cards put on the bottom of the deck for this cost, call it to RC, and it gets "AUTO [RC]: At the end of your turn, put this unit into soul." until end of turn.'
+AUTO: When this unit is placed on RC, COST [put up to three cards with "Moonflower" in their card names from your drop on the bottom of the deck in any order & Soul Blast 1], choose a card from your soul or drop with "Moonflower" in its different card name from this unit and grade equal to the number of cards put into the deck for this cost, call it to RC, and it gets "AUTO [RC]: At the end of your turn, put this unit into soul." until end of turn.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
 }
@@ -12797,11 +12795,11 @@ CardStat = 16551
 global.CardName[CardStat] = 'Moonflower Stealth Fiend, Albellina'
 global.CardText[CardStat] = 'Dragon Empire/Warbeast/Fantome
 
-AUTO: When this unit is placed on RC, if you have a vanguard with "Moonflower" in its card name, COST [Counter Blast 1], look at the top seven cards of your deck, choose up to one unit card with a different card name from this unit and grade less than or equal to your vanguard from among them, call it to RC, and shuffle the deck. If you did not call, draw a card.
+AUTO: When this unit is placed on RC, if you have a vanguard with "Moonflower" in its card name, COST [Counter Blast 1], look at the top seven cards of your deck, choose up to one unit card with grade less than or equal to your vanguard and a different card name from this unit from among them, call it to RC, and shuffle the deck. If you did not call, draw a card.
 
 CONT [RC]: During your turn, if you have a grade 3 or greater vanguard with "Lisciafael" in its card name, this unit gets power +5000.
 
-AUTO [RC] 1/Turn: At the end of the battle this unit attacked a grade 3 or greater unit, if this unit was placed by the ability of your <Fantome> vanguard with "Lisciafael" in its card name this turn, COST [Energy Blast 3], stand this unit, and if this unit’s critical is 2 or greater, until end of turn, this unit gets power +10000 and its critical becomes 1.'
+AUTO [RC] 1/Turn: At the end of the battle this unit attacked a grade 3 or greater unit, if this unit was placed by the ability of your <Fantome> vanguard with "Lisciafael" in its card name this turn, COST [Energy Blast 3], stand this unit, if this unit’s critical is 2 or greater, until end of turn, this unit gets power +10000, and its critical becomes 1.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
 }
@@ -12811,10 +12809,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16552
 {
-global.CardName[CardStat] = 'Stealth Dragon, Henyey Track'
+global.CardName[CardStat] = 'Stealth Dragon, Henyeytrack'
 global.CardText[CardStat] = 'Dragon Empire/Abyss Dragon/Fantome
 
-AUTO: When this unit is placed on RC from deck or hand, if you have a <Fantome> vanguard, and you did not put a card into hand by the ability of a card with the same card name as this unit this turn, look at the top five cards of your deck, choose up to one card with "Habitable Zone" in its card name or up to one grade 3 or greater card without Regalis Piece from among them, reveal it and put it into hand, and shuffle the deck.
+AUTO: When this unit is placed on RC from deck or hand, if you have a <Fantome> vanguard, and you did not put a card into hand by the ability of a card with the same card name as this unit this turn, look at the top five cards of your deck, choose up to one card with "Habitable Zone" in its card name or up to one grade 3 card without Regalis Piece from among them, reveal it and put it into hand, and shuffle the deck.
 
 CONT [RC]: If you have a <Fantome> vanguard, this unit gets "Intercept", and can intercept from the back row.
 
@@ -12887,10 +12885,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16723
 {
-global.CardName[CardStat] = 'Dragritter, Salih'
+global.CardName[CardStat] = 'Dragritter, Sahlih'
 global.CardText[CardStat] = 'Dragon Empire/Dragoroid
 
-AUTO [RC] 1/Turn: At the beginning of your attack step, COST [Counter Blast 1], and this unit gets "CONT [RC]: When this unit would attack a rear-guard, it battles all of your opponent’s units in the same column as that unit." until end of turn, and at the end of that turn, retire this unit.'
+AUTO [RC] 1/Turn: At the beginning of your attack step, COST [Counter Blast 1], until end of turn, this unit gets "CONT [RC]: When this unit would attack a rear-guard, it battles all of your opponent’s units in the same column as that unit.", and at the end of that turn, retire this unit.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
 }
@@ -12900,12 +12898,13 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16724
 {
-global.CardName[CardStat] = 'Dragritter, Rashiv'
+global.CardName[CardStat] = 'Dragritter, Raashiv'
 global.CardText[CardStat] = 'Dragon Empire/Dragoroid
 
 AUTO [RC] 1/Turn: When your opponent’s unit is put on GC, if it is the battle this unit attacked a grade 3 or greater unit, COST [Counter Blast 1 & Soul Blast 1], and this unit gets power +5000 until end of that battle for each of your opponent’s guardians.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -12913,12 +12912,13 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16727
 {
-global.CardName[CardStat] = 'Unbeaten Dragon'
+global.CardName[CardStat] = 'Unbeateun Dragon'
 global.CardText[CardStat] = 'Dragon Empire/Flame Dragon
 
-AUTO: When this unit is placed on RC, COST [Counter Blast 1], choose a grade from 1 to 3, declare it, and Soul Charge 1. If a card with the same grade as the grade declared for this effect was Soul Charge, this unit gets power +10000 until end of turn.'
+AUTO: When this unit is placed on RC, COST [Counter Blast 1], choose a grade from 0 to 3, declare it, and Soul Charge 1. If a card with the same grade as the grade declared for this effect was Soul Charge, this unit gets power +10000 until end of turn.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -12926,12 +12926,13 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16728
 {
-global.CardName[CardStat] = 'Dancing Princess of Beautiful Flames, Alfea'
+global.CardName[CardStat] = 'Dancing Princess of Elegant Flames, Ulfeir'
 global.CardText[CardStat] = 'Dragon Empire/Human
 
-AUTO [RC]: When this unit is boosted, if your opponent’s vanguard is grade 3 or greater, COST [Energy Blast 3], this unit gets power +10000 until end of that battle, and at the end of that battle, retire all of your rear-guards in the same column as this unit.'
+AUTO [RC]: When this unit is boosted, if your opponent’s vanguard is grade 3 or greater, COST [Energy Blast 3], until end of that battle, this unit gets power +10000, and at the end of that battle, retire all of your rear-guards in the same column as this unit.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -12939,14 +12940,15 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16729
 {
-global.CardName[CardStat] = 'Dual Stance Dragon, Vitableraptor'
+global.CardName[CardStat] = 'Two-war Dragon, Vitableraptor'
 global.CardText[CardStat] = 'Dragon Empire/Dinodragon
 
 AUTO [RC] 1/Turn: When this unit attacks or boosts, COST [Counter Blast 1], and perform one of the following according to the circle this unit is on.
-• Front Row RC - Choose one of your opponent’s front row rear-guards not being attacked, and retire it.
+• Front Row RC - Choose one of your opponent’s front row rear-guards that is not being attacked, and retire it.
 • Back Row RC - This unit gets power +10000 until end of that battle.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
@@ -13063,7 +13065,7 @@ global.DefensePowerStat[CardStat] = 0
 
 CardStat = 16880
 {
-global.CardName[CardStat] = 'Brandishing Bullet of Dust Storm, Flashes'
+global.CardName[CardStat] = 'Flash Bullet of Dust Storm, Flarshes'
 global.CardText[CardStat] = 'Dragon Empire/Human
 
 CONT [RC]: During your turn, if the number of your rear-guards is greater than your opponent’s, this unit gets "Boost", and if your opponent’s vanguard is grade 3 or greater, it also gets power +5000.'
@@ -13076,7 +13078,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16881
 {
-global.CardName[CardStat] = 'Decisive Action Dragon, Spinoventure'
+global.CardName[CardStat] = 'Sally Dragon, Spinoventure'
 global.CardText[CardStat] = 'Dragon Empire/Dinodragon
 
 AUTO [RC]: When this unit boosts a <Dinodragon>, if your vanguard is grade 3 or greater, this unit gets power +5000 until end of that battle.
@@ -13110,10 +13112,10 @@ global.DefensePowerStat[CardStat] = 0
 
 CardStat = 16892
 {
-global.CardName[CardStat] = 'Venatiol, Lativati'
+global.CardName[CardStat] = 'Venatiol, Ratibati'
 global.CardText[CardStat] = 'Dragon Empire/Human
 
-AUTO: When this unit is retired from RC by the ability of your grade 3 or greater vanguard, you may Soul Charge 1 or Energy Charge 1.'
+AUTO: When this unit is retired from RC by your grade 3 or greater vanguard’s ability, you may Soul Charge 1 or Energy Charge 1.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }
@@ -13123,7 +13125,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16893
 {
-global.CardName[CardStat] = 'Dancing Princess of Elegant Flames, Farval'
+global.CardName[CardStat] = 'Dancing Princess of Elegant Flames, Ferval'
 global.CardText[CardStat] = 'Dragon Empire/Human/Fantome
 
 AUTO [RC]: When you play a blitz order, COST [put this unit into soul], and your vanguard gets power +5000 until end of that battle.'
@@ -13152,7 +13154,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16942
 {
-global.CardName[CardStat] = 'Dragritter, Mutawali'
+global.CardName[CardStat] = 'Dragritter, Mutawalli'
 global.CardText[CardStat] = 'Dragon Empire/Dragoroid
 
 AUTO [Drop]: When your opponent’s unit is retired from RC by your card’s ability during your turn, COST [Soul Blast 1 & bind this card], choose one of your opponent’s rear-guards in the same column as that retired unit, and retire it. You cannot bind cards with the same card name as this card from drop until end of turn.
@@ -13189,7 +13191,7 @@ global.CardText[CardStat] = 'Dragon Empire/Earth Dragon
 
 AUTO: When this unit is rode upon by a grade 3 with "Varga" in its card name, call this card to RC, choose one of your vanguard’s original AUTO abilities, and reduce its next Counter Blast cost you pay by 1 until end of turn.
 
-AUTO [RC]: When this unit attacks a vanguard, if you have a grade 3 or greater vanguard with "Varga" in its card name, this unit gets power +5000 until end of that battle, at the end of that battle, retire this unit, and draw a card. (This effect is mandatory)'
+AUTO [RC]: When this unit attacks a vanguard, if you have a grade 3 or greater vanguard with "Varga" in its card name, until end of that battle, this unit gets power +5000, at the end of that battle, retire this unit, and draw a card. (This effect is mandatory)'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 1
 }
@@ -13281,7 +13283,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16966
 {
-global.CardName[CardStat] = 'Moonflower Stealth Fiend, Lurubell'
+global.CardName[CardStat] = 'Moonflower Stealth Fiend, Rurubel'
 global.CardText[CardStat] = 'Dragon Empire/Warbeast/Fantome
 
 AUTO: When this card is discarded from hand during your turn, you may put this card into soul.
@@ -13296,7 +13298,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16967
 {
-global.CardName[CardStat] = 'Moonflower Stealth Fiend, Mifa'
+global.CardName[CardStat] = 'Moonflower Stealth Fiend, Miyfa'
 global.CardText[CardStat] = 'Dragon Empire/Warbeast/Fantome
 
 AUTO [RC]: When this unit attacks a grade 3 or greater unit, COST [put up to two unit card swith "Moonflower" in their card names from drop on the bottom of the deck in any order], and this unit gets power +5000 until end of that battle for each card put on the bottom of the deck for this cost.
@@ -13312,7 +13314,7 @@ global.DefensePowerStat[CardStat] = 0
 
 CardStat = 16968
 {
-global.CardName[CardStat] = 'Moonflower Stealth Fiend, Revolett'
+global.CardName[CardStat] = 'Moonflower Stealth Fiend, Revoulet'
 global.CardText[CardStat] = 'Dragon Empire/Warbeast/Fantome
 
 AUTO: When this unit is put on GC by the ability of your vanguard, COST [discard a card from hand], and this unit gets shield +15000 until end of that battle.'
@@ -13325,10 +13327,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16969
 {
-global.CardName[CardStat] = 'Moonflower Stealth Fiend, Kegejyorou'
+global.CardName[CardStat] = 'Moonflower Stealth Fiend, Kegejourou'
 global.CardText[CardStat] = 'Dragon Empire/Warbeast/Fantome
 
-AUTO: When this unit is put into soul from RC by the ability of your vanguard, COST [Energy Blast 2], choose a unit card with "Moonflower" in its card name from your drop, and put it into soul.'
+AUTO: When this unit is put from RC into soul by your vanguard’s ability, COST [Energy Blast 2], choose a unit card with "Moonflower" in its card name from your drop, and put it into soul.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 1
 }

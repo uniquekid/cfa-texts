@@ -11460,15 +11460,16 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 15827
 {
-global.CardName[CardStat] = 'Argo Siren, Aytia'
+global.CardName[CardStat] = 'Argo Siren, Altya'
 global.CardText[CardStat] = 'Stoicheia/Mermaid
 
-AUTO: When this unit is placed on RC, if you have a vanguard with "Argo Siren" in its card name, COST [Soul Blast 1], choose a Tiding card with grade less than or equal to your vanguard from your drop, and put it into order zone.
+AUTO: When this unit is placed on RC, if you have a vanguard with "Argo Siren" in its card name, COST [Soul Blast 1], choose a Tiding card with grade less than or equal to your vanguard from your drop, and put it in the order zone.
 
 AUTO [Back Row RC/Hand]: At the beginning of the guard step of the battle your vanguard with "Argo Siren" in its card name is attacked, COST [put this card into drop], and that unit gets power +10000 until end of that battle. (Performed before calling guardians and intercepting)'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 4
 global.UseCounters[CardStat] = 1
+global.Rarity[CardStat] = 'PR'
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
@@ -11927,10 +11928,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16570
 {
-global.CardName[CardStat] = 'Genuine Sepal, Necthrod'
+global.CardName[CardStat] = 'Genuine Sepal, Necsrot'
 global.CardText[CardStat] = 'Stoicheia/Bioroid/Fantome
 
-AUTO: When this unit is placed on RC from deck or hand, if you have a <Fantome> vanguard, and you did not put a card into hand by the ability of a card with the same card name as this unit this turn, look at the top five cards of your deck, choose up to one card with "Leimina" in its card name or up to one grade 3 or greater card without Regalis Piece from among them, reveal it and put it into hand, and shuffle the deck.
+AUTO: When this unit is placed on RC from deck or hand, if you have a <Fantome> vanguard, and you did not put a card into hand by the ability of a card with the same card name as this unit this turn, look at the top five cards of your deck, choose up to one card with "Leimina" in its card name or up to one grade 3 card without Regalis Piece from among them, reveal it and put it into hand, and shuffle the deck.
 
 CONT [RC]: If you have a <Fantome> vanguard, this unit gets "Intercept", and can intercept from the back row.
 
@@ -11944,7 +11945,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16619
 {
-global.CardName[CardStat] = 'Forlrhys of Brocade Autumn'
+global.CardName[CardStat] = 'Falreavas of Brocaded Autumn'
 global.CardText[CardStat] = 'Stoicheia/Forest Dragon/Blast
 
 CONT: If you have a vanguard with "Estacion" in its card name, this card gets all of the following.
@@ -11954,11 +11955,11 @@ CONT: If you have a vanguard with "Estacion" in its card name, this card gets al
 (SHIFT + left click to call tokens.)'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 4
-global.TokenSummoner[CardStat] = 9583
-global.TokenSummonerPosition[CardStat] = 'SHIFT'
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+global.TokenSummoner[CardStat] = 9583
+global.TokenSummonerPosition[CardStat] = 'SHIFT'
 
 
 CardStat = 16620
@@ -11968,7 +11969,7 @@ global.CardText[CardStat] = 'Stoicheia/Normal Order
 
 Play this if you have a vanguard with "Estacion" in its card name!
 
-Put this card into soul or face up as your Blast token’s plant gauge, and perform one of the following.
+Put this card into soul, or put it face up as your Blast token’s plant gauge, and perform one of the following.
 • Call up to two Plant tokens to RC.
 • If your vanguard is grade 2 or greater, choose up to one grade 2 or less <Blast> from your drop, and call it to RC.
 
@@ -11976,31 +11977,31 @@ Put this card into soul or face up as your Blast token’s plant gauge, and perf
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 4
 global.CardInClan[CardStat] = 30
-global.TokenSummoner[CardStat] = 9583
-global.TokenSummonerPosition[CardStat] = 'SHIFT'
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
+global.TokenSummoner[CardStat] = 9583
+global.TokenSummonerPosition[CardStat] = 'SHIFT'
 
 
 CardStat = 16621
 {
-global.CardName[CardStat] = 'Legend of the Highest Peak, Estacion "Kachidoki"'
+global.CardName[CardStat] = 'Legend of the Highest Peak, Estacion "Galloping Pergola"'
 global.CardText[CardStat] = 'Stoicheia/Forest Dragon/Blast
 
-AUTO: When this unit is placed by riding from a grade 3 unit with "Estacion" in its card name, choose a "Legend of the Celestial Fury, Estacion" from your soul or drop, this unit gets all of the chosen card’s abilities until end of this fight, and if persona ride did not activate from this ride, activate persona ride.
+AUTO: When this unit is placed by riding from a grade 3 unit with "Estacion" in its card name, choose a "Legend of the Celestial Fury, Estacion" from your soul or drop, until end of this fight, this unit gets all of the chosen card’s abilities, and if persona ride was not activated from this ride, activate persona ride.
 ACT [VC] 1/Turn: COST [Soul Blast 1 grade 3 or greater card with "Estacion" in its card name], choose a card from your drop, call it to RC if it is a <Blast>, and play it without paying its cost if it is a normal order with "Blast" in its card name. (Playing that order counts towards the order limit)
-AUTO [VC]: At the beginning of your battle phase, declare Offense or Defense, and you get one of the following until end of your opponent’s next turn according to what was declared.
+AUTO [VC]: At the beginning of your battle phase, you declare either Offense or Defense, and you get one of the following until end of your opponent’s next turn according to that declaration.
 • Offense - You get "During your turn, all of your front row units get power +5000."
 • Defense - You get "During your opponent’s turn, all of your front row units get power +5000." 
 (SHIFT + left click to call tokens)'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 4
 global.PersonaRide[CardStat] = 1
-global.ExtendedTextBox[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
+global.ExtendedTextBox[CardStat] = 1
 global.TokenSummoner[CardStat] = 9583
 global.TokenSummonerPosition[CardStat] = 'SHIFT'
 global.TokenSummonerQuantity[CardStat] = 1
@@ -12081,9 +12082,9 @@ CardStat = 16702
 global.CardName[CardStat] = 'Blitz Fleet Admiral, Welstra "Fantome"'
 global.CardText[CardStat] = 'Stoicheia/Aquaroid/Fantome
 
-AUTO [VC]: At the beginning of your battle phase, COST [Soul Blast up to the same number of cards as your opponent’s vanguard’s grade], choose the same number of your rear-guards with the Unmoor ability as the number of cards Soul Blasted for this cost, and Unmoor them. (Activate their Unmoor ability)
+AUTO [VC]: At the beginning of your battle phase, COST [Soul Blast up to the same number of cards as your opponent’s vanguard’s grade], choose the same number of your rear-guards with the Unmoor ability as the number of cards Soul Blast for this cost, and Unmoor them. (Activate their Unmoor ability)
 
-AUTO [VC]: When this unit attacks, COST [Counter Blast 1], choose up to two columns with two of your rear-guards, and switch all of your rear-guards in the chosen columns between the front and back rows. If your opponent’s vanguard is grade 3 or greater, all of your front row units get power +5000 until end of turn.
+AUTO [VC]: When this unit attacks, COST [Counter Blast 1], choose up to two columns with two of your rear-guards, and switch all of your rear-guards in the chosen columns between the front and back rows. If your opponent’s vanguard is grade 3 or greater, all of your front row units get power +5000 until end of turn. (They all move simultaneously, and switch within the same column)
 
 [Fantome Skill]- ACT [VC] 1/Turn: COST [Bind a Crimson Moon card from hand, soul, or drop], choose a <Tear Dragon> or <Aquaroid> from your drop, and call it to RC.'
 global.UnitGrade[CardStat] = 3
@@ -12154,10 +12155,10 @@ Unmoor - AUTO [RC]: When this unit unmoors, this unit gets "AUTO [RC]: When this
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 4
 global.PersonaRide[CardStat] = 1
-global.UseCounters[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
+global.UseCounters[CardStat] = 1
 
 
 CardStat = 16707
@@ -12192,7 +12193,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16725
 {
-global.CardName[CardStat] = 'Sanguine Sprout, Weldy'
+global.CardName[CardStat] = 'Sanguine Sprout, Weldi'
 global.CardText[CardStat] = 'Stoicheia/Bioroid
 
 AUTO [RC]: When your other unit is attacked, if it is the fourth battle of this turn or more, COST [put this unit into soul], and that unit gets power +5000 until end of that battle. If it is the fifth battle of this turn or more, it gets power +10000 instead of +5000.
@@ -12202,6 +12203,7 @@ AUTO [RC]: When your other unit is attacked, if it is the fourth battle of this 
 (Middle click or hover and press SPACE to set number of attacks.)'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 4
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -12210,12 +12212,13 @@ global.UseCounters[CardStat] = 1
 
 CardStat = 16726
 {
-global.CardName[CardStat] = 'Jungle Vanguard, Jaruk'
+global.CardName[CardStat] = 'Jungle Scout, Jaruk'
 global.CardText[CardStat] = 'Stoicheia/Warbeast
 
 AUTO [RC]: When your unit is put on GC, if it is the battle that your other unit is attacked, COST [Soul Blast 1], and move this unit to GC.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 4
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
@@ -12223,12 +12226,13 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16743
 {
-global.CardName[CardStat] = 'Peak Claw Hunter, Rizengarth'
+global.CardName[CardStat] = 'Peak Claw Huntsman, Lyzengaas'
 global.CardText[CardStat] = 'Stoicheia/Warbeast
 
 CONT [RC/GC]: If your GC has a draw trigger, or any player’s drive check or damage check revealed a draw trigger this turn, this unit gets power +5000 / shield +10000.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 4
+global.Rarity[CardStat] = 'Rare'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -12236,12 +12240,13 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16744
 {
-global.CardName[CardStat] = 'Clear-minded Excavator, Relidugg'
+global.CardName[CardStat] = 'Cavern Excavator, Rairidoc'
 global.CardText[CardStat] = 'Stoicheia/High Beast
 
 AUTO: When this unit is placed on RC from hand, if you have a Blast token, COST [Soul Blast 1 & discard a card from hand], choose a normal order without Regalis Piece from your drop, and put it into hand.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 4
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -12249,12 +12254,13 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16745
 {
-global.CardName[CardStat] = 'Shadow Leaf Hunter, Largiss'
+global.CardName[CardStat] = 'Leafshade Huntsman, Largiss'
 global.CardText[CardStat] = 'Stoicheia/Warbeast
 
 AUTO: When this unit is placed on RC from drop, COST [discard the top card of the deck], and this unit gets power +5000 until end of turn. If a trigger card was discarded for this cost, you may Soul Charge 1.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 4
+global.Rarity[CardStat] = 'C'
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
@@ -12301,7 +12307,7 @@ CardStat = 16860
 global.CardName[CardStat] = 'Knight of Veneration, Zante'
 global.CardText[CardStat] = 'Stoicheia/Bioroid
 
-AUTO [RC] 1/Turn: When you play a normal order, COST [Soul Blast 1], look at the top two cards of your deck, choose a card from among them, discard it, and put the rest on the bottom of the deck in any order.'
+AUTO [RC] 1/Turn: When you play a normal order, COST [Soul Blast 1], look at the top two cards of your deck, choose a card from among them, discard it, and put the rest on the bottom of the deck.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 4
 }
@@ -12314,7 +12320,7 @@ CardStat = 16867
 global.CardName[CardStat] = 'Profusion Dragon'
 global.CardText[CardStat] = 'Stoicheia/Forest Dragon
 
-ACT [RC]: If you have a vanguard with "Berucrea" in its card name, COST [put this unit into soul], choose one of the ACT abilities of an "Enhance Magick, Starylking" in your order zone, and until end of turn, when you would choose your units for that ability, choose up to three instead of one.'
+ACT [RC]: If you have a vanguard with "Berucrea" in its card name, COST [put this unit into soul], choose one of the ACT abilities of an "Enhance Magick, Starylking" in your order zone, and until end of turn, when you would choose your units for that ability, choose up to three units instead of one.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 4
 }
@@ -12329,7 +12335,7 @@ global.CardText[CardStat] = 'Stoicheia/Forest Dragon
 
 ACT [RC] 1/Turn: If this unit was placed from hand this turn or placed by the ability of "Healing Magick, Aexlunus" this turn, COST [Soul Blast 1], search your deck for up to one Gran Magick card, discard it, shuffle the deck, and this unit gets power +5000 until end of turn.
 
-CONT [GC]: If you have a vanguard with "Great Magick Caster" in its card name, this unit gets shield +5000.'
+CONT [GC]: If you have a vanguard with "Magick Caster" in its card name, this unit gets shield +5000.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 4
 }
@@ -12339,10 +12345,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16869
 {
-global.CardName[CardStat] = 'Heroic Hunter, Reijyona'
+global.CardName[CardStat] = 'Valiant Hunter, Leigijona'
 global.CardText[CardStat] = 'Stoicheia/Warbeast
 
-AUTO: When this unit is placed on RC other than during the battle phase, if your order zone has three Magicks, look at the top five cards of your deck, choose up to one card with "Great Magick Caster" in its card name or up to one Gran Magick card from among them, reveal it and put it into hand, and shuffle the deck.
+AUTO: When this unit is placed on RC other than during the battle phase, if your order zone has three Magicks, look at the top five cards of your deck, choose up to one card with "Magick Caster" in its card name or up to one Gran Magick card from among them, reveal it and put it into hand, and shuffle the deck.
 
 CONT [RC]: If this unit was chosen by the ability of your grade 3 or greater vanguard with "Berucrea" in its card name this turn, this unit gets power +5000.'
 global.UnitGrade[CardStat] = 1
@@ -12354,10 +12360,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16884
 {
-global.CardName[CardStat] = 'Bladed-fan Heiress'
+global.CardName[CardStat] = 'Fan Blade Heiress'
 global.CardText[CardStat] = 'Stoicheia/Ghost/Fantome
 
-ACT [RC]: If you have a vanguard with "Zerith" in its card name, COST [Energy Blast 3 & retire this unit], choose one of the ACT abilities of a "Healing Magick, Aexlunus" in your order zone, and until end of turn, when you would choose cards from drop for that ability, choose up to two instead of one.'
+ACT [RC]: If you have a vanguard with "Zerith" in its card name, COST [Energy Blast 3 & retire this unit], choose one of the ACT abilities of a "Healing Magick, Aexlunus" in your order zone, and until end of turn, when you would choose cards in drop for that ability, choose up to two cards instead of one.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 4
 }
@@ -12367,10 +12373,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16885
 {
-global.CardName[CardStat] = 'Wandering Entrustment'
+global.CardName[CardStat] = 'Vagrancy Entrust'
 global.CardText[CardStat] = 'Stoicheia/Ghost/Fantome
 
-ACT [RC]: If you have a vanguard with "Zerith" in its card name, COST [Soul Blast 1 & retire this unit], and reduce the number of cards you discard for the ability of "Growth Magick, Voxtol" by one.'
+ACT [RC]: If you have a vanguard with "Zerith" in its card name, COST [Soul Blast 1 & retire this unit], and the number of cards you discard for the ability of "Growth Magick, Voxtol" decreases by one until end of turn.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 4
 }
@@ -12413,7 +12419,7 @@ CardStat = 16905
 global.CardName[CardStat] = 'Pincers Caucasus'
 global.CardText[CardStat] = 'Stoicheia/Insect
 
-AUTO [RC]: When this unit attacks, if it is the third battle of this turn, COST [Energy Blast 3 & you have two or more other rear-guards, and retire all of them], and this unit gets power +5000 until end of that battle for every five cards in your drop. 
+AUTO [RC]: When this unit attacks, if it is the third battle of this turn, COST [Energy Blast 3 & retire all other rear-guards with two or more other rear-guards], and this unit gets power +5000 until end of that battle for every five cards in your drop. 
 
 (SHIFT + left click to count up attacks.)
 (SHIFT + right click to count down attacks.)
@@ -12421,15 +12427,15 @@ AUTO [RC]: When this unit attacks, if it is the third battle of this turn, COST 
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 4
 global.PersonaRide[CardStat] = 1
-global.UseCounters[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
+global.UseCounters[CardStat] = 1
 
 
 CardStat = 16906
 {
-global.CardName[CardStat] = 'Life Harvester'
+global.CardName[CardStat] = 'Life Reap'
 global.CardText[CardStat] = 'Stoicheia/Ghost
 
 AUTO [RC]: When an attack hits your vanguard, this unit gets shield +5000 until end of turn.'
@@ -12460,10 +12466,10 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16920
 {
-global.CardName[CardStat] = 'Stroll Strawberry'
+global.CardName[CardStat] = 'Stroll Strawberre'
 global.CardText[CardStat] = 'Stoicheia/Dryad
 
-AUTO: When this unit is placed on RC, look at the top five cards of your deck, choose up to one <Dryad> with a different card name from all of your rear-guards, reveal it and put it into hand, and shuffle the deck. If you revealed a card, put this unit into soul.'
+AUTO: When this unit is placed on RC, look at the top five cards of your deck, choose up to one <Dryad> with a different card name from all of your rear-guards from among them, reveal it and put it into hand, and shuffle the deck. If you revealed a card, put this unit into soul.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 4
 }
@@ -12473,12 +12479,12 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16943
 {
-global.CardName[CardStat] = 'Plush Unrouser'
+global.CardName[CardStat] = 'Plush Anrarabbi'
 global.CardText[CardStat] = 'Stoicheia/High Beast
 
 AUTO: When this unit is placed on RC from hand, look at the top five cards of your deck, choose up to one order card from among them, reveal it and put it into hand, and shuffle the deck. If you revealed a card, choose a card from your hand, and put it into soul.
 
-AUTO [RC]: When your vanguard is attacked, if you have two or more order cards in your drop and bind zone in total, COST [retire this unit], and that unit gets power +10000 until end of that battle.'
+AUTO [RC]: When your vanguard is attacked, if there is a total of two or more order cards in your drop and bind zone, COST [retire this unit], and that unit gets power +10000 until end of that battle.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 4
 }
@@ -12488,7 +12494,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16986
 {
-global.CardName[CardStat] = 'Blitz Fleet, Zweig'
+global.CardName[CardStat] = 'Blitz Fleet, Zveck'
 global.CardText[CardStat] = 'Stoicheia/Aquaroid/Fantome
 
 AUTO: When this unit is placed on RC, if you have a vanguard with "Blitz Fleet" in its card name, look at the top five cards of your deck, choose up to one <Tear Dragon> or <Aquaroid> from among them, put it into soul, and shuffle the deck.
@@ -12503,7 +12509,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16987
 {
-global.CardName[CardStat] = 'Blitz Fleet, Folderst Dragon'
+global.CardName[CardStat] = 'Blitz Fleet, Vorderste Dragon'
 global.CardText[CardStat] = 'Stoicheia/Tear Dragon/Fantome
 
 CONT [RC/GC]: If you have a grade 3 or greater vanguard with "Welstra" in its card name, this unit gets "AUTO: When this unit is retired from GC, you may put this card into soul.", and gets shield +5000. If your opponent’s vanguard is grade 3 or greater, it also gets power +5000. (Active on opponent’s turn too)
@@ -12519,7 +12525,7 @@ global.DefensePowerStat[CardStat] = 0
 
 CardStat = 16988
 {
-global.CardName[CardStat] = 'Blitz Fleet, Ginauth'
+global.CardName[CardStat] = 'Blitz Fleet, Genaus'
 global.CardText[CardStat] = 'Stoicheia/Aquaroid/Fantome
 
 Unmoor - AUTO [RC]: When this unit unmoors, until end of turn, this unit gets "CONT [RC]: During the battle this unit attacked, when your opponent would call cards from hand to GC, they must call two or more at the same time.", and gets power +5000. At the end of that turn, you may put this unit into soul.'
@@ -12532,7 +12538,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16989
 {
-global.CardName[CardStat] = 'Blitz Fleet, Fairveines Dragon'
+global.CardName[CardStat] = 'Blitz Fleet, Ferveines Dragon'
 global.CardText[CardStat] = 'Stoicheia/Tear Dragon/Fantome
 
 Unmoor - AUTO [RC]: When this unit unmoors, COST [Counter Blast 1], and this unit gets "CONT [RC]: When this unit would attack, it battles all of your opponent’s front row units." until end of turn.'
@@ -12545,7 +12551,7 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 17077
 {
-global.CardName[CardStat] = 'Illusion Gran Magick, Reindart Garvatn'
+global.CardName[CardStat] = 'Crimson Moon Mirage Gran Magick, Leyndart Galvatn'
 global.CardText[CardStat] = 'Stoicheia/Normal Order/Crimson Moon/Gran Magick
 (You may only have 4 <Crimson Moon> in a deck.)
 (STANDARD: Can only be included in your deck if your ride deck has grades 0 through 2 Zerith units and Zerith "Mirazh".)
@@ -12561,10 +12567,10 @@ global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 4
 global.CardInClan[CardStat] = 30
 global.AnotherSide[CardStat] = 17078
-global.ExtendedTextBox[CardStat] = 1
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
+global.ExtendedTextBox[CardStat] = 1
 global.TokenSummoner[CardStat] = 17078
 global.TokenSummonerPosition[CardStat] = 'SHIFT'
 global.TokenSummonerQuantity[CardStat] = 1
@@ -12575,32 +12581,26 @@ CardStat = 17079
 {
 global.CardName[CardStat] = 'Great Magick Caster of the Crimson Moon, Zerith "Mirazh"'
 global.CardText[CardStat] = 'Stoicheia/Ghost/Fantome
-(If your ride deck has grades 0 through 2 Zerith units and Zerith "Mirazh", you may include grade 3 <Fantome> cards of any nation, but <Fantome> cards lose their original text and icons.)
+(If your ride deck has grades 0 through 2 Zerith units and Zerith "Mirazh", you may include grade 3 "Fantome" cards from any nation, but they lose their original text and icons.)
 AUTO [VC]: At the end of the battle this unit attacked, COST [Counter Blast 1], and stand all of the grade 3 units with "Fantome" in their card names on RC with your Crimson Moon markers.
-[Fantome Skill] - ACT [VC] 1/Turn: COST [Energy Blast 3 and put a Crimson Moon card from bind zone face up as a Crimson Moon marker on a RC without any Crimson Moon markers], and this unit gets power +5000 until end of turn. If your opponent’s vanguard is grade 3 or greater, this unit also gets drive +1.
-[Divine Skill] - ACT [VC] 1/Turn: COST [Soul Blast 1 "Great Magick Caster of the Crimson Moon, Zerith "Mirazh""], choose up to five grade 3 or greater cards with "Fantome" in their different card names from your drop, and call them to RC.
-(SHIFT + left click to get a marker)
-(Dragontree markers can temporarily be used in place of Crimson Moon markers)'
+[Fantome Skill] - ACT [VC] 1/Turn: COST [Energy Blast 3 and put a Crimson Moon card from the bind zone on a RC without any Crimson Moon markers face up as a Crimson Moon marker], and this unit gets power +5000 until end of turn. If your opponent’s vanguard is grade 3 or greater, this unit also gets drive +1.
+[Divine Skill] - ACT [VC] 1/Turn: COST [Soul Blast 1 "Great Magick Caster of the Crimson Moon, Zerith "Mirazh""], choose up to five grade 3 or greater cards with "Fantome" in their different card names from your drop, and call them to RC.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 4
 global.PersonaRide[CardStat] = 1
-global.ExtendedTextBox[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
-global.TokenSummoner[CardStat] = 10626
-global.TokenSummonerPosition[CardStat] = 'SHIFT'
-global.TokenSummonerQuantity[CardStat] = 1
 
 
 CardStat = 17080
 {
-global.CardName[CardStat] = 'Zarvesleig Dragon'
+global.CardName[CardStat] = 'Surbaceleig Dragon'
 global.CardText[CardStat] = 'Stoicheia/Skeleton/Fantome
 
-AUTO: When this unit is placed on RC from hand, if you have a vanguard with "Zerith" in its card name, search your deck for up to one Crimson Moon or Gran Magick card, discard it, and shuffle the deck.
+AUTO: When this unit is placed on RC from hand, if you have a vanguard with "Zerith" in its card name, search your deck for up to one Crimson Moon card or Gran Magick card, discard it, and shuffle the deck.
 
-AUTO [RC]: When this unit boosts a grade 3 or greater <Fantome> unit, if you have a vanguard with "Zerith" in its card name, this unit gets power +2000 until end of that battle, at the end of that battle, COST [retire this unit], choose up to one grade 3 card with "Fantome" in its different card name from your vanguard from your drop, and put it into hand.'
+AUTO [RC]: When this unit boosts a grade 3 or greater <Fantome>, if you have a vanguard with "Zerith" in its card name, until end of that battle, this unit gets power +2000, at the end of that battle, COST [retire this unit], choose up to one grade 3 card with "Fantome" in its different card name from your vanguard from your drop, and put it into hand.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 4
 }
@@ -12610,12 +12610,12 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 17081
 {
-global.CardName[CardStat] = 'Fairy of Reminiscence, Einerk'
+global.CardName[CardStat] = 'Fairy of Recollection, Einneruk'
 global.CardText[CardStat] = 'Stoicheia/Ghost/Fantome
 
 AUTO: When this unit is discarded from hand during your turn, look at the top seven cards of your deck, choose up to one grade 3 <Fantome> or up to one Gran Magick card from among them, reveal it and put it into hand, and shuffle the deck.
 
-ACT [Drop/RC]: COST [Bind this card], choose one of your Crimson Moon markers, and it gets "All grade 3 <Fantome> on this circle gets power +5000. If your opponent’s vanguard is grade 3 or greater, it gets power +10000 instead of +5000." until end of turn. You cannot activate the ACT abilities of units with the same card name as this unit until end of turn.'
+ACT [RC/Drop]: COST [Bind this card], choose one of your Crimson Moon markers, and it gets "All grade 3 <Fantome> on this circle gets power +5000. If your opponent’s vanguard is grade 3 or greater, it gets power +10000 instead of +5000." until end of turn. You cannot activate the ACT abilities of cards with the same card name as this card until end of turn.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 4
 }

@@ -2351,7 +2351,7 @@ CardStat = 16480
 global.CardName[CardStat] = 'Danger World'
 global.CardText[CardStat] = 'Buddyfight/Danger World/Flag
 
-AUTO [VC]: When you Stand Up!!, COST [say "Raise the Flag!"], and you become a Buddyfighter! (When you become a Buddyfighter, put a Buddy Monster from the ride deck into the order zone)
+AUTO [VC]: When you Stand Up!!, COST [say "Raise the Flag!"], and you become a Buddyfighter! (When you become a Buddyfighter, put a Buddy Monster from the ride deck into your order zone)
 
 CONT: You may only have one <Flag> in a deck.
 
@@ -2392,8 +2392,7 @@ Play this with COST [pay a gauge]!
 
 CONT [VC]: Your vanguard cannot be boosted.
 
-AUTO [VC]: When the unit armed with this card attacks, that unit gets power +5000 until end of that battle for each grade of your opponent’s vanguard.'
-global.BuddyWorld[CardStat] = 6
+AUTO [VC]: When the unit armed with this card attacks, the unit armed with this card gets power +5000 for each of your opponent’s vanguard’s grade until end of that battle.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
@@ -2401,21 +2400,22 @@ global.CardInClan[CardStat] = 30
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.Arms[CardStat] = 1
+global.BuddyWorld[CardStat] = 6
 
 
 CardStat = 16483
 {
-global.CardName[CardStat] = 'Top of Sengoku Academy, Rouga Aragami'
+global.CardName[CardStat] = 'The Top of Sengoku Academy, Rouga Aragami'
 global.CardText[CardStat] = 'Buddyfight/Danger World/Buddyfighter /Disaster
 
 ACT [VC] 1/Turn: COST [Put a card from hand into soul & reveal a grade 3 card with "Rouga" in its card name from ride deck], and draw two cards.
 '
-global.BuddyWorld[CardStat] = 6
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 6
 
 
 CardStat = 16484
@@ -2425,16 +2425,16 @@ global.CardText[CardStat] = 'Buddyfight/Danger World/Buddyfighter /Disaster
 
 CONT [VC]: During your turn, if this unit is armed with a <Weapon>, all of your grade 2 or less <Armorknight> rear-guards get power +5000.
 
-AUTO [VC] 1/Turn: When your <Armorknight> is put into soul by your card’s ability, draw a card, choose a card from your drop, and put it into gauge face down. Until end of turn, you get "You can play two orders, and you cannot play orders with the same card names as orders you played this turn.".
+AUTO [VC] 1/Turn: When your <Armorknight> is put into soul by your card’s ability, draw a card, choose a card from your drop, and put it into gauge face down. Until end of turn, you get "You can play two orders, and you cannot play orders with the same card name as an order you played this turn.".
 
 Armor Reuse - ACT [VC] 1/Turn: COST [Counter Blast 1], choose up to two <Armorknight> from your drop, and call them to RC.'
-global.BuddyWorld[CardStat] = 6
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.PersonaRide[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
+global.BuddyWorld[CardStat] = 6
 
 
 CardStat = 16485
@@ -2544,13 +2544,13 @@ CardStat = 16491
 global.CardName[CardStat] = 'Armorknight Kaari'
 global.CardText[CardStat] = 'Buddyfight/Danger World/Armorknight
 
-AUTO: When this unit is placed on RC, choose up to 2 <Armorknight> from your drop with different card names from each other, and put them into soul.'
-global.BuddyWorld[CardStat] = 6
+AUTO: When this unit is placed on RC, choose up to two <Armorknight> cards with different card names from your drop, and put them into soul.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 6
 
 
 CardStat = 16492
@@ -2560,19 +2560,19 @@ global.CardText[CardStat] = 'Buddyfight/Danger World/Armorknight
 
 Call Cost [Pay a gauge & put the top card of the deck into this card’s Buddy Soul]
 
-ACT [RC] 1/Turn: COST [Pay a gauge], choose an <Armorknight> from your rear-guards or drop, and put it into soul or this unit’s Buddy Soul.
+ACT [RC] 1/Turn: COST [Pay a gauge], choose an <Armorknight> from your rear-guards or drop, and put it into soul, or this unit’s Buddy Soul.
 
-ACT [RC] 1/Turn: COST [Put one of this unit’s Buddy Soul into drop], choose one of your opponent’s rear-guards, and retire it.
+ACT [RC] 1/Turn: COST [Put a card from this unit’s Buddy Soul into drop], choose one of your opponent’s rear-guards, and retire it.
 
-AUTO [RC]: When your vanguard is attacked, COST [put one of this unit’s Buddy Soul into drop], and your vanguard gets power +10000 until end of that battle.
+AUTO [RC]: When your vanguard is attacked, COST [put a card from this unit’s Buddy Soul into drop], and your vanguard gets power +10000 until end of that battle.
 
 CONT: Soulguard (When this unit would leave a RC, you can put a card from this unit’s Buddy Soul into drop to have it stay on the RC)'
-global.BuddyWorld[CardStat] = 6
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 6
 
 
 CardStat = 16493
@@ -2580,12 +2580,11 @@ CardStat = 16493
 global.CardName[CardStat] = 'Armorknight Demon'
 global.CardText[CardStat] = 'Buddyfight/Danger World/Armorknight
 
-Call Cost [Pay 2 gauge or retire a rear-guard]
+Call Cost [Pay 2 gauges or retire a rear-guard]
 
 AUTO [RC]: When this unit attacks, this unit gets power +10000 until end of that battle.
 
 Double Attack - AUTO [RC] 1/Turn: At the end of the battle this unit attacked, if your grade 3 or greater vanguard is stand, COST [Counter Blast 1], and stand this unit.'
-global.BuddyWorld[CardStat] = 6
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.PersonaRide[CardStat] = 1
@@ -2593,6 +2592,7 @@ global.PersonaRide[CardStat] = 1
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
 global.AttackFromRBuff[CardStat] = 10000
+global.BuddyWorld[CardStat] = 6
 
 
 CardStat = 16494
@@ -2618,16 +2618,16 @@ global.CardText[CardStat] = 'Buddyfight/Danger World/Normal Order /Impact/Battle
 
 CONT: This card cannot be played, and you can use its ability if you did not resolve the ability of an Impact order this fight!
 
-AUTO [Hand]: At the end of your turn, if your vanguard is armed with a <Weapon> and you persona rode this turn, COST [Counter Blast 1 & discard this card & pay 2 gauges & declare final phase], choose one of your vanguards, stand it, its critical becomes 1 until end of turn, and it attacks your opponent’s vanguard.
+AUTO [Hand]: At the end of your turn, if your vanguard is armed with a <Weapon> and you persona rode this turn, COST [Counter Blast 1 & discard this card & pay two gauges & declare the final phase], choose one of your vanguards, stand it, until end of turn, its critical becomes 1, and it attacks your opponent’s vanguard.
 
 (Previous critical and power increases remain)'
-global.BuddyWorld[CardStat] = 6
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
+global.BuddyWorld[CardStat] = 6
 
 
 CardStat = 16496
@@ -2635,16 +2635,16 @@ CardStat = 16496
 global.CardName[CardStat] = 'Armorknight Cerberus "A"'
 global.CardText[CardStat] = 'Buddyfight/Danger World/Armorknight
 
-AUTO: When this unit is placed on RC from hand or placed on RC by the Buddy Call ability, search your deck for up to one <Armorknight>, discard it, and shuffle the deck.
+AUTO: When this unit is placed on RC from hand or placed on RC by the "Buddy Call" ability, search your deck for up to one <Armorknight>, discard it, and shuffle the deck.
 ACT [RC]: If your vanguard is grade 3 or greater or your damage zone has three or more cards, put this card into soul. (If an ACT has no cost, the cost is paid when declaring that you are playing it)
 AUTO [Soul]: When your vanguard with "Rouga" in its card name armed with a <Weapon> attacks, if that unit’s original critical is 1, that unit’s original critical becomes 2 until end of turn.
-ACT [Soul]: If you persona rode this turn, COST [bind another card with the same card name as this card from soul], and the original critical of your vanguard with "Rouga" in its card name armed with a <Weapon> becomes 3 until end of turn.'
-global.BuddyWorld[CardStat] = 6
+ACT [Soul]: If you persona rode this turn, COST [bind another card with the same card name as this card from soul], until end of turn, the original critical of your vanguard with "Rouga" in its card name armed with a <Weapon> becomes 3.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 6
 
 
 CardStat = 16497
@@ -2652,7 +2652,7 @@ CardStat = 16497
 global.CardName[CardStat] = 'Darkness Dragon World'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Flag
 
-AUTO [VC]: When you Stand Up!!, COST [say "Raise the Flag!"], and you become a Buddyfighter! (When you become a Buddyfighter, put a Buddy Monster from the ride deck into the order zone)
+AUTO [VC]: When you Stand Up!!, COST [say "Raise the Flag!"], and you become a Buddyfighter! (When you become a Buddyfighter, put a Buddy Monster from the ride deck into your order zone)
 
 CONT: You may only have one <Flag> in a deck.
 
@@ -2670,35 +2670,35 @@ global.BuddyWorld[CardStat] = 7
 
 CardStat = 16498
 {
-global.CardName[CardStat] = 'Youth Filled With Malice, Davide Yamazaki'
+global.CardName[CardStat] = 'Boy Consumed by Malice, Davide Yamazaki'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Buddyfighter/Disaster
 
 AUTO: When this unit is placed by riding from "Darkness Dragon World", COST [reveal a grade 3 card with "Davide" in its card name from ride deck], search your deck for three cards, bind them face down, and shuffle the deck.'
-global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 7
 
 
 CardStat = 16499
 {
-global.CardName[CardStat] = 'Cheating Tactics, Davide Yamazaki'
+global.CardName[CardStat] = 'Cheating Strategies, Davide Yamazaki'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Buddyfighter/Disaster
 
-AUTO: When this unit is placed by riding from "Youth Filled With Malice, Davide Yamazaki", look at the top seven cards of your deck, choose up to one non-sentinel <Black Dragon> or up to one non-sentinel normal order from among them, reveal it and put it into hand, and shuffle the deck.'
-global.BuddyWorld[CardStat] = 7
+AUTO: When this unit is placed by riding from "Boy Consumed by Malice, Davide Yamazaki", look at the top seven cards of your deck, choose up to one non-sentinel <Black Dragon> or up to one non-sentinel normal order from among them, reveal it and put it into hand, and shuffle the deck.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 7
 
 
 CardStat = 16500
 {
-global.CardName[CardStat] = 'Despair Upon the Opponent, Davide Yamazaki'
+global.CardName[CardStat] = 'Despair unto Enemy, Davide Yamazaki'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Buddyfighter/Disaster
 
 CONT [VC]: On each turn, you can play two orders, and you cannot play an order with the same card name as an order you played this turn.
@@ -2706,13 +2706,13 @@ CONT [VC]: On each turn, you can play two orders, and you cannot play an order w
 AUTO [VC]: At the beginning of your main phase, choose up to one card from your face down bind zone, and put it into hand.
 
 Lunatic - ACT [VC] 1/Turn: If you have two or more <Black Dragon> rear-guards, COST [pay a gauge], your opponent chooses a card from their hand, and discards it.'
-global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.PersonaRide[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
+global.BuddyWorld[CardStat] = 7
 
 
 CardStat = 16501
@@ -2736,16 +2736,16 @@ CardStat = 16502
 global.CardName[CardStat] = 'Deathgaze Dragon "SD"'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Black Dragon/Death/Deep
 
-ACT [Drop]: If your Buddy Monster is "Death Dragon, Deathgaze Dragon", and all of your rear-guards have different card names from this card, COST [Soul Blast 1], and call this card to RC. (If you chose a Buddy Monster, it is active even if that chosen card is not on RC or in order zone)
+ACT [Drop]: If your Buddy Monster has "Death Dragon, Deathgaze Dragon" in its card name, and all of your rear-guards have different card names from this card, COST [Soul Blast 1], and call this card to RC. (Actice even if the chosen Buddy Monster is not on RC or in the order zone)
 
 Spectral Strike - AUTO [RC]: When this unit’s attack hits a rear-guard, if your vanguard’s grade is less than or equal to your opponent’s vanguard’s grade, choose one of your opponent’s vanguards, and deal one damage.
-AUTO [RC]: When your opponent’s rear-guard hit by this unit is retired, your opponent chooses a card from their soul, and puts it into drop. If your opponent’s crest zone has a "Gauge Zone", when your opponent would choose a card to put into drop, they may choose a card from their gauge instead of from their soul.'
-global.BuddyWorld[CardStat] = 7
+AUTO [RC]: When your opponent’s rear-guard is retired by being hit by this unit, your opponent chooses a card from their soul, and puts it into drop. If your opponent has a "Gauge Zone" in their crest zone, when your opponent would choose a card to put into drop, they may choose a card from their gauge instead of from their soul.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 7
 
 
 CardStat = 16503
@@ -2790,16 +2790,15 @@ CardStat = 16505
 global.CardName[CardStat] = 'Death Dragon Knight, Davide'
 global.CardText[CardStat] = 'Buddyfight/Dungeon World/Darkness Dragon World/Knight/Black Dragon/Disaster
 
-AUTO: When this unit is placed on RC, if you have a grade 3 or greater <Disaster> vanguard in its card name, until end of turn, this unit gets power +5000, and your opponent cannot intercept for the battle your unit with the Spectral Strike ability attacked. Then, if your opponent’s vanguard is grade 3 or greater, choose one of your <Black Dragon> or <Disaster> units, and it gets power +5000 until end of turn.
+AUTO: When this unit is placed on RC, if you have a grade 3 or greater <Disaster> vanguard, until end of turn, this unit gets power +5000, and your opponent cannot intercept during the battles that units with the Spectral Strike ability attack. Then, if your opponent’s vanguard is grade 3 or greater, choose one of your <Black Dragon> or <Disaster> units, and it gets power +5000 until end of turn.
 
 Spectral Strike - AUTO [RC]: When this unit’s attack hits a rear-guard, if your vanguard’s grade is less than or equal to your opponent’s vanguard’s grade, choose one of your opponent’s vanguards, and deal one damage.'
-global.BuddyWorld[CardStat] = 12
-global.BuddyWorld2[CardStat] = 7
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 12
 
 
 CardStat = 16506
@@ -2817,23 +2816,23 @@ global.DefensePowerStat[CardStat] = 5000
 
 
 CardStat = 16507
+CardStat = 16507
 {
 global.CardName[CardStat] = 'Death Dragon, Deathgaze Dragon'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Black Dragon/Death/Deep
 
-AUTO: When this unit is placed on RC, COST [Counter Blast 1], choose a <Black Dragon> with grade less than or equal to your vanguard with a different card name from this unit from your drop, and call it to RC.
+AUTO: When this unit is placed on RC, COST [Counter Blast 1], choose a <Black Dragon> with a different card name from this unit and grade less than or equal to you vanguard from your drop, and call it to RC.
 AUTO [RC]: When this unit attacks, if you have a grade 3 or greater <Disaster> vanguard, this unit gets power +5000 until end of that battle.
 
 Spectral Strike - AUTO [RC]: When this unit’s attack hits a rear-guard, if your vanguard’s grade is less than or equal to your opponent’s vanguard’s grade, choose one of your opponent’s vanguards, and deal one damage.
 Double Attack - AUTO [RC] 1/Turn: At the end of the battle this unit attacked, if your grade 3 or greater vanguard with "Davide" in its card name is stand, COST [Counter Blast 1], and stand this unit.'
-global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
 global.AttackFromRBuff[CardStat] = 5000
-
+global.BuddyWorld[CardStat] = 7
 
 CardStat = 16508
 {
@@ -2856,6 +2855,7 @@ global.Arms[CardStat] = 1
 
 
 CardStat = 16509
+CardStat = 16509
 {
 global.CardName[CardStat] = 'Death Grip'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Normal Order/Spell/Death
@@ -2864,17 +2864,14 @@ Play this with COST [pay a gauge]!
 
 Choose one of any player’s rear-guards, and retire it.
 
-AUTO [Drop]: When your vanguard with "Davide" in its card name is attacked, if your card with the same card name as this card was not bound from drop this turn, COST [pay a gauge & bind this card], and that unit gets power +15000 until end of that battle.'
-global.BuddyWorld[CardStat] = 7
+AUTO [Drop]: When your vanguard with "Davide" in its card name is attacked, if you did not bind a card with the same card name as this card from drop this turn, COST [pay a gauge & bind this card], and that unit gets power +15000 until end of that battle.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 15000
-
-
-//Adding shield for convenience of the red text ability
+global.BuddyWorld[CardStat] = 7
 CardStat = 16510
 {
 global.CardName[CardStat] = 'Midnight Shadow'
@@ -2884,33 +2881,33 @@ CONT: Sentinel.
 
 Play this with COST [discard a card from hand]!
 
-Choose one of your units, and it cannot be hit until end of that battle. Choose one of your vanguards, and it gets "AUTO [VC]: When this unit is attacked, this unit gets power +10000 until end of that battle, and lose this ability." until end of turn.'
-global.BuddyWorld[CardStat] = 7
+Choose one of your units, and it cannot be hit until end of that battle. Choose one of your vanguards, and it gets "AUTO [VC]: When this unit is attacked, this unit gets power +10000 until end of that battle, and loses this ability." until end of turn.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 10000
+global.BuddyWorld[CardStat] = 7
 
-
+CardStat = 16511
 CardStat = 16511
 {
 global.CardName[CardStat] = 'Abyss Symphony'
-global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Normal Order/Deep
+global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Normal Order/Spell/Deep
 
 This card can be played from drop, and play this with COST [pay a gauge]!
 
 Bind this card, draw a card, look at the top five cards of your deck, choose a card from among them, discard it, and shuffle the deck. If your damage zone has three or more cards, draw a card. '
-global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
+global.BuddyWorld[CardStat] = 7
 
-
+CardStat = 16512
 CardStat = 16512
 {
 global.CardName[CardStat] = 'Slow Pain Fall'
@@ -2918,17 +2915,16 @@ global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Normal Order/Impac
 
 CONT: This card cannot be played, and you can use its ability if you did not resolve the ability of an Impact order this fight!
 
-AUTO [Hand]: At the end of your turn, if you have a <Black Dragon> rear-guard, COST [Counter Blast 1 & discard this card & pay 2 gauges & declare final phase], choose one of your <Black Dragon> rear-guards, stand it, and it attacks your opponent’s vanguard.
+AUTO [Hand]: At the end of your turn, if you have a <Black Dragon> rear-guard, COST [Counter Blast 1 & discard this card & pay 2 gauges & declare the final phase], choose one of your <Black Dragon> rear-guards, stand it, and it attacks your opponent’s vanguard.
 
 (Previous critical and power increases remain)'
-global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
-
+global.BuddyWorld[CardStat] = 7
 
 CardStat = 16513
 {
@@ -2953,7 +2949,7 @@ global.CardText[CardStat] = 'Buddyfight/Danger World/Trigger Order/Critical Trig
 
 Play this with COST [Counter Blast 1 & pay a gauge]!
 
-Retire all of your opponent’s grade 1 or lower rear-guards.
+Retire all of your opponent’s grade 1 or less rear-guards.
 
 CONT: During your opponent’s turn’s guard step, this card can be called to GC as a trigger unit, and it becomes a Grade 0 / shield 15000 guardian.'
 global.UnitGrade[CardStat] = 0
@@ -3082,13 +3078,14 @@ global.BuddyWorld[CardStat] = 7
 
 
 CardStat = 16521
+CardStat = 16521
 {
 global.CardName[CardStat] = 'Death Astray'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Trigger Order/Draw Trigger/Spell/Death/Deep
 
 Play this with COST [Counter Blast 1] !
 
-Perform one of the following. Until end of this fight, you cannot play "Death Astray" during your main phase.
+Perform one of the following. You cannot play "Death Astray" during your main phase until end of this fight.
 • Search your deck for up to one card with the same card name as your vanguard, reveal it and put it into hand, and shuffle the deck.
 • Discard all cards from your hand, and draw two cards.
 
@@ -3102,13 +3099,12 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 5000
 global.BuddyWorld[CardStat] = 7
 
-
 CardStat = 16522
 {
 global.CardName[CardStat] = 'Legend World'
 global.CardText[CardStat] = 'Buddyfight/Legend World/Flag
 
-AUTO [VC]: When you Stand Up!!, COST [say "Raise the Flag!"], and you become a Buddyfighter! (When you become a Buddyfighter, put a Buddy Monster from the ride deck into the order zone)
+AUTO [VC]: When you Stand Up!!, COST [say "Raise the Flag!"], and you become a Buddyfighter! (When you become a Buddyfighter, put a Buddy Monster from the ride deck into your order zone)
 
 CONT: You may only have one <Flag> in a deck.
 
@@ -3126,35 +3122,35 @@ global.BuddyWorld[CardStat] = 3
 
 CardStat = 16523
 {
-global.CardName[CardStat] = 'Aibo Academy, Sofia Sakharov'
+global.CardName[CardStat] = 'Aibo Academy, Sophia Sakharov'
 global.CardText[CardStat] = 'Buddyfight/Legend World/Buddyfighter /Disaster
 
 AUTO: When this unit is place by riding from "Legend World", draw a card, choose a card from your hand, and discard it. If you went second, you may draw a card. If you drew a card, choose a card from your hand, and discard it.'
-global.BuddyWorld[CardStat] = 3
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16524
 {
-global.CardName[CardStat] = 'Mysterious Vice President, Sofia Sakharov'
+global.CardName[CardStat] = 'Enigmatic Vice President, Sophia Sakharov'
 global.CardText[CardStat] = 'Buddyfight/Legend World/Buddyfighter /Disaster
 
-AUTO: When this unit is placed by riding from "Aibo Academy, Sofia Sakharov", look at the top seven cards of your deck, choose up to two <Star> from among them, reveal them, choose a card from among the revealed cards, put it into hand, discard the rest of the revealed cards, and shuffle the deck.'
-global.BuddyWorld[CardStat] = 3
+AUTO: When this unit is placed by riding from "Aibo Academy, Sophia Sakharov", look at the top seven cards of your deck, choose up to two <Star> from among them, reveal them, choose a card from among the revealed cards, put it into hand, discard the rest of the revealed cards, and shuffle the deck.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16525
 {
-global.CardName[CardStat] = 'To Realize Her Ambitions, Sofia Sakharov'
+global.CardName[CardStat] = 'Realizing Ambitions, Sophia Sakharov'
 global.CardText[CardStat] = 'Buddyfight/Legend World/Buddyfighter /Disaster
 
 CONT [VC]: During your turn, all of your front row <Star> rear-guards and this unit gets power +1000 for each <Star> in your drop.
@@ -3162,14 +3158,14 @@ CONT [VC]: During your turn, all of your front row <Star> rear-guards and this u
 ACT [VC] 1/Turn: COST [Discard a card from hand], and draw a card.
 
 Chosen Being - ACT [VC] 1/Turn: COST [Soul Blast 1], choose one of your <Star> rear-guards, and it gets "Double Attack - AUTO [VC] 1/Turn: At the end of the battle this unit attacked, if your grade 3 or greater vanguard is stand, COST [Counter Blast 1], and stand this unit." until end of turn.'
-global.BuddyWorld[CardStat] = 3
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.PersonaRide[CardStat] = 1
-global.EnableAttackFromBackRow[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
+global.EnableAttackFromBackRow[CardStat] = 1
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16526
@@ -3181,30 +3177,27 @@ Call Cost [Pay two gauges]
 
 CONT [RC]: All of your front row <Star> rear-guards cannot be retired by any player’s card abilities, and if they are hit, they do not retire.
 
-CONT [Front Row RC]: If your opponent’s vanguard is grade 3 or greater, and you have one or more <Star> units each on your front row left RC and front row right RC, this unit’s original power becomes 15000. Then, if you have two front row rear-guards with the same card name as this unit, all of your <Star> units’ original shield become 10000.'
-global.BuddyWorld[CardStat] = 3
+CONT [Front Row RC]: If your opponent’s vanguard is grade 3 or greater, and you have one or more <Star> units on each of your front row left RC and front row right RC, this unit’s original power becomes 15000. Then, if you have two front row rear-guards with the same card name as this unit, the original shield of all of your <Star> units becomes 10000.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
-
-
-//Including "perform" to make the text red
+global.BuddyWorld[CardStat] = 3
 CardStat = 16527
 {
 global.CardName[CardStat] = 'Colossal Deity of Phantom Star, Astraeus'
 global.CardText[CardStat] = 'Buddyfight/Legend World/Olympus/Star
 
-ACT [Drop]: If you have a grade 3 or greater vanguard with "Sofia" in its card name, COST [pay a gauge], call this card to the back row center RC, and it gets power +5000 until end of turn.
+ACT [Drop]: If you have a grade 3 or greater vanguard with "Sophia" in its card name, COST [pay a gauge], call this card to the back row center RC, and it gets power +5000 until end of turn.
 
-AUTO [Back Row Center RC]: At the beginning of your battle phase, if you have one or more <Star> units each on your front row left RC and front row right RC, you may perform "Draw a card, and this unit gets power +1000 for each <Star> in your drop.". If you do, at the end of that turn, put this unit on the bottom of the deck.'
-global.BuddyWorld[CardStat] = 3
+AUTO [Back Row Center RC]: At the beginning of your battle phase, if you have one or more <Star> units on each of your front row left RC and front row right RC, you may perform "Draw a card, and this unit gets power +1000 for each <Star> in your drop.". If you do, put this unit on the bottom of the deck at the end of that turn.'
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 6000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16528
@@ -3216,18 +3209,21 @@ Arms - Vanguard (After being played, the vanguard arms it. If a new Item is arme
 
 Play this with COST [pay a gauge]!
 
-CONT [VC]: During your turn, if your opponent’s vanguard is grade 3 or greater, your <Star> unit can attack from the back row center column.'
-global.BuddyWorld[CardStat] = 3
+CONT [VC]: During your turn, if your opponent’s vanguard is grade 3 or greater, your <Star> unit can attack from back row center.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
-global.Arms[CardStat] = 1
-global.EnableAttackFromBackRow[CardStat] = 1
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
+global.EnableAttackFromBackRow[CardStat] = 1
+global.Arms[CardStat] = 1
+global.BuddyWorld[CardStat] = 3
 
 
+CardStat = 16529
+{
+global.CardName[CardStat] = 'Mysterious Fortune Teller, Sofia'
 CardStat = 16529
 {
 global.CardName[CardStat] = 'Mysterious Fortune Teller, Sofia'
@@ -3235,23 +3231,19 @@ global.CardText[CardStat] = 'Buddyfight/Dungeon World/Legend World/ /Adventurer/
 
 Call Cost [Pay a gauge]
 
-CONT: This card is also a <Disaster>.
+CONT: This card has <Disaster> as an additional race.
 
-AUTO [RC]: When this unit attacks or boosts, your opponent cannot activate their cards’ AUTO abilities until end of that battle.
+AUTO [RC]: When this unit attacks or boosts, your opponent cannot activate their card’s AUTO abilities until end of that battle.
 
 AUTO: When this unit is placed on RC, if your other rear-guard with the same card name as this unit was not placed this turn, COST [Counter Blast 1 or discard a card from hand], and perform one of the following, and shuffle the deck.
 • Search your deck for up to one set order, reveal it and put it into hand or put it in the order zone.
 • Search your deck for up to one Item card, reveal it and put it into hand or arm it to one of your vanguards.'
-global.BuddyWorld[CardStat] = 12
-global.BuddyWorld2[CardStat] = 3
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
-
-
-CardStat = 16530
+global.BuddyWorld[CardStat] = 12
 {
 global.CardName[CardStat] = 'Sirius Lailaps'
 global.CardText[CardStat] = 'Buddyfight/Legend World/Olympus/Star
@@ -3270,13 +3262,13 @@ CardStat = 16531
 global.CardName[CardStat] = 'Capella Origar'
 global.CardText[CardStat] = 'Buddyfight/Legend World/Olympus/Star
 
-AUTO [Drop]: When your vanguard with "Sofia" in its card name is attacked, if your card with the same card name as this card was not put into deck from drop this turn, COST [put this card on the bottom of the deck], and that unit gets power +5000 until end of that battle. If you have one or more <Star> units each on your front row left RC and front row right RC, it gets power +10000 instead of +5000.'
-global.BuddyWorld[CardStat] = 3
+AUTO [Drop]: When your unit with "Sophia" in its card name is attacked, if you did not put a card with the same card name as this card from drop into deck this turn, COST [put this card on the bottom of the deck], and that unit gets power +5000 until end of that battle. If you have one or more <Star> units on each of your front row left RC and front row right RC, it gets power +10000 instead of +5000.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16532
@@ -3355,16 +3347,16 @@ global.CardText[CardStat] = 'Buddyfight/Legend World/Set Order/Spell/Star
 
 Play this with COST [pay two gauges]!
 CONT: You can only put one "Great Fate, Frozen Stars" in your order zone.
-CONT: This card’s ability cannot be nullified by abilities other than this card’s.
-CONT [Order Zone]: During your turn, if you have a grade 3 or greater vanguard with "Sofia" in its card name, and you have one or more <Star> units each on your front row left RC and front row right RC, your opponent cannot intercept, the abilities of all of your opponent’s non-sentinel cards on their VC, RC, GC, and soul other than order cards are nullified, and they cannot gain abilities.
-CONT [Order Zone]: If you have a grade 3 or greater vanguard with "Sofia" in its card name, and you persona rode this turn, the abilities of all your opponent’s unit cards with sentinel are nullified.'
-global.BuddyWorld[CardStat] = 3
+CONT: This card’s abilities cannot be nullified by the abilities of cards other than this card.
+CONT [Order Zone]: During your turn, if you have a grade 3 or greater vanguard with "Sophia" in its card name, and you have one or more <Star> units on each of your front row left RC and front row right RC, your opponent cannot intercept, all of the abilities of all of your opponent’s non-sentinel cards other than order cards on VC, RC, GC, and soul  are nullified, and they cannot get abilities.
+CONT [Order Zone]: If you have a grade 3 or greater vanguard with "Sophia" in its card name, and you persona rode this turn, all of the abilities of all your opponent’s sentinel unit cards are nullified.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16537
@@ -3374,13 +3366,13 @@ global.CardText[CardStat] = 'Buddyfight/Legend World/Olympus/Star
 
 AUTO: When this card is discarded from hand during your turn, you may Soul Charge 1 .
 
-ACT [Drop]: If you have a grade 3 or greater vanguard with "Sofia" in its card name, COST [Soul Blast 1], and call this card to RC.'
-global.BuddyWorld[CardStat] = 3
+ACT [Drop]: If you have a grade 3 or greater vanguard with "Sophia" in its card name, COST [Soul Blast 1], and call this card to RC.'
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 6000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16538
@@ -3507,10 +3499,14 @@ CardStat = 16574
 global.CardName[CardStat] = 'Sulizers Gard'
 global.CardText[CardStat] = 'Buddyfight/Legend World/Trigger Order/Front Trigger/Rune
 
-Choose one of your rear-guards, until end of turn, it gets "AUTO [RC] 1/Turn: When this unit’s attack hits a rear-guard, choose one of your opponent’s vanguards, and deal one damage.", and it gets power  +2000.
+CardStat = 16574
+{
+global.CardName[CardStat] = 'Sulizers Gard'
+global.CardText[CardStat] = 'Buddyfight/Legend World/Trigger Order/Front Trigger/Spell/Rune
+
+Choose one of your rear-guards, it gets "AUTO [RC] 1/Turn: When this unit’s attack hits a rear-guard, choose one of your opponent’s vanguards, and deal one damage." and power  +2000 until end of turn.
 
 CONT: During your opponent’s turn’s guard step, this card can be called to GC as a trigger unit, and it becomes a Grade 0 / shield 15000 guardian.'
-global.BuddyWorld[CardStat] = 3
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
@@ -3518,11 +3514,7 @@ global.TriggerUnit[CardStat] = 5
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 15000
-
-
-CardStat = 16575
-{
-global.CardName[CardStat] = 'Elixir of Aesculapius'
+global.BuddyWorld[CardStat] = 3
 global.CardText[CardStat] = 'Buddyfight/Legend World/Trigger Order/Heal Trigger/Spell/Olympus
 
 Put the top card of your deck into gauge face down, and draw a card.
@@ -3557,35 +3549,35 @@ global.DefensePowerStat[CardStat] = 5000
 
 CardStat = 16590
 {
-global.CardName[CardStat] = 'Wanting to Become Stronger, Kiri Hyoryu'
+global.CardName[CardStat] = 'Want To Be Stronger, Kiri Hyoryu'
 global.CardText[CardStat] = 'Buddyfight/Legend World/Buddyfighter /Disaster
 
 ACT [VC] 1/Turn: COST [Discard a card from hand], and draw two cards.'
-global.BuddyWorld[CardStat] = 3
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16591
 {
-global.CardName[CardStat] = 'Beyond the Pursuit of Power, Kiri Hyoryu'
+global.CardName[CardStat] = 'Pursuit of Power, Kiri Hyoryu'
 global.CardText[CardStat] = 'Buddyfight/Legend World/Buddyfighter /Disaster
 
 CONT [VC]: On each turn, you can play two orders, and you cannot play an order with the same card name as an order you played this turn.
 
 AUTO [VC]: When this unit attacks, if you played an order this turn, COST [Counter Blast 1], choose one of your rear-guards, and stand it. If that order has "Great Spell" in its card name, choose one of your rear-guards in the same column as that chosen rear-guard, and stand it.
 
-Horn of Demise, Gjallarhorn - ACT [VC] 1/Turn: COST [Pay a gauge], search your deck or drop for up to one card with "Great Spell" or "Gleipnir" in its card name, reveal it and put it into hand, and shuffle the deck. Then! If you are! An elementary school student, or you persona rode this turn! Search for up to a total of two cards with different card names instead of one.'
-global.BuddyWorld[CardStat] = 3
+Horn of Demise, Gjallarhorn - ACT [VC] 1/Turn: COST [Pay a gauge], search your deck or drop for up to one card with "Great Spell" or "Gleipnir" in its card name, reveal it and put it into hand, and shuffle the deck. Then! If you are! An elementary student, or you persona rode this turn! Search for up to a total of two cards each with different card names instead of one.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.PersonaRide[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16592
@@ -3612,23 +3604,23 @@ global.CardText[CardStat] = 'Buddyfight/Legend World/Set Order/Spell/Asgard
 Play this if you have a vanguard with "Kiri" in its card name!
 
 AUTO: When this card is put in the order zone, perform one of the following.
-• Choose a normal unit other than <Buddyfighter> from your drop, and put it in this card’s Buddy Soul.
+• Choose a normal unit other than <Buddyfighter> from your drop, and put it into this card’s Buddy Soul.
 • Put a Demon Wolf, Fenrir token in this card’s Buddy Soul.
 
 CONT: When this card would be put into drop from order zone, choose up to one card from this card’s Buddy Soul, and call it to RC without paying its Call Cost. If you called a card, that unit gets "CONT [RC]: This unit cannot attack." until end of turn.
 
 (SHIFT + left click to call tokens.)'
-global.BuddyWorld[CardStat] = 3
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
 global.AnotherSide[CardStat] = 16595
-global.TokenSummoner[CardStat] = 16595
-global.TokenSummonerPosition[CardStat] = 'SHIFT'
-global.TokenSummonerQuantity[CardStat] = 1
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
+global.TokenSummoner[CardStat] = 16595
+global.TokenSummonerPosition[CardStat] = 'SHIFT'
+global.TokenSummonerQuantity[CardStat] = 1
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16594
@@ -3638,16 +3630,16 @@ global.CardText[CardStat] = 'Buddyfight/Legend World/Normal Order /Spell/Asgard
 
 Play this with COST [pay two gauges & put the top card of the deck in the damage zone] if your order zone has a "Great Spell, Fimbulwinter" with no cards in its Buddy Soul!
 
-During this turn’s main phase, the abilities of all of your opponent’s rear-guards are nullified. Then, retire all of them, and put all cards from your order zone into drop.
+During this turn’s main phase, the abilities of all of your opponent’s rear-guards are nullified. Retire all of them, and put all cards in your order zone into drop.
 
 ACT [Damage Zone]: COST [Put this card into drop], and put the top card of your deck in the damage zone.'
-global.BuddyWorld[CardStat] = 3
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16596
@@ -3655,22 +3647,20 @@ CardStat = 16596
 global.CardName[CardStat] = 'Great Spell, Fimbulwinter'
 global.CardText[CardStat] = 'Buddyfight/Legend World/Set Order /Spell/Asgard
 
-Play this if you have a vanguard with "Kiri" in its card name!
-
 AUTO: When this card is put in the order zone, search your deck for up to two <Asgard> cards, put them in this card’s Buddy Soul, and shuffle the deck. If you did not put two cards, put this card into drop.
 
-AUTO [Order Zone]: At the beginning of your turn, choose a card from this card’s Buddy Soul, and put it into drop.
+AUTO [Order Zone]: At the beginning of your turn, choose one of this card’s Buddy Souls, and put it into drop.
 
 AUTO [Order Zone]: When the number of cards in this card’s Buddy Soul becomes 0, draw a card.
 
 ACT [Damage Zone]: COST [Put this card into drop], and put the top card of your deck in the damage zone.'
-global.BuddyWorld[CardStat] = 3
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16602
@@ -3701,15 +3691,15 @@ Arms - Vanguard (After being played, the vanguard arms it. If a new Item is arme
 
 Play this with COST [pay a gauge]!
 
-CONT [VC]: When you would play an order with "Great Spell" in its card name, that cost is reduced by one gauge, and the number of cards put in the damage zone for that cost is reduced to zero.'
-global.BuddyWorld[CardStat] = 3
+CONT [VC]: When you would play an order with "Great Spell" in its card name, the gauge paid for that cost is reduced by 1, and the number of cards put in the damage zone for that cost becomes 0.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
-global.Arms[CardStat] = 1
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
+global.Arms[CardStat] = 1
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16604
@@ -3733,13 +3723,13 @@ CardStat = 16605
 global.CardName[CardStat] = 'Loki the Ehrgeiz'
 global.CardText[CardStat] = 'Buddyfight/Legend World/Asgard
 
-AUTO: When this unit is placed on RC, choose one of any player’s cards, and put all cards from that card’s Buddy Soul into drop'
-global.BuddyWorld[CardStat] = 3
+AUTO: When this unit is placed on RC, choose one of any player’s cards, and put all of that card’s Buddy Souls into drop'
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 6000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16606
@@ -3747,38 +3737,37 @@ CardStat = 16606
 global.CardName[CardStat] = 'Masked Swordsman, Kiri'
 global.CardText[CardStat] = 'Buddyfight/Dungeon World/Legend World /Adventurer/Asgard
 
-CONT: This card is also a <Disaster>.
+CardStat = 16606
+{
+global.CardName[CardStat] = 'Masked Swordsman, Kiri'
+global.CardText[CardStat] = 'Buddyfight/Dungeon World/Legend World /Adventurer/Asgard
 
-AUTO: When this unit is placed on RC, choose one of any player’s cards, choose a card from that card’s Buddy Soul, and put it into drop. If you put a card, choose a card from your drop, and put it into gauge face down.
+CONT: This card has <Disaster> as an additional race.
 
-ACT [RC]: COST [Soul Blast 1 or pay a gauge, & retire this unit], choose an <Asgard> or <Adventurer> unit card with grade less than or equal to your vanguard with a different card name from this unit from your hand or drop, and call it to RC.'
-global.BuddyWorld[CardStat] = 12
-global.BuddyWorld2[CardStat] = 3
+AUTO: When this unit is placed on RC, choose one of any player’s cards, and put one of that  card’s Buddy Souls, into drop. If you put a card, choose a card from your drop, and put it into gauge face down.
+
+ACT [RC]: COST [Soul Blast 1 or pay a gauge, & retire this unit], choose an <Asgard> or <Adventurer> unit card with grade less than or equal to your vanguard and a different card name from this card from your hand or drop, and call it to RC.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
-
-
-CardStat = 16607
-{
-global.CardName[CardStat] = 'Deity of Sun and Death, Bloody King'
+global.BuddyWorld[CardStat] = 12
 global.CardText[CardStat] = 'Buddyfight/Legend World/Asgard/Star/Death
 
 Call Cost [Pay two gauges & put the top card of the deck into this card’s Buddy Soul]
 
 ACT [RC] 1/Turn: COST [Discard a card from hand], choose one of your opponent’s grade 2 or less rear-guards, and retire it.
 
-AUTO: When this unit is moved from RC to GC, until end of that battle, this unit gets shield +5000, and it also gets shield +5000 for each card in this unit’s Buddy Soul.
+AUTO: When this unit is moved to GC from RC, until end of that battle, this unit gets shield +5000, and it also gets shield +5000 for each card in this unit’s Buddy Soul.
 
 CONT: Soulguard (When this unit would leave a RC, you can put a card from this unit’s Buddy Soul into drop to have it stay on the RC)'
-global.BuddyWorld[CardStat] = 3
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 3
 
 
 CardStat = 16608
@@ -3803,18 +3792,18 @@ global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Buddyfighter/Disa
 AUTO: When this unit is placed by riding from "Aibo Academy, Magoroku Shido", choose a <Death> from your drop, and put it into hand.'
 global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 2
+CardStat = 16609
+{
+global.CardName[CardStat] = 'Two-Faced Student Council President, Magoroku Shido'
+global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Buddyfighter/Disaster
+
+AUTO: When this unit is placed by riding from "Aibo Academy, Magoroku Shido", choose a <Death> from your drop, and put it into hand.'
+global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
-
-
-CardStat = 16610
-{
-global.CardName[CardStat] = 'To Achieve Victory, Magoroku Shido'
-global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Buddyfighter/Disaster
-
-Shadow Dive - CONT [VC]: During the battle this unit attacked, your opponent cannot intercept.
+global.BuddyWorld[CardStat] = 7
 
 CONT [VC]: All of your units with the Shadow Dive ability get "CONT [VC/RC]: During the battle this unit attacked, your opponent cannot play blitz orders." .
 
@@ -3836,21 +3825,21 @@ global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Normal Order/Death
 Play this with COST [Counter Blast 1] !
 
 Choose up to two <Death> normal units from your drop, and call them to RC.'
-global.BuddyWorld[CardStat] = 7
+CardStat = 16611
+{
+global.CardName[CardStat] = 'Nightmare Revive'
+global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Normal Order/Spell/Death
+
+Play this with COST [Counter Blast 1] !
+
+Choose up to two <Death> normal units from your drop, and call them to RC.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
-
-
-CardStat = 16612
-{
-global.CardName[CardStat] = 'Death Ruler, Burial'
-global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Death/Deep
-
-Shadow Dive - CONT [RC]: During the battle this unit attacked, your opponent cannot intercept.
+global.BuddyWorld[CardStat] = 7
 
 CONT [RC/GC]: If you have a vanguard with "Shido" in its card name, this unit gets shield +5000. If your vanguard is grade 3 or greater, and your drop has five or more <Death>, it also gets power +5000. (Active on opponent’s turn too)'
 global.BuddyWorld[CardStat] = 7
@@ -3907,24 +3896,24 @@ global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Death/Deep
 Call Cost [Pay a gauge & put a card from drop into this card’s Buddy Soul]
 
 Shadow Dive - CONT [RC]: During the battle this unit attacked, your opponent cannot intercept.
+CardStat = 16615
+{
+global.CardName[CardStat] = 'Death Ruler, Vroukalakas'
+global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Death/Deep
 
-AUTO: When this unit is moved from RC to GC, until end of that battle, this unit gets shield +5000, and it also gets shield +5000 for each card in this unit’s Buddy Soul.
+Call Cost [Pay a gauge & put a card from drop into this card’s Buddy Soul]
+
+Shadow Dive - CONT [RC]: During the battle this unit attacked, your opponent cannot intercept.
+
+AUTO: When this unit is moved to GC from RC,  this unit gets shield +5000 until end of that battle, and also gets shield +5000 for each card in this unit’s Buddy Soul.
 
 CONT: Soulguard (When this unit would leave a RC, you can put a card from this unit’s Buddy Soul into drop to have it stay on the RC)'
-global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
-
-
-CardStat = 16616
-{
-global.CardName[CardStat] = 'Death Ruler, Mastermind '
-global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Death/Deep
-
-AUTO: When this unit is placed on RC, COST [pay a gauge], choose a grade 1 or less unit card with "Death Ruler" in its card name from your drop, and call it to RC.
+global.BuddyWorld[CardStat] = 7
 
 CONT [RC]: If you have a grade 3 or greater vanguard with "Shido" in its card name, this unit gets "Boost".'
 global.BuddyWorld[CardStat] = 7
@@ -3943,16 +3932,24 @@ global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Death/Deep
 Shadow Dive - CONT [RC]: During the battle this unit attacked, your opponent cannot intercept.
 
 AUTO [RC]: When this unit attacks, this unit gets power +1000 until end of turn for each of your <Death> rear-guards. At the end of that battle, if your grade 3 or greater vanguard is stand, and your rear-guard did not stand this battle phase, COST [Counter Blast 1], and stand this unit.
+CardStat = 16617
+{
+global.CardName[CardStat] = 'Death Ruler, Gallows'
+global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Death/Deep
+
+Shadow Dive - CONT [RC]: During the battle this unit attacked, your opponent cannot intercept.
+
+AUTO [RC]: When this unit attacks, this unit gets power +1000 for each of your <Death> rear-guards until end of turn. At the end of that battle, if your grade 3 or greater vanguard is stand, and your rear-guards did not stand this battle phase, COST [Counter Blast 1], and stand this unit.
 
 AUTO [RC]: When this unit’s attack hits, choose a card from your drop, and put it into gauge face down. If you did not draw by the ability of a card with the same card name as this unit this turn, draw a card.'
-global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 7
 
-
+AUTO [Hand]: At the end of your turn, if your opponent’s vanguard is grade 3 or greater, and your drop has five or more <Death>, COST [discard this card & pay two gauges & declare final phase], choose one of your opponent’s rear-guards, stand it, it attacks your opponent’s vanguard, and until end of that battle, all of that attacking rear-guard’s abilities are nullified, and it gets power +10000. If you persona rode this turn, it also gets power +10000 / critical +1.'
 CardStat = 16618
 {
 global.CardName[CardStat] = 'Nightmare Despair'
@@ -3960,62 +3957,62 @@ global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Normal Order/Impac
 
 CONT: This card cannot be played, and you can use its ability if you did not resolve the ability of an Impact order this fight!
 
-AUTO [Hand]: At the end of your turn, if your opponent’s vanguard is grade 3 or greater, and your drop has five or more <Death>, COST [discard this card & pay two gauges & declare final phase], choose one of your opponent’s rear-guards, stand it, it attacks your opponent’s vanguard, and until end of that battle, all of that attacking rear-guard’s abilities are nullified, and it gets power +10000. If you persona rode this turn, it also gets power +10000 / critical +1.'
-global.BuddyWorld[CardStat] = 7
+AUTO [Hand]: At the end of your turn, if your opponent’s vanguard is grade 3 or greater, and your drop has five or more <Death>, COST [discard this card & pay two gauges & declare the final phase], choose one of your opponent’s rear-guards, stand it, it attacks your opponent’s vanguard, and until end of that battle, all of that attacking rear-guard’s abilities are nullified, and it gets power +10000. If you persona rode this turn, it also gets power +10000 / critical +1.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
-
-
+global.BuddyWorld[CardStat] = 7
+global.BuddyWorld[CardStat] = 7
+global.UnitGrade[CardStat] = 1
 CardStat = 16623
 {
 global.CardName[CardStat] = 'Genius Deck Builder, Gremlin'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Buddyfighter/Disaster
 
-ACT [Soul/Drop]: COST [Counter Blast 1 & put this card that was in the ride deck in ride deck face up], search your deck for up to one "The Ultimate Deck Build, Gremlin", reveal it and put it into hand, and shuffle the deck.'
-global.BuddyWorld[CardStat] = 7
+ACT [Soul/Drop]: COST [Counter Blast 1 & put this card that was in the ride deck into the ride deck face up], search your deck for up to one "Ultimate Deck Profile, Gremlin", reveal it and put it into hand, and shuffle the deck.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
-
-
+global.BuddyWorld[CardStat] = 7
+global.BuddyWorld[CardStat] = 7
+global.UnitGrade[CardStat] = 2
 CardStat = 16624
 {
-global.CardName[CardStat] = 'Personal Belief, Gremlin'
+global.CardName[CardStat] = 'Conviction All His Own, Gremlin'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Buddyfighter/Disaster
 
 AUTO: When this unit is placed by riding from "Genius Deck Builder, Gremlin", discard the top three cards of your deck, and if one or more trigger cards were discarded, draw a card.'
-global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
-
-
+global.BuddyWorld[CardStat] = 7
+ACT [VC] 1/Turn: COST [Soul Blast 1], choose one of your back row center column rear-guards with "Death Tallica" in its card name, and it gets power +1000 until end of turn for each card in that unit’s Buddy Soul. If your opponent’s vanguard is grade 3 or greater, that chosen unit gets "AUTO [Back Row Center RC] 1/Turn: When this unit attacks, until end of that battle, this unit’s drive becomes 1, and it performs drive checks. At the end of that battle, if your vanguard is stand, COST [Counter Blast 1], and stand this unit." until end of turn.
+Accel End - ACT [VC] 1/Turn: COST [Counter Blast 1], discard the top five cards of your deck, choose one card from among the discarded cards, put it into gauge face down, and this unit gets power +5000 until end of turn.'
 CardStat = 16625
 {
-global.CardName[CardStat] = 'The Ultimate Deck Builder, Gremlin'
+global.CardName[CardStat] = 'Ultimate Deck Profile, Gremlin'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Buddyfighter/Disaster
 
 CONT [VC]: Your unit with "Death Tallica" in its card name can attack from the back row center column.
-ACT [VC] 1/Turn: COST [Soul Blast 1], choose one of your back row center column rear-guards with "Death Tallica" in its card name, and it gets power +1000 until end of turn for each card in that unit’s Buddy Soul. If your opponent’s vanguard is grade 3 or greater, that chosen unit gets "AUTO [Back Row Center RC] 1/Turn: When this unit attacks, until end of that battle, this unit’s drive becomes 1, and it performs drive checks. At the end of that battle, if your vanguard is stand, COST [Counter Blast 1], and stand this unit." until end of turn.
+ACT [VC] 1/Turn: COST [Soul Blast 1], choose a rear-guard with "Death Tallica" in its card name in your back row center column, and that unit gets power +1000 for each card in that unit’s Buddy Soul until end of turn. If your opponent’s vanguard is grade 3 or greater, until end of turn, that chosen unit gets "AUTO [Back Row Center RC] 1/Turn: When this unit attacks, this unit’s drive becomes 1, and it performs drive checks until end of that battle. At the end of that battle, if your vanguard is stand, COST [Counter Blast 1], and stand this unit.".
 Accel End - ACT [VC] 1/Turn: COST [Counter Blast 1], discard the top five cards of your deck, choose one card from among the discarded cards, put it into gauge face down, and this unit gets power +5000 until end of turn.'
-global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.PersonaRide[CardStat] = 1
-global.EnableAttackFromBackRow[CardStat] = 1 
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
-
-
+global.EnableAttackFromBackRow[CardStat] = 1
+global.BuddyWorld[CardStat] = 7
+(Shift + click to activate ability automatically)
+CONT [RC]: This unit cannot get Soulguard, and this unit’s Buddy Soul cannot be moved to other zones by your opponent’s card effects.
 CardStat = 16626
 {
 global.CardName[CardStat] = 'Black Dragon of Demise, Death Tallica'
@@ -4027,37 +4024,28 @@ CONT [RC]: This unit cannot get Soulguard, and this unit’s Buddy Soul cannot b
 AUTO [Back Row Center RC] 1/Turn: When your vanguard with "Gremlin" in its card name is attacked, COST [return any number of cards from this unit’s Buddy Soul to deck and shuffle it], and that unit gets power +10000 until end of that battle for every three cards returned to deck.
 CONT [Back Row Center RC]: When this unit would leave RC, if there are no other units on that RC, you may choose three cards from this unit’s Buddy Soul. If you chose three cards, return them to deck and shuffle it, and this unit stays on RC.
 AUTO: When this unit with Buddy Soul is put other than on RC from back row center RC, return all cards from that Buddy Soul to deck and shuffle it.'
-global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.PersonaRide[CardStat] = 1
-global.ExtendedTextBox[CardStat] = 1
-global.MoveAll[CardStat] = 'OriginalDress'
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
-
-
-CardStat = 16627
+global.ExtendedTextbox[CardStat] = 1
+global.MoveAll[CardStat] = 'OriginalDress'
+global.BuddyWorld[CardStat] = 7
 {
 global.CardName[CardStat] = 'Black Dragon Priest, Gremlin'
 global.CardText[CardStat] = 'Buddyfight/Dungeon World/Darkness Dragon World /Black Dragon/Deep/Disaster
 
 AUTO: When this unit is placed on RC, if you have a <Disaster> vanguard, look at the top five cards of your deck, choose a card from among them, put it into gauge face down, choose a card from among them, discard it, and shuffle the deck.
 
-CONT [RC]: During your turn, if your opponent’s vanguard is grade 3 or greater, this unit gets "CONT [RC]: If your drop has ten or more cards, or you have a <Black Dragon> rear-guard with ten or more cards in its Buddy Soul, this unit gets power +5000.".'
-global.BuddyWorld[CardStat] = 12
-global.BuddyWorld2[CardStat] = 7
+CONT [RC]: During your turn, if your opponent’s vanguard is grade 3 or greater, this unit gets "CONT [RC]: If your drop has ten or more cards, or you have a <Black Dragon> rear-guard with ten or more Buddy Souls, this unit gets power +5000.".'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
-
-
-CardStat = 16628
-{
-global.CardName[CardStat] = 'Extreme Prison, Zwinger'
+global.BuddyWorld[CardStat] = 12
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Black Dragon/Deep
 
 AUTO: When this unit is placed on RC, discard the top two cards of your deck, and if you have a vanguard with "Gremlin" in its card name, COST [Counter Blast 1], and draw a card.
@@ -4078,13 +4066,13 @@ global.CardText[CardStat] = 'Buddyfight/Ancient World /Wild Dragon
 
 Call Cost [Pay a gauge]
 
-AUTO: When this unit is placed on RC, choose a grade 4 card from your drop, and put it into hand.'
-global.BuddyWorld[CardStat] = 5
+AUTO: When this unit is placed on RC, choose a grade 4 from your drop, and put it into hand.'
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 5
 
 
 CardStat = 16630
@@ -4111,16 +4099,13 @@ global.DefensePowerStat[CardStat] = 0
 
 CardStat = 16631
 {
-global.CardName[CardStat] = 'The World-ending Power of Azi Dahaka, Kyoya Gaen'
+global.CardName[CardStat] = 'The Power of Azi Dahaka that Ends the World, Kyoya Gaen'
 global.CardText[CardStat] = 'Buddyfight/Dragon Ein/Buddyfighter
 
-CONT: This card can only be ridden from "Savior of the World, Kyoya Gaen", and that normal ride also becomes a persona ride.
-
-AUTO: When this unit is placed on VC, choose a "Savior of the World, Kyoya Gaen" from your soul or drop, and this unit gets all of the chosen card’s names and abilities until end of this fight.
-
+CONT: This card can only be ridden from "Savior of the World, Kyoya Gaen", and the normal ride from that card also becomes a persona ride.
+AUTO: When this unit is placed on VC, choose a "Savior of the World, Kyoya Gaen" from your soul or drop, and this unit gets that chosen card’s name and all of its abilities until end of this fight.
 ACT [VC] 1/Turn: COST [Counter Blast 1], choose a card with <Dragon> in its race from your drop, call it to RC if it is a unit card, and put it into hand if it is a normal order other than an Impact card.
-
-ACT [VC] 1/Turn: COST [Pay a gauge & put a card armed to this unit into drop], search your deck or drop for up to one card with "Aqulta Gwaneff" in its different card name from the card put into drop for this cost, and arm it to this unit. If you searched the deck, shuffle the deck.'
+ACT [VC] 1/Turn: COST [Pay a gauge & put a card this unit is armed with into drop], search your deck or drop for up to one card with "Aqulta Gwaneff" in its card name and a different card name from the card put into drop for this cost, and arm it to this unit. If you searched the deck, shuffle the deck.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.PersonaRide[CardStat] = 1
@@ -4158,25 +4143,37 @@ global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+CardStat = 16650
+{
+global.CardName[CardStat] = 'Mysterious Fighter, Purgatory Knight'
+global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Buddyfighter/Disaster
 
-
+AUTO: When this unit is placed by riding from "Darkness Dragon World", COST [reveal a "Justice Enforcing Purgatory Knight, Tasuku Ryuenji" from ride deck], look at the top seven cards of your deck, choose up to two cards from among them, discard them, and shuffle the deck.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 14
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 7
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
 CardStat = 16651
 {
-global.CardName[CardStat] = 'The True Identity of the Purgatory Knight, Tasuku Ryuenji'
+global.CardName[CardStat] = 'Purgatory Knight True Identity, Tasuku Ryuenji'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Buddyfighter/Disaster
 
 ACT [VC] 1/Turn: COST [Pay a gauge], choose a card with "Purgatory Knights" in its card name from your drop, and call it to RC without paying its Call Cost.'
-global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
-
-
+global.BuddyWorld[CardStat] = 7
+(SHIFT + right click to count down activations.)
+(Middle click or hover and press SPACE to set number of activations.)'
 CardStat = 16652
 {
-global.CardName[CardStat] = 'Justice-Upholding Purgatory Knight, Tasuku Ryuenji'
+global.CardName[CardStat] = 'Justice Enforcing Purgatory Knight, Tasuku Ryuenji'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Buddyfighter/Disaster
 
 AUTO [VC]: When your unit with "Purgatory Knights" in its card name is retired from RC by your card’s ability during your turn, this unit gets power +5000 until end of turn.
@@ -4186,16 +4183,16 @@ Purgatory Knight, Forever - ACT [VC] 1/Turn: COST [Counter Blast 1 & pay a gauge
 (SHIFT + left click to count up activations.)
 (SHIFT + right click to count down activations.)
 (Middle click or hover and press SPACE to set number of activations.)'
-global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.PersonaRide[CardStat] = 1
-global.UseCounters[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
-
-
+global.UseCounters[CardStat] = 1
+global.BuddyWorld[CardStat] = 7
+global.BuddyWorld[CardStat] = 7
+global.UnitGrade[CardStat] = 1
 CardStat = 16653
 {
 global.CardName[CardStat] = 'Purgatory Sword, Fatal'
@@ -4205,27 +4202,15 @@ Arms - Vanguard (After being played, the vanguard arms it. If a new Item is arme
 
 Play this with COST [pay a gauge]!
 
-AUTO [VC] 1/Turn: When your unit with "Purgatory Knights" in its card name is retired from RC by your card’s ability during your turn, your grade 3 or greater vanguard with "Tasuku" in its card name gets critical+1 until end of turn. If your opponent’s vanguard is grade 3 or greater, choose one of your rear-guards with "Purgatory Knights" in its card name, and it gets power +5000 until end of turn.'
-global.BuddyWorld[CardStat] = 7
+AUTO [VC] 1/Turn: When your unit with "Purgatory Knights" in its card name is retired from RC by the ability of your card during your turn, your grade 3 or greater vanguard with "Tasuku" in its card name gets critical+1 until end of turn. If your opponent’s vanguard is grade 3 or greater, choose one of your rear-guards with "Purgatory Knights" in its card name, and it gets power +5000 until end of turn.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
-global.Arms[CardStat] = 1
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
-
-
-CardStat = 16654
-{
-global.CardName[CardStat] = 'Purgatory Knights, Angry Hand Dragon'
-global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World /Armordragon
-
-AUTO: When this unit is retired from RC by a card’s ability during your turn, COST [pay a gauge], choose 1 of your opponent’s rear-guards, and retire it.'
+global.Arms[CardStat] = 1
 global.BuddyWorld[CardStat] = 7
-global.UnitGrade[CardStat] = 1
-global.DCards[CardStat] = 14
-}
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
 
@@ -4242,18 +4227,18 @@ global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
-
-
-CardStat = 16656
+CardStat = 16655
 {
-global.CardName[CardStat] = 'Purgatory Knights, Mad Halbert Dragon'
+global.CardName[CardStat] = 'Purgatory Knights, Eraser Hand Dragon'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Armordragon
 
-CONT: Sentinel (You may only have up to four cards with "sentinel" in a deck)
-
-AUTO: When this unit is put on GC, choose one of your units, and it cannot be hit until end of that battle. If your hand has two or more cards, choose a card from your hand, and discard it.'
+ACT [RC]: If you have a grade 3 or greater vanguard with "Purgatory Knight" in its card name, COST [retire another rear-guard with "Purgatory Knights" in its card name], your opponent chooses a card from their hand, and discards it. This unit gets power +5000 and you cannot activate the ACT abilities of a card with the same name as this card until end of turn.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 7
 }
 global.PowerStat[CardStat] = 6000
 global.DefensePowerStat[CardStat] = 0
@@ -4272,20 +4257,20 @@ global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
-global.PowerStat[CardStat] = 10000
-global.DefensePowerStat[CardStat] = 5000
-
-
-CardStat = 16658
+CardStat = 16657
 {
-global.CardName[CardStat] = 'Purgatory Knights, Crossbow Dragon'
+global.CardName[CardStat] = 'Purgatory Knights, Gairahm Lance Dragon'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Armordragon
 
-ACT [Drop]: If you have a grade 3 or greater vanguard with "Purgatory Knight" in its card name, and you have a rear-guard with "Purgatory Knights" in its card name, COST [Soul Blast 1], and call this card to RC.
+CONT [RC]: If your Buddy Monster has "Purgatory Knights" in its card name, this unit gets "Boost". (Active even if the chosen Buddy Monster is not on RC or in the order zone)
 
-AUTO [RC]: When the attack this unit boosted hits, Counter Charge 1 / Soul Charge 1. '
+ACT [RC] 1/Turn: COST [Retire a rear-guard with "Purgatory Knights" in its card name], and this unit gets power +10000 until end of turn.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 14
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
 global.BuddyWorld[CardStat] = 7
-global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 5000
@@ -4304,35 +4289,34 @@ global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 }
+CardStat = 16659
+{
+global.CardName[CardStat] = 'Purgatory Knights, Eval Grebe Dragon'
+global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Armordragon
+
+AUTO: When this card is retired from RC by a card’s ability during your turn, draw a card.
+
+CONT [GC]: If you have a vanguard with "Purgatory Knight" in its card name, this unit gets shield +5000.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 14
+}
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
-
-
-CardStat = 16660
-{
+global.BuddyWorld[CardStat] = 7
 global.CardName[CardStat] = 'Purgatory Demonic Swordsman'
 global.CardText[CardStat] = 'Buddyfight/Dungeon World/Darkness Dragon World/Adventurer/Black Knight
 
-CONT: This card also has the <Disaster> race, and if you have a vanguard with "Purgatory Knight" in its card name, this card is also regarded as "Purgatory Knights".
+CONT: This card has <Disaster> as an additional race, and if your vanguard has "Purgatory Knight" in its card name, this card is also regarded as "Purgatory Knights".
 
-ACT [RC] 1/Turn: COST [Choose one of your rear-guards], retire the unit chosen for this cost, choose a card from your drop, put it into gauge face down, and this unit gets power +5000 until end of turn.
+ACT [RC] 1/Turn: COST [Choose a rear-guard], retire the unit chosen for this cost, choose a card from your drop, put it into gauge face down, and this unit gets power +5000 until end of turn.
 
 CONT [GC]: If you have a <Disaster> vanguard, this unit gets shield +5000.'
-global.BuddyWorld[CardStat] = 12
-global.BuddyWorld2[CardStat] = 7
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
-
-
-CardStat = 16661
-{
-global.CardName[CardStat] = 'Purgatory Knights Leader, Demios Sword Dragon'
-global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Armordragon
-
-AUTO: When this unit is placed on RC, COST [Counter Blast 1], draw a card, and if you have a grade 3 or greater vanguard with "Purgatory Knight" in its card name, this unit gets power +5000.
+global.BuddyWorld[CardStat] = 12
 
 AUTO [RC]: At the end of the battle your unit attacked, if you have a grade 3 or greater vanguard with "Purgatory Knight" in its card name, COST [retire two of your rear-guards with "Purgatory Knights" in its card name], stand this unit, and until end of turn, it gets power +10000 and its critical becomes 1.'
 global.BuddyWorld[CardStat] = 7
@@ -4340,28 +4324,41 @@ global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
+CardStat = 16661
+{
+global.CardName[CardStat] = 'Purgatory Knights Leader, Demios Sword Dragon'
+global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Armordragon
+
+AUTO: When this unit is placed on RC, COST [Counter Blast 1], draw a card, and if you have a grade 3 or greater vanguard with "Purgatory Knight" in its card name, this unit gets power +5000 until end of turn.
+
+AUTO [RC]: At the end of the battle your unit attacked, if you have a grade 3 or greater vanguard with "Purgatory Knight" in its card name, COST [retire two rear-guards with "Purgatory Knights" in their card names], stand this unit, and until end of turn, it gets power +10000 and its critical becomes 1.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 14
+}
+global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
-
-
+global.BuddyWorld[CardStat] = 7
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 14
 CardStat = 16662
 {
-global.CardName[CardStat] = 'Crush That Body, And Sustain Mine'
+global.CardName[CardStat] = 'Crush that Body, and Sustain Mine'
 global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Normal Order /Spell/Dragon
 
-CONT: You can only put one "Crush That Body, And Sustain Mine" in your order zone.
+CONT: You can only put one "Crush that Body, and Sustain Mine" in your order zone.
 
 AUTO [Order Zone]: When your rear-guard with "Purgatory Knights" in its card name is retired by either player’s card ability, choose a card from your drop, and put it face down as gauge.
 
-AUTO [Order Zone]: When your damage check reveals a "Justice-Upholding Purgatory Knight, Tasuku Ryuenji", if your damage zone has 5 or more cards, choose a card from your damage zone, heal it, and you cannot heal by the abilities of cards with the same card name as this card until end of fight.'
-global.BuddyWorld[CardStat] = 7
+AUTO [Order Zone]: When "Justice Enforcing Purgatory Knight, Tasuku Ryuenji" is revealed for your damage check, if your damage zone has five or more cards, choose a card from your damage zone, heal it, and you cannot heal by the ability of a card with the same name as this card until end of this fight.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
-
-
+global.BuddyWorld[CardStat] = 7
+global.CardInClan[CardStat] = 30
+}
 CardStat = 16663
 {
 global.CardName[CardStat] = 'Distortion Punisher!!'
@@ -4369,17 +4366,17 @@ global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Normal Order /Impa
 
 CONT: This card cannot be played, and you can use its ability if you did not resolve the ability of an Impact order this fight!
 
-AUTO [Hand]: At the end of your turn, or when your opponent uses the ability of an Impact order during their end phase, if your damage zone has four or more cards, and your opponent’s damage zone has four or less cards, COST [discard this card & pay four gauges & declare final phase], choose one of your opponent’s vanguards, and deal it 1 damage.'
-global.BuddyWorld[CardStat] = 7
+AUTO [Hand]: At the end of your turn, or when your opponent uses the ability of an Impact order during their end phase, if your damage zone has four or more cards, and your opponent’s damage zone has four or less cards, COST [discard this card & pay four gauges & declare the final phase], choose one of your opponent’s vanguards, and deal it 1 damage.'
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
-
-
-
+global.BuddyWorld[CardStat] = 7
+global.BuddyWorld[CardStat] = 7
+global.UnitGrade[CardStat] = 3
+global.DCards[CardStat] = 14
 CardStat = 16664
 {
 global.CardName[CardStat] = 'Brutal Disaster!'
@@ -4387,29 +4384,16 @@ global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Normal Order /Impa
 
 CONT: This card cannot be played, and you can use its ability if you did not resolve the ability of an Impact order this fight!
 
-AUTO [Hand]: At the end of your turn, if you have a rear-guard with "Death Tallica" in its card name in your back row center column, COST [discard this card & pay one gauge & discard two <Deep> cards from hand other than this card & declare final phase], choose one of your back row center column rear-guards with "Death Tallica" in its card name, stand it, and it attacks your opponent’s vanguard.
+AUTO [Hand]: At the end of your turn, if your back row center has a rear-guard with "Death Tallica" in its card name, COST [discard this card & pay one gauge & discard two <Deep> cards other than this card from hand & declare the final phase], choose one of your back row center column rear-guards with "Death Tallica" in its card name, stand it, and it attacks your opponent’s vanguard.
 
 (Previous critical and power increases remain)'
-global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
-
-
-CardStat = 16666
-{
-global.CardName[CardStat] = 'Demon Lord, Joker Grunwald'
-global.CardText[CardStat] = 'Buddyfight/Dungeon World/Dungeon Enemy/Demon Lord
-
-CONT: Sentinel (You may only have up to four cards with "sentinel" in a deck)
-
-AUTO: When this unit is put on GC, choose one of your units, and it cannot be hit until end of that battle. If your hand has two or more cards, choose a card from your hand, and discard it.'
-global.UnitGrade[CardStat] = 1
-global.DCards[CardStat] = 14
-}
+global.BuddyWorld[CardStat] = 7
 global.PowerStat[CardStat] = 6000
 global.DefensePowerStat[CardStat] = 0
 global.BuddyWorld[CardStat] = 12
@@ -4463,9 +4447,16 @@ global.CardText[CardStat] = 'Buddyfight/Dungeon World/Trigger Order/Draw Trigger
 Play this with COST [Counter Blast 1 & discard all cards from hand] if your damage zone has four or more cards!
 
 Draw 2 cards.
+CardStat = 16672
+{
+global.CardName[CardStat] = 'Oracle of Tuval'
+global.CardText[CardStat] = 'Buddyfight/Dungeon World/Trigger Order/Draw Trigger/Spell/Draw
+
+If your damage zone has four or more cards, play this with COST [Counter Blast 1 & discard all cards from hand]!
+
+Draw 2 cards.
 
 CONT: During your opponent’s turn’s guard step, this card can be called to GC as a trigger unit, and it becomes a Grade 0 / shield 5000 guardian.'
-global.BuddyWorld[CardStat] = 12
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
@@ -4473,8 +4464,9 @@ global.TriggerUnit[CardStat] = 1
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 12
 
-
+Retire all of your and your opponent’s back row center column units.
 CardStat = 16673
 {
 global.CardName[CardStat] = 'Rolling Stone'
@@ -4482,10 +4474,9 @@ global.CardText[CardStat] = 'Buddyfight/Dungeon World/Trigger Order/Front Trigge
 
 Play this with COST [Counter Blast 1] !
 
-Retire all of your and your opponent’s back row center column units.
+Retire all of your and your opponent’s back row center units.
 
 CONT: During your opponent’s turn’s guard step, this card can be called to GC as a trigger unit, and it becomes a Grade 0 / shield 15000 guardian.'
-global.BuddyWorld[CardStat] = 12
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
@@ -4493,8 +4484,9 @@ global.TriggerUnit[CardStat] = 5
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 15000
+global.BuddyWorld[CardStat] = 12
 
-
+Until end of your opponent’s next turn, when your vanguard would take damage from a card’s ability, that damage is reduced by 1.
 CardStat = 16674
 {
 global.CardName[CardStat] = 'Quiescence of Cassiade'
@@ -4502,10 +4494,9 @@ global.CardText[CardStat] = 'Buddyfight/Dungeon World/Trigger Order/Heal Trigger
 
 Play this with COST [Counter Blast 1] !
 
-Until end of your opponent’s next turn, when your vanguard would take damage from a card’s ability, that damage is reduced by 1.
+Until end of your opponent’s next turn, when your vanguard would take damage from a card’s ability, reduce that damage by 1.
 
 CONT: During your opponent’s turn’s guard step, this card can be called to GC as a trigger unit, and it becomes a Grade 0 / shield 15000 guardian.'
-global.BuddyWorld[CardStat] = 12
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
@@ -4513,14 +4504,7 @@ global.TriggerUnit[CardStat] = 4
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 15000
-
-
-CardStat = 16675
-{
-global.CardName[CardStat] = 'Divine Protection of Shalsana'
-global.CardText[CardStat] = 'Buddyfight/Dungeon World/Blitz Order /Spell/Defense
-
-CONT: Sentinel.
+global.BuddyWorld[CardStat] = 12
 
 Play this with COST [discard a card from hand]!
 
@@ -4542,11 +4526,18 @@ global.CardText[CardStat] = 'Buddyfight/Dungeon World/Flag
 AUTO [VC]: When you Stand Up!!, COST [say Raise the Flag!], and you become a Buddyfighter! (When you become a Buddyfighter, put a Buddy Monster from the ride deck into the order zone)
 
 CONT: You may only have one <Flag> in a deck.
+CardStat = 16676
+{
+global.CardName[CardStat] = 'Dungeon World'
+global.CardText[CardStat] = 'Buddyfight/Dungeon World/Flag
+
+AUTO [VC]: When you Stand Up!!, COST [say Raise the Flag!], and you become a Buddyfighter! (When you become a Buddyfighter, put a Buddy Monster from the ride deck into your order zone)
+
+CONT: You may only have one <Flag> in a deck.
 
 CONT [VC/Order Zone]: This card cannot be affected by other abilities or effects, and when you would ride a card with only «Buddyfight», call it, or play its ability, if that is a <Dungeon World> or <Generic> card, you can ride it, call it, or play its ability.
 
 (Hold TAB to view the Gauge Zone crest)'
-global.BuddyWorld[CardStat] = 12
 global.UnitGrade[CardStat] = 0
 global.DCards[CardStat] = 14
 global.CardCopies[CardStat] = 1
@@ -4554,14 +4545,7 @@ global.AnotherSide[CardStat] = 14242
 }
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
-
-
-CardStat = 16677
-{
-global.CardName[CardStat] = 'Demon Lord’s Arm, Sofia'
-global.CardText[CardStat] = 'Buddyfight/Dungeon World/Legend World/Star/Disaster
-
-AUTO: When this unit is placed by riding from "Dungeon World", look at the top seven cards of your deck, choose up to one <Disaster> from among them, reveal it and put it into hand, and shuffle the deck.
+global.BuddyWorld[CardStat] = 12
 
 AUTO [RC]: At the end of the battle this unit boosted "Security Chief, Shido", COST [retire two rear-guards in the same column as this unit], and draw a card.'
 global.BuddyWorld[CardStat] = 12
@@ -4598,38 +4582,45 @@ global.CardText[CardStat] = 'Buddyfight/Dungeon World/Darkness Dragon World/Demo
 ACT [VC] 1/Turn: COST [Pay a gauge], look at the top five cards of your deck, choose up to one <Disaster> from among them, reveal it and put it into hand, and shuffle the deck.
 CONT [VC]: Your persona ride increases power by +15000 instead of +10000.
 AUTO [VC]: When this unit attacks, COST [Counter Blast 1], choose one of your «Disaster» rear-guards, and stand it. If you have a total of twelve or more different card names among your <Disaster> rear-guards and <Disaster> cards in your drop other than <Buddyfighter>, choose one of your <Disaster> rear-guards with a different card name from the unit chosen by this ability, and stand it.
+CardStat = 16679
+{
+global.CardName[CardStat] = 'Demon Lord of Demise, Kyoya'
+global.CardText[CardStat] = 'Buddyfight/Dungeon World/Darkness Dragon World/Demon Lord/Dragon/God/Disaster
+
+ACT [VC] 1/Turn: COST [Pay a gauge], look at the top five cards of your deck, choose up to one <Disaster> from among them, call it to RC, and shuffle the deck.
+CONT [VC]: The power increase of your persona ride becomes +15000 instead of +10000.
+AUTO [VC]: When this unit attacks, COST [Counter Blast 1], choose one of your <Disaster> rear-guards, and stand it. If you have a total of twelve or more different <Disaster> rear-guards other than <Buddyfighter> and different <Disaster> other than <Buddyfighter> in your drop, choose one of your <Disaster> rear-guards with a different card name from the unit chosen by this ability, and stand it.
 (SHIFT + left click to count up <Disaster>.)
 (SHIFT + right click to count down <Disaster>.)
 (Middle click or hover and press SPACE to set <Disaster> number.)'
-global.BuddyWorld[CardStat] = 12
-global.BuddyWorld2[CardStat] = 7
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 14
 global.PersonaRide[CardStat] = 1
-global.UseCounters[CardStat] = 1
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
+global.UseCounters[CardStat] = 1
+global.BuddyWorld[CardStat] = 12
 
-
+AUTO [RC]: At the end of the battle this unit boosted a <Disaster> other than <Buddyfighter>, COST [retire this unit], and perform one of the following.
 CardStat = 16680
 {
 global.CardName[CardStat] = 'Providence Baron, Shido'
 global.CardText[CardStat] = 'Buddyfight/Dungeon World/Adventurer
 
-CONT: This card additionally gets the «Disaster» race, and its original power becomes 8000.
+CONT: This card has <Disaster> as an additional race, and its original power becomes 8000.
 
 AUTO [RC]: At the end of the battle this unit boosted a <Disaster> other than <Buddyfighter>, COST [retire this unit], and perform one of the following.
 • Draw a card.
 • Counter Charge 1.'
-global.BuddyWorld[CardStat] = 12
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 12
 
-
+CONT [RC]: If your vanguard is "Demon Lord of Demise, Kyoya", this unit gets "Intercept", and can intercept from the back row.
 CardStat = 16681
 {
 global.CardName[CardStat] = 'Self-proclaimed Healing Alchemist, Kabala'
@@ -4639,15 +4630,15 @@ AUTO: When this unit is placed on RC, if you have a grade 3 or greater vanguard 
 
 CONT [RC]: If your vanguard is "Demon Lord of Demise, Kyoya", this unit gets "Intercept", and can intercept from the back row.
 
-CONT [GC]: If you have a grade 3 or greater vanguard with "Kyoya" in its card name, this unit gets shield +5000.'
-global.BuddyWorld[CardStat] = 12
+CONT [GC]: If you have a vanguard with "Kyoya" in its card name, this unit gets shield +5000.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 12
 
-
+CONT [Drop]: When your <Disaster> or <Wydar Sarkal> rear-guard would leave RC other than by a card’s cost, you may bind this card. If you do, that rear-guard stays on that RC.'
 CardStat = 16682
 {
 global.CardName[CardStat] = 'Demon Lord’s Puppet, Terumi'
@@ -4655,16 +4646,15 @@ global.CardText[CardStat] = 'Buddyfight/Dungeon World/Legend World/Wydar Sarkal/
 
 AUTO: When this card is discarded from hand during your turn, choose a grade 3 with "Kyoya" in its card name from your ride deck, and you may reveal it. If you revealed a card, or you have a grade 3 or greater vanguard with "Kyoya" in its card name, COST [pay a gauge], and draw a card.
 
-CONT [Drop]: When your <Disaster> or <Wydar Sarkal> rear-guard would leave RC other than by a card’s cost, you may bind this card. If you do, that rear-guard stays on that RC.'
-global.BuddyWorld[CardStat] = 12
-global.BuddyWorld2[CardStat] = 3
+CONT [Drop]: When your <Disaster> or <Wydar Sarkal> rear-guard would leave RC other than for the cost of a card, you may bind this card. If you do, that rear-guard stays on the RC.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+global.BuddyWorld[CardStat] = 12
 
-
+AUTO [RC]: When this unit attacks, if you have a <Disaster> vanguard armed with a <Weapon>, choose one of the following that was not chosen by this ability this turn, and perform it.
 CardStat = 16683
 {
 global.CardName[CardStat] = 'Demon Lord’s Fangs, Rouga'
@@ -4672,19 +4662,18 @@ global.CardText[CardStat] = 'Buddyfight/Dungeon World/Danger World/Tyrant/Disast
 
 CONT [RC]: During your turn, if you have a grade 3 or greater <Disaster> vanguard, this unit gets power +5000.
 
-AUTO [RC]: When this unit attacks, if you have a <Disaster> vanguard armed with a <Weapon>, choose one of the following that was not chosen by this ability this turn, and perform it.
+AUTO [RC]: When this unit attacks, if you have a <Disaster> vanguard armed with a <Weapon>, choose one of the following effects that were not chosen for this ability this turn, and perform it.
 • COST [Counter Blast 1], and draw a card.
 • If your vanguard is grade 3 or greater, COST [pay a gauge], and this unit gets power +10000 until end of that battle.'
-global.BuddyWorld[CardStat] = 12
-global.BuddyWorld2[CardStat] = 6
 global.UnitGrade[CardStat] = 2
 global.DCards[CardStat] = 14
 }
 global.PowerStat[CardStat] = 10000
 global.DefensePowerStat[CardStat] = 5000
 global.AttackFromRBuff[CardStat] = 10000
+global.BuddyWorld[CardStat] = 12
 
-
+Play this with COST [pay a gauge] if you have a vanguard with "Demon Lord of Demise" or "Purgatory Knight" in its card name!
 CardStat = 16684
 {
 global.CardName[CardStat] = 'Purgatory Demonic Swordsman’s Armor'
@@ -4694,9 +4683,7 @@ Arms - Vanguard (After being played, the vanguard arms it. If a new Item is arme
 
 Play this with COST [pay a gauge] if you have a vanguard with "Demon Lord of Demise" or "Purgatory Knight" in its card name!
 
-AUTO [VC] 1/Turn: When the unit armed with this card attacks, it gets power +1000 until end of that battle for each of your different <Disaster> rear-guards other than <Buddyfighter> and for each <Disaster> in your drop other than <Buddyfighter> in total. If there are a total of ten or more different cards, and your opponent’s vanguard is grade 3 or greater, the armed unit gets critical +1 until end of that battle.'
-global.BuddyWorld[CardStat] = 12
-global.BuddyWorld2[CardStat] = 7
+AUTO [VC] 1/Turn: When the unit armed with this card attacks, the unit armed with this card gets power +1000 for each of your different <Disaster> rear-guards other than <Buddyfighter> and different <Disaster> in your drop other than <Buddyfighter> until end of that battle. If you have a total of ten or more different cards, and your opponent’s vanguard is grade 3 or greater, the unit armed with this card gets critical +1 until end of that battle.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
 global.CardInClan[CardStat] = 30
@@ -4704,14 +4691,7 @@ global.CardInClan[CardStat] = 30
 global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.Arms[CardStat] = 1
-
-
-CardStat = 16711
-{
-global.CardName[CardStat] = 'Black Knight, Hell Rapier'
-global.CardText[CardStat] = 'Buddyfight/Darkness Dragon World/Black Knight/Deep
-
-AUTO [RC]: When this unit attacks, COST [Counter Blast 1], and this unit gets critical +1 until end of battle.'
+global.BuddyWorld[CardStat] = 12
 global.BuddyWorld[CardStat] = 7
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 14
