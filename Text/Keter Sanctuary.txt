@@ -14745,13 +14745,13 @@ global.AttackFromRBuff[CardStat] = 5000
 CardStat = 17515
 {
 global.CardName[CardStat] = 'Formulights, "Zo=V" Gorleon '
-global.CardText[CardStat] = 'Keter Sanctuary/Zodiac
+global.CardText[CardStat] = 'Keter Sanctuary/Dualis/Zodiac
 AUTO [RC]: When placed by the ability of a card with "Nox" in its card name, until end of your opponent’s next turn, this unit cannot be chosen by your opponent’s card effects, and it gets critical +1.
 AUTO [RC] [On Attack]: If you have a grade 3 or greater VG with "Nox" in its card name, this unit gets power +10000 until end of that battle.
 CONT [RC/GC]: If you have a VG with "Formulights" in its card name, this unit gets "Intercept", and shield +10000.'
 
 DualisName = 'Formulights Sign: Combination'
-DualisText = 'Keter Sanctuary/Normal Order
+DualisText = 'Keter Sanctuary/Dualis/Normal Order
 Play this with COST [Soul Blast 1] if you have a VG with "Formulights" in its card name!
 
 Energy Charge 1, and call this card to RC as a unit. If your VG is grade 3 or greater, COST [Counter Blast 1 or Soul Blast 1 grade 3 or greater card with "Nox" in its card name], choose a grade 1 or less card with "Formulights" in its card name from your drop, and call it to a back row RC in the same column as this unit.'
@@ -14802,3 +14802,63 @@ global.DCards[CardStat] = 3
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17552
+{
+global.CardName[CardStat] = 'Pyramidical Sorceress'
+global.CardText[CardStat] = 'Keter Sanctuary/Human
+
+AUTO [RC]: When placed, COST [Energy Blast 3], look at the top five cards of your deck, choose up to one dualis card from among them, reveal it and put it into hand, and shuffle the deck. If you did not reveal a card, Energy Charge 3 .
+
+ACT [RC]: If you persona rode this turn, COST [bind this unit & Soul Blast 1 card with the same name as your VG], choose one of your opponent’s RGs, and put it on the bottom of the deck. This ability may only be used by a card with the same card name once a turn.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 3
+global.SetCode[CardStat] = 'VL-BT01-072'
+global.Rarity[CardStat] = '2R'
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17555
+{
+global.CardName[CardStat] = 'Negating Dragon'
+global.CardText[CardStat] = 'Keter Sanctuary/Abyss Dragon
+
+CONT: Sentinel (You may only have up to four cards with "CONT: Sentinel" in a deck. When it would be moved to other zones from GC, it is removed by the rules.)
+
+AUTO: When this unit is put on GC, choose one of your units, and it cannot be hit until end of that battle. If your hand has two or more cards, choose a card from your hand, and discard it.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 3
+global.SetCode[CardStat] = 'VL-SS02-011'
+global.Rarity[CardStat] = 'TD'
+}
+global.PowerStat[CardStat] = 6000
+global.DefensePowerStat[CardStat] = 0
+
+
+CardStat = 17560
+{
+global.CardName[CardStat] = 'Player of Holy Flute, Llernflas'
+global.CardText[CardStat] = 'Keter Sanctuary/Dualis/Elf
+
+AUTO: When this card is discarded from hand during your ride phase, COST [Soul Blast 1], and draw a card.
+
+CONT [RC/GC]: This unit gets shield +5000. If your VG is grade 3 or greater, this unit also gets power +5000.'
+
+DualisName = 'Playing the Melody of Courage'
+DualisText = 'Keter Sanctuary/Dualis/Normal Order
+
+Put this card into soul, choose one of your opponent’s RG, and put it on the bottom of the deck. COST [Energy Blast 3], and draw a card.
+
+CONT: If both players’ VG are grade 2, you may call this card to RC as a unit instead of putting this card into soul by this card’s ability.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 3
+global.CardInClan[CardStat] = 30
+global.SetCode[CardStat] = 'VL-BT01-067'
+global.Rarity[CardStat] = '3R'
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+AddDualis(CardStat, DualisName, DualisText, 2)

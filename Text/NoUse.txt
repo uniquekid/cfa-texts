@@ -1,9 +1,11 @@
 n = x
 
-global.AllCard = 17548
+global.AllCard = 17561
 
 global.Versia = 408
 global.GameUpdateText = 'NEW FEATURES:
+- Veil Zone implementation. Activating a veil marker prompts placing a card in veil zone, and replaces the Overdress button
+-------------------------------------------------------------
 - Marker System Overhaul, now includes Crimson Moons and Veil
 - Dualis card support added
 - New rules for ovetrigger and sentinel usage. The cards will automatically be bound from GC, generate Overshield Ticket and bestow 10k power on damage check. Sentinels function as normal in Premium format. You can disable the automation for pre-Veil Lift rules in the settings
@@ -12,13 +14,18 @@ global.GameUpdateText = 'NEW FEATURES:
 - Updated Persona gauges to be viewed by the opponent when hovering
 - WASD movement support added
 - [On Boost] & [On Attack] keyword highlight
-
 BUG FIXES:
+- UI Adjustments & Bugfixes
+- Fixed opponent hand preview when spectating
+- Fixed Accel Stage
+- Fixed auto-removal of Persona Gauges
+- Fixed deck editor freeze for A-Z sort on dualis cards
+-------------------------------------------------------------
 - Fixed swap button function copying opposing units
 - Fixed token units going to drop and disabling it
 - Fixed opponent status overlap with the background
 - Updated the Arms and To G-Zone buttons in place of Legion for Gyze and Arm orders
-- Autoremove Persona Gauges from originalDres when unit is retired
+- Autoremove Persona Gauges from originalDress when unit is retired
 - Updated the sprite size for large images when flipping cards in Bind Zone'
 
 global.VolundKeyword = "Volundr"
@@ -1793,6 +1800,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 16997
@@ -1814,6 +1822,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 16998
@@ -2242,6 +2251,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17026
@@ -2261,6 +2271,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17028
@@ -2284,6 +2295,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17029
@@ -2303,6 +2315,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17031
@@ -2327,6 +2340,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17032
@@ -2346,6 +2360,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17034
@@ -2366,6 +2381,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17035
@@ -2385,6 +2401,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17037
@@ -2405,6 +2422,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17038
@@ -2424,6 +2442,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17040
@@ -2444,6 +2463,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17041
@@ -2463,6 +2483,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17043
@@ -2486,6 +2507,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17044
@@ -2505,6 +2527,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17046
@@ -2528,6 +2551,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17047
@@ -2547,6 +2571,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17065
@@ -2611,6 +2636,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17086
@@ -2632,6 +2658,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17087
@@ -2650,6 +2677,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17091
@@ -2674,6 +2702,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17092
@@ -2693,6 +2722,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17094
@@ -2717,6 +2747,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17095
@@ -2736,6 +2767,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17097
@@ -2760,6 +2792,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17098
@@ -2779,6 +2812,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17100
@@ -2799,6 +2833,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17101
@@ -2818,6 +2853,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17104
@@ -2838,6 +2874,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17105
@@ -2857,6 +2894,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17107
@@ -2877,6 +2915,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17108
@@ -2896,6 +2935,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17111
@@ -2956,6 +2996,7 @@ global.RemoveFromDrop[CardStat] = 1
 global.Arms[CardStat] = 1
 global.RightArms[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17134
@@ -2979,6 +3020,7 @@ global.RemoveFromDrop[CardStat] = 1
 global.Arms[CardStat] = 1
 global.RightArms[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17140
@@ -2998,6 +3040,7 @@ global.RemoveFromDrop[CardStat] = 1
 global.Arms[CardStat] = 1
 global.LeftArms[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17141
@@ -3016,6 +3059,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.TokenInHand[CardStat] = 1
 global.RemoveFromDrop[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17143
@@ -3039,6 +3083,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17144
@@ -3058,6 +3103,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17146
@@ -3082,6 +3128,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17147
@@ -3101,6 +3148,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17149
@@ -3124,6 +3172,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17150
@@ -3143,6 +3192,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17152
@@ -3167,6 +3217,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17153
@@ -3186,6 +3237,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17155
@@ -3210,6 +3262,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17156
@@ -3229,6 +3282,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17158
@@ -3250,6 +3304,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17160
@@ -3274,6 +3329,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17161
@@ -3293,6 +3349,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17163
@@ -3314,6 +3371,7 @@ global.PowerStat[CardStat] = 0
 global.DefensePowerStat[CardStat] = 0
 global.RemoveFromDrop[CardStat] = 1
 global.TokenInHand[CardStat] = 1
+ds_list_add(global.Markers,CardStat)
 
 
 CardStat = 17170
@@ -3791,7 +3849,8 @@ CardStat = 17518
 global.CardName[CardStat] = 'Veil'
 global.CardText[CardStat] = 'Marker
 
-(Place Veil cards as gauges)
+(Place Veil cards face down on RC as gauges)
+
 • This circle gets a Veil Zone. (A card put in the Veil zone is regarded as a Veil card and is put face down)
 • When a Veil card put in this circle’s Veil zone is turned face up, put that card into drop.
 • When this marker is put, choose up to one card from your hand or drop, and put it as a Veil card in this circle’s Veil Zone. If you put a card from hand, draw a card.

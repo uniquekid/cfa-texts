@@ -11089,7 +11089,7 @@ global.CardText[CardStat] = 'Brandt Gate/Human
 
 AUTO: When this unit is placed on RC from hand, COST [Counter Blast 1], and perform one of the following:
 • If your order zone has two or more cards, draw a card.
-• If your order zone has one or more set orders, this unit gets power +10000 until end of turn. If there are three or more, it gets power +150000 instead of +10000.'
+• If your order zone has one or more set orders, this unit gets power +10000 until end of turn. If there are three or more, it gets power +15000 instead of +10000.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 5
 }
@@ -12560,3 +12560,46 @@ global.CardCopies[CardStat] = 1
 global.TriggerUnit[CardStat] = 6
 global.PowerStat[CardStat] = 5000
 global.DefensePowerStat[CardStat] = 50000
+
+
+CardStat = 17551
+{
+global.CardName[CardStat] = 'Blitz Marketer, Trett'
+global.CardText[CardStat] = 'Brandt Gate/Human
+
+AUTO [RC]: When placed, COST [Energy Blast 3], look at the top five cards of your deck, choose up to one dualis card from among them, reveal it and put it into hand, and shuffle the deck. If you did not reveal a card, Energy Charge 3 .
+
+ACT [RC]: If you persona rode this turn, COST [bind this unit & Soul Blast 1 card with the same name as your VG], choose one of your opponent’s RGs, and retire it. This ability may only be used by a card with the same card name once a turn.'
+global.UnitGrade[CardStat] = 1
+global.DCards[CardStat] = 5
+global.SetCode[CardStat] = 'VL-BT01-051'
+global.Rarity[CardStat] = '2R'
+}
+global.PowerStat[CardStat] = 8000
+global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17559
+{
+global.CardName[CardStat] = 'Meteoric Battler, Kokomi'
+global.CardText[CardStat] = 'Brandt Gate/Dualis/Human
+
+AUTO: When this card is discarded from hand during your ride phase, COST [Soul Blast 1], and draw a card.
+
+CONT [RC/GC]: This unit gets shield +5000. If your VG is grade 3 or greater, this unit also gets power +5000.'
+
+DualisName = 'One-hit Knockout! Justice*Comet!'
+DualisText = 'Brandt Gate/Dualis/Normal Order
+
+Put this card into soul, choose one of your opponent’s RG, and bind it. COST [Energy Blast 3], and draw a card.
+
+CONT: If both players’ VG are grade 2, you may call this card to RC as a unit instead of putting this card into soul by this card’s ability.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 5
+global.CardInClan[CardStat] = 30
+global.SetCode[CardStat] = 'VL-BT01-046'
+global.Rarity[CardStat] = '3R'
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+AddDualis(CardStat, DualisName, DualisText, 2)
