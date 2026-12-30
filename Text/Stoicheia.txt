@@ -8490,7 +8490,7 @@ AUTO [VC]: When this unit attacks, COST [discard two plant gauges], search your 
 global.UnitGrade[CardStat] = 3
 global.DCards[CardStat] = 4
 global.PersonaRide[CardStat] = 1
-global.PersonaRideCardName[CardStat] = 'Legend of the Highest Peak, Estacion "Kachidoki"'
+global.PersonaRideCardName[CardStat] = 'Legend of the Highest Peak, Estacion "Galloping Pergola"'
 }
 global.PowerStat[CardStat] = 13000
 global.DefensePowerStat[CardStat] = 0
@@ -13048,16 +13048,42 @@ global.DefensePowerStat[CardStat] = 50000
 
 CardStat = 17553
 {
-global.CardName[CardStat] = 'Disperse Apispy'
+global.CardName[CardStat] = 'Disperse Apispi'
 global.CardText[CardStat] = 'Keter Sanctuary/Insect
 
-AUTO [RC]: When placed, COST [Energy Blast 3], look at the top five cards of your deck, choose up to one Dualis card from among them, reveal it and add it to your hand, and shuffle your deck. If you did not reveal a card, Energy Charge 3.
+AUTO [RC]: When placed, COST [Energy Blast 3], look at the top five cards of your deck, choose up to one dualis card from among them, reveal it and put it into hand, and shuffle the deck. If you did not reveal a card, Energy Charge 3 .
 
-ACT [RC]: If you persona rode this turn, COST [bind this unit, and Soul Blast 1 card with the same name as your VG], choose one of your opponent’s RGs, that unit cannot intercept, and does not stand during stand phase. This ability may only be used by a card with the same card name once a turn.'
+ACT [RC]: If you persona rode this turn, COST [bind this unit & Soul Blast 1 card with the same name as your VG], choose one of your opponent’s RGs, that unit cannot intercept, and does not stand during stand phase. This ability may only be used by a card with the same card name once a turn.'
 global.UnitGrade[CardStat] = 1
 global.DCards[CardStat] = 4
 global.SetCode[CardStat] = 'VL-BT01-094'
-global.Rarity[CardStat] = 'RR'
+global.Rarity[CardStat] = '2R'
 }
 global.PowerStat[CardStat] = 8000
 global.DefensePowerStat[CardStat] = 5000
+
+
+CardStat = 17561
+{
+global.CardName[CardStat] = 'Nurturing Maiden, Rainier'
+global.CardText[CardStat] = 'Stoicheia/Bioroid
+
+AUTO: When this card is discarded from hand during your ride phase, COST [Soul Blast 1], and draw a card.
+
+CONT [RC/GC]: This unit gets shield +5000. If your VG is grade 3 or greater, this unit also gets power +5000.'
+
+DualisName = 'Punishing the Pesky Pests!'
+DualisText = 'Stoicheia/Normal Order
+
+Put this card into soul, choose one of your opponent’s RG, and until end of your opponent’s next turn, that unit cannot intercept, and cannot stand during the stand phase. COST [Energy Blast 3], and draw a card.
+
+CONT: If both players’ VG are grade 2, you may call this card to RC as a unit instead of putting this card into soul by this card’s ability.'
+global.UnitGrade[CardStat] = 2
+global.DCards[CardStat] = 4
+global.CardInClan[CardStat] = 30
+global.SetCode[CardStat] = 'VL-BT01-086'
+global.Rarity[CardStat] = '3R'
+}
+global.PowerStat[CardStat] = 10000
+global.DefensePowerStat[CardStat] = 5000
+AddDualis(CardStat, DualisName, DualisText, 2)
